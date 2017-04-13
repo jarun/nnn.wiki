@@ -1,4 +1,4 @@
-1. Update version in Makefiles, source;
+1. Update `VERSION` in Makefiles, source;
 2. Update date in man page;
 3. Update `CHANGELOG`;
 4. Create signed tag and push to GitHub;
