@@ -36,24 +36,10 @@
   - UTF-8 support
 
 #### File association
-  - Set `NNN_OPENER` to let a desktop opener handle it all. E.g.:
-
-        export NNN_OPENER=xdg-open
-        export NNN_OPENER="gio open"
-        export NNN_OPENER=gvfs-open
-  - Selective file associations (ignored if `NNN_OPENER` is set):
-    - Associate plain text files (determined using file) with vi
-    - Associate common audio and video mimes with mpv
-    - Associate PDF files with [zathura](https://pwmt.org/projects/zathura/)
-    - Removed `less` as default file opener (there is no universal standalone opener utility)
-    - You can customize further (see [how to change file associations](#change-file-associations))
-  - `NNN_FALLBACK_OPENER` is the last line of defense:
-    - If the executable in static file association is missing
-    - If a file type was not handled in static file association
-    - This may be the best option to set your desktop opener to
-  - To enable the desktop file manager key, set `NNN_DE_FILE_MANAGER`. E.g.:
-
-        export NNN_DE_FILE_MANAGER=thunar
+  - Support `NNN_OPENER`
+  - New selective file associations (ignored if `NNN_OPENER` is set)
+  - Support `NNN_FALLBACK_OPENER`
+  - Support `NNN_DE_FILE_MANAGER`
 
 #### Optimization
   - All redundant buffer removal
