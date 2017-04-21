@@ -1,7 +1,7 @@
 ## nnn design considerations
 - No configuration file (only a few environment variables)
 - One utility instead of multiple popular utilities like ranger, ncdu, du etc.
-- Analyze disk usage within same fs, do not follow symlinks
+- Analyze disk usage within the same filesystem, do not follow symlinks
 - Directories first in all modes (even in disk usage analyzer mode)
 - Numerical names sorted in the same order (1, 2, ... 10, 11, ...)
 - File size in binary format
