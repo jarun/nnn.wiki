@@ -30,7 +30,7 @@
   - Roll over at the first and last entries of a directory (with Up/Down keys)
   - Removed navigation restriction with relative paths (and let permissions handle it)
   - Sort entries by file size (largest to smallest)
-  - Shortcut to invoke file name copier (set using environment variable `NNN_COPIER`)
+  - Shortcut to invoke file path copier (set using environment variable `NNN_COPIER`)
   - Change to last visited directory on quit
   - Use readline at chdir prompt
   - UTF-8 support
