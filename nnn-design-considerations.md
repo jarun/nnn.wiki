@@ -1,4 +1,4 @@
-## nnn design decisions
+## nnn design considerations
 - No configuration file (only a few environment variables)
 - One utility instead of multiple popular utilities like ranger, ncdu, du etc.
 - Directories first in all modes (even in disk usage analyzer mode)
