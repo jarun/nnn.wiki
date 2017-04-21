@@ -1,4 +1,4 @@
-### Original features
+### Original (noice) features
 
 - Super-easy navigation
 - Pre-defined associations for different file types
@@ -32,6 +32,8 @@
   - Sort entries by file size (largest to smallest)
   - Shortcut to invoke file name copier (set using environment variable `NNN_COPIER`)
   - Change to last visited directory on quit
+  - Use readline at chdir prompt
+  - UTF-8 support
 
 #### File association
   - Set `NNN_OPENER` to let a desktop opener handle it all. E.g.:
@@ -56,8 +58,20 @@
 #### Optimization
   - All redundant buffer removal
   - All frequently used local chunks now static
-  - Do not de-allocate, re-use memory till progrm exit
+  - Do not deallocate, re-use memory till progrm exit
   - Removed some redundant string allocation and manipulation
   - Simplified some roundabout procedures
   - Compiler warnings fixed
   - strip the final binary
+
+## nnn design decisions
+- No configuration file (only a few environment variables)
+- One utility instead of multiple popular utilities like ranger, ncdu, du etc.
+- Directories first in all modes (even in disk usage analyzer mode)
+- Numerical names sorter in the same order (1, 2, ... 10, 11, ...)
+- File size in binary format
+- No potentially destructive/risky operations (e.g., mv, rm, cp), use `!` to run commands from a shell instead
+- No multi-pane mode, clean and clutter-free view focused on content
+- No fancy colors (go with the terminal)
+- Scan each directory on visit (even in disk usage analyzer mode) rather than storing all the information from the first scan. This keeps the information up to date and blocks lesser memory. The re-scan doesn't take long due to very optimized algorithms.
+- No feature bloat
