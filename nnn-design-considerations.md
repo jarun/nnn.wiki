@@ -6,6 +6,7 @@
 - Directories first in all modes (even in disk usage analyzer mode)
 - Numerical names sorted in the same order (1, 2, ... 10, 11, ...)
 - File size in binary format
+- No navigation restriction with relative paths (let permissions handle it)
 - No potentially destructive/risky operations (e.g., mv, rm, cp), use `!` to run commands from a shell instead
 - No mouse support
 - No multi-pane mode, clean and clutter-free view focused on content
