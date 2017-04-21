@@ -68,7 +68,7 @@
 - No configuration file (only a few environment variables)
 - One utility instead of multiple popular utilities like ranger, ncdu, du etc.
 - Directories first in all modes (even in disk usage analyzer mode)
-- Numerical names sorter in the same order (1, 2, ... 10, 11, ...)
+- Numerical names sorted in the same order (1, 2, ... 10, 11, ...)
 - File size in binary format
 - No potentially destructive/risky operations (e.g., mv, rm, cp), use `!` to run commands from a shell instead
 - No multi-pane mode, clean and clutter-free view focused on content
