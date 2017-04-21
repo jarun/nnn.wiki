@@ -9,5 +9,5 @@
 - No mouse support
 - No multi-pane mode, clean and clutter-free view focused on content
 - No fancy colors (go with the terminal)
-- Scan each directory on visit (even in disk usage analyzer mode) rather than storing all the information from the first scan. This keeps the information up to date and blocks lesser memory. The re-scan doesn't take long due to very optimized algorithms.
+- Scan each directory on visit (even in disk usage analyzer mode) rather than storing all the information from the first scan. This keeps the information up to date and blocks lesser memory. The re-scan doesn't take long due to highly optimized algorithms.
 - No feature bloat
