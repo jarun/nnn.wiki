@@ -1,3 +1,5 @@
+## All about nlay
+
 `nlay` (*NnnpLAY*) is the highly customizable file type handler for `nnn`.
 
 ### Integration with nnn
