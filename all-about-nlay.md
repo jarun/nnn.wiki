@@ -1,3 +1,5 @@
+## nlay
+
 `nlay` (*NnnpLAY*) is the highly customizable media type handler for `nnn`.
 
 ### Integration with nnn
@@ -25,7 +27,7 @@
 - set `category_opts=` to use app options
 - toggle `bg=` to enable or disable running app silently (`stdout` and `stderr` redirected to `/dev/null`) in background. E.g., vim (CLI) should be verbose and in the foreground while Sublime Text (GUI) can be started silently in the background.
 
-### Limitation
+### Limitations
 
 - a file extension or new category must be added to nnn to get nlay invoked
 - nlay is overwritten on nnn upgrade, save a copy of your modifications
