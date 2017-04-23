@@ -1,6 +1,6 @@
 ## All about nlay
 
-`nlay` (*NnnpLAY*) is the highly customizable file type handler for `nnn`.
+`nlay` (*NnnpLAY*) is the highly customizable media type handler for `nnn`.
 
 ### Integration with nnn
 
