@@ -1,1 +1,1 @@
-nlay (NnnpLAY) is the highly customisable file type handler for nnn.
+nlay (*NnnpLAY*) is the highly customisable file type handler for nnn.
