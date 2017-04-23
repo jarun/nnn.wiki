@@ -16,7 +16,7 @@
 - simple to modify (extensive in-file notes, comments and indicative code)
 - handle files by category (e.g. audio, video, image, pdf, plaintext)
 - default app for each category
-- run app in the foreground or silently in the background
+- run app in the foreground or silently detached in the background
 - kill previous instances of an app started in background (e.g. CLI audio player)
 - optionally add app arguments
 
@@ -31,3 +31,4 @@
 
 - a file extension or new category must be added to nnn to get nlay invoked
 - nlay is overwritten on nnn upgrade, save a copy of your modifications
+- to stop a detached background CLI app (e.g. audio player) after quitting nnn either lookup `ps` followed by a `kill(1)` or fire `killall(1)` (if it's OK to kill all running instances of the app)
