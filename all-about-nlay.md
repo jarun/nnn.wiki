@@ -31,4 +31,6 @@
 
 - a file extension or new category must be added to nnn to get nlay invoked
 - nlay is overwritten on nnn upgrade, save a copy of your modifications
-- to stop a detached background CLI app (e.g. audio player) after quitting nnn either lookup `ps` followed by a `kill(1)` or fire `killall(1)` (if it's OK to kill all running instances of the app)
+- to stop a detached background CLI app (e.g. audio player) after quitting nnn, either:
+    - lookup `ps` followed by a `kill(1)`
+    - or fire `killall(1)` (if it's OK to kill all running instances of the app)
