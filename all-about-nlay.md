@@ -2,9 +2,9 @@
 
 `nlay` (*NnnpLAY*) is the highly customizable media type handler for `nnn`.
 
-### Integration with nnn
+### nnn integration
 
-`nlay` is invoked if `NNN_OPENER` is not set. Before calling `nlay` `nnn` tries to recognize a file by file type extension from the filename. If it's of a known type, `nnn` calls `nlay` as:
+`nlay` is conditionally invoked if `NNN_OPENER` is not set. Before calling `nlay` `nnn` tries to recognize a file by file type extension from the filename. If it's of a known type, `nnn` calls `nlay` as:
 
     nlay file type
     file: absolute path to file
