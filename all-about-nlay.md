@@ -1,1 +1,31 @@
-nlay (*NnnpLAY*) is the highly customisable file type handler for nnn.
+`nlay` (*NnnpLAY*) is the highly customizable file type handler for `nnn`.
+
+### Integration with nnn
+
+`nlay` is invoked if `NNN_OPENER` is not set. Before calling `nlay` `nnn` tries to recognize a file by file type extension from the filename. If it's of a known type, `nnn` calls `nlay` as:
+
+    nlay file type
+    file: absolute path to file
+    type: type of media
+
+### Perks
+
+- tons of [supported file types](https://github.com/jarun/nnn/blob/master/config.def.h#L14)
+- simple to modify (extensive in-file notes, comments and indicative code)
+- handle files by category (e.g. audio, video, image, pdf, plaintext)
+- default app for each category
+- run app in the foreground or silently in the background
+- kill previous instances of an app started in background (e.g. CLI audio player)
+- optionally add app arguments
+
+### How to modify
+
+- enable commented out code under `ENABLE_FILE_TYPE_HANDLING` to handle specific file extensions e.g. use a different app than the one used for the category
+- set `app=` in any category to change the player
+- set `category_opts=` to use app options
+- toggle `bg=` to enable or disable running app silently (`stdout` and `stderr` redirected to `/dev/null`) in background. E.g., vim (CLI) should be verbose and in the foreground while Sublime Text (GUI) can be started silently in the background.
+
+### Limitation
+
+- a file extension or new category must be added to nnn to get nlay invoked
+- nlay is overwritten on nnn upgrade, save a copy of your modifications
