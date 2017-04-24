@@ -20,7 +20,7 @@
 - kill previous instances of an app started in background (e.g. CLI audio player)
 - optionally add app arguments
 
-### How to modify
+### Tips to modify
 
 - enable commented out code under `ENABLE_FILE_TYPE_HANDLING` to handle specific file extensions e.g. use a different app than the one used for the category
 - set `app=` in any category to change the player
