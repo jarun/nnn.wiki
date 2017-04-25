@@ -1,6 +1,6 @@
 ## nlay
 
-`nlay` (*NnnpLAY*) is the highly customizable media type handler for `nnn`.
+`nlay` (*NnnpLAY*) is the highly customizable media type handler for `nnn`
 
 ### nnn integration
 
