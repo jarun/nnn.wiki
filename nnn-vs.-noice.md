@@ -38,7 +38,7 @@
 
 #### File association
   - Support `NNN_OPENER`
-  - New selective file associations (ignored if `NNN_OPENER` is set)
+  - [nlay](https://github.com/jarun/nnn/wiki/all-about-nlay) - a highly customizable script to play media by type
   - Support `NNN_FALLBACK_OPENER`
   - Support `NNN_DE_FILE_MANAGER`
 
