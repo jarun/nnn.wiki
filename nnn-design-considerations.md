@@ -4,7 +4,7 @@
 - Analyze disk usage within the same filesystem, do not follow symbolic links
 - Case-insensitive alphabetic content listing instead of all uppercase first
 - Directories first in all modes (even in disk usage analyzer mode)
-- Numerical names sorted in the same order (1, 2, ... 10, 11, ...)
+- Numeric names sorted in the same order (1, 2, 3, ... 10, 11, ..., 20, 21, ...)
 - File size in binary format
 - No navigation restriction with relative paths (let permissions handle it)
 - No potentially destructive/risky operations (e.g., mv, rm, cp), use `!` to run commands from a shell instead
