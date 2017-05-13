@@ -10,6 +10,6 @@
 - No potentially destructive/risky operations (e.g., mv, rm, cp), use `!` to run commands from a shell instead
 - No mouse support
 - No multi-pane mode, clean and clutter-free view focused on content
-- No fancy colors (go with the terminal)
+- No fancy colors
 - Scan each directory on visit (even in disk usage analyzer mode) rather than storing all the information from the first scan. This keeps the information up to date and blocks lesser memory. The re-scan doesn't take long due to highly optimized algorithms.
 - No feature bloat
