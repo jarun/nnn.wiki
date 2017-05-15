@@ -1,6 +1,6 @@
 ## nlay
 
-`nlay` (*NnnpLAY*) is the highly customizable media type handler for `nnn`
+`nlay` (*NnnpLAY*) is the highly customizable media type or action handler for `nnn`
 
 ### nnn integration
 
@@ -10,6 +10,14 @@
     file: absolute path to file
     type: type of media
 It's also possible to use a custom `nlay` file using the `-p` option of `nnn`. However, care should be taken to keep the custom `nlay` file up to date with mainline `nlay` on upgrades.
+
+### Default apps
+
+* mpv - audio, video
+* viewnior - image
+* zathura - pdf
+* vim - plain text
+* catfish - file search
 
 ### Perks
 
