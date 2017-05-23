@@ -17,7 +17,7 @@ It's also possible to use a custom `nlay` file using the `-p` option of `nnn`. H
 * viewnior - image
 * zathura - pdf
 * vim - plain text
-* catfish - file search
+* gnome-search-tool - file search
 
 ### Perks
 
