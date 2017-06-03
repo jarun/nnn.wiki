@@ -22,6 +22,7 @@
     - number of items in current directory
     - full name of currently selected file in 'bar'
   - Search-as-you-type
+  - Navigate-as-you-type
   - Show details of the currently selected file (stat, file)
   - Disk usage analyzer mode (within the same fs, doesn't follow symlinks)
   - Directories first (even with sorting)
