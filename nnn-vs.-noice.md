@@ -31,7 +31,7 @@
   - Key `-` to jump to last visited dir, `&` to jump to initial dir, `~` takes HOME
   - Support `cd .....` (with . as current dir, stops at /)
   - Roll over at the first and last entries of a directory (with Up/Down keys)
-  - Removed navigation restriction with relative paths (and let permissions handle it)
+  - Remove navigation restriction with relative paths (and let permissions handle it)
   - Sort entries by file size (largest to smallest)
   - Shortcut to invoke file path copier (set using environment variable `NNN_COPIER`)
   - Change to last visited directory on quit
@@ -50,7 +50,7 @@
   - All redundant buffer removal
   - All frequently used local chunks now static
   - Do not deallocate, re-use memory till progrm exit
-  - Removed some redundant string allocation and manipulation
-  - Simplified some roundabout procedures
+  - Remove some redundant string allocation and manipulation
+  - Simplify some roundabout procedures
   - Compiler warnings fixed
   - strip the final binary
