@@ -37,7 +37,7 @@
   - Change to last visited directory on quit
   - Use readline at chdir prompt
   - Add `^Q` as shortcut to quit (to exit even from filter mode)
-  - Support vlock as terminal locker
+  - Support termsaver as terminal screensaver
   - Remove code to run top
   - UTF-8 support
 
