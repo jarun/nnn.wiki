@@ -36,8 +36,9 @@
   - Shortcut to invoke file path copier (set using environment variable `NNN_COPIER`)
   - Change to last visited directory on quit
   - Use readline at chdir prompt
-  - Change `q` (quit) keybind to `^Q` (to exit even from filter mode)
-  - Remove code to show screensaver and run top
+  - Add `^Q` as shortcut to quit (to exit even from filter mode)
+  - Support vlock as terminal locker
+  - Remove code to run top
   - UTF-8 support
 
 #### File association
