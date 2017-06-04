@@ -18,6 +18,7 @@ It's also possible to use a custom `nlay` file using the `-p` option of `nnn`. H
 * zathura - pdf
 * vim - plain text
 * gnome-search-tool - file search
+* vlock - terminal locker
 
 ### Perks
 
