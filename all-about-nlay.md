@@ -17,7 +17,7 @@ It's also possible to use a custom `nlay` file using the `-p` option of `nnn`. H
 * viewnior, fim - image
 * zathura - pdf
 * vim - plain text
-* gnome-search-tool - file search
+* gnome-search-tool, catfish - file search
 * vlock - terminal screensaver (alternatives - cmatrix, termsaver)
 
 ### Perks
