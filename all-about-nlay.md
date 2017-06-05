@@ -14,7 +14,7 @@ It's also possible to use a custom `nlay` file using the `-p` option of `nnn`. H
 ### Default apps
 
 * mpv - audio, video
-* viewnior - image
+* viewnior, fim - image
 * zathura - pdf
 * vim - plain text
 * gnome-search-tool - file search
@@ -25,7 +25,7 @@ It's also possible to use a custom `nlay` file using the `-p` option of `nnn`. H
 - tons of [supported file types](https://github.com/jarun/nnn/blob/master/config.def.h#L14)
 - simple to modify (extensive in-file notes, comments and indicative code)
 - handle files by category (e.g. audio, video, image, pdf, plaintext)
-- default app for each category
+- support for multiple apps by order of preference
 - run app in the foreground or silently detached in the background
 - kill previous instances of an app started in background (e.g. CLI audio player)
 - optionally add app arguments
