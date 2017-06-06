@@ -1,6 +1,7 @@
 ## nnn design considerations
 - No configuration file (only a few environment variables)
 - One utility instead of multiple popular utilities like ranger, ncdu, du etc.
+- Use a standard desktop opener to handle file associations
 - Analyze disk usage within the same filesystem, do not follow symbolic links
 - Case-insensitive alphabetic content listing instead of all uppercase first
 - Directories first in all modes (even in disk usage analyzer mode)
