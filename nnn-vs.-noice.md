@@ -7,14 +7,14 @@
 - Show/hide hidden files
 - Sort entries by modification time (newest to oldest)
 - Spawn a `SHELL` in current directory (fallback sh)
-- Run `top`
+- Run top
 - Edit a file with `EDITOR` (fallback vi)
 - Page through a file in `PAGER` (fallback less)
 
 ### nnn toppings
 
 #### Behaviour and navigation
-  - Detail view (default: disabled) with:
+  - Detail view (default) with:
     - file type (directory, regular, symlink etc.)
     - modification time
     - human-readable file size
@@ -42,9 +42,8 @@
   - UTF-8 support
 
 #### File association
-  - Support `NNN_OPENER`
-  - [nlay](https://github.com/jarun/nnn/wiki/all-about-nlay) - a highly customizable script to play media by type
-  - Support `NNN_FALLBACK_OPENER`
+  - [nlay](https://github.com/jarun/nnn/wiki/all-about-nlay) - customizable script to handle media type or action
+  - Support `NNN_USE_EDITOR` to open text files in `EDITOR` (fallback vi)
   - Support `NNN_DE_FILE_MANAGER`
 
 #### Optimization
