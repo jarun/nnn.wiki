@@ -27,10 +27,10 @@ It's also possible to use a custom `nlay` file using the `-p` option of `nnn`. H
 
 ### Tips to modify
 
-- enable commented out code under `ENABLE_FILE_TYPE_HANDLING` to handle specific file extensions e.g. use a different app than the one used for the category
 - set `app=` in any category to change the player
 - set `opts=` to use app options
 - toggle `bg=` to enable or disable running app silently (`stdout` and `stderr` redirected to `/dev/null`) in background. E.g., vim (CLI) should be verbose and in the foreground while Sublime Text (GUI) can be started silently in the background.
+- enable commented out code under `ENABLE_FILE_TYPE_HANDLING` to handle specific file extensions e.g. use a different app than the one used for the category. The extension should be recognized by `nnn`. Please raise an issue if you think the extension should be recognized.
 
 ### Limitations
 
