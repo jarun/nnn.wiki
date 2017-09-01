@@ -1,3 +1,5 @@
+# Welcome to the nnn Wiki!
+
 ## Table of Contents
 
 - [all about nlay](https://github.com/jarun/nnn/wiki/all-about-nlay)
