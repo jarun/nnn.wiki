@@ -24,9 +24,14 @@
   - Search-as-you-type
   - Navigate-as-you-type
   - Bookmarks
+  - Custom color for directories
+  - Watch directory changes
+  - In-place file rename
   - Show details of the currently selected file (stat, file)
   - Disk usage analyzer mode (within the same fs, doesn't follow symlinks)
+  - Volume capacity and volume free in help
   - Directories first (even with sorting)
+  - Pin and jump to a directory
   - Sort numeric names in numeric order
   - Case-insensitive alphabetic content listing instead of upper case first
   - Key `-` to jump to last visited dir, `&` to jump to initial dir, `~` takes HOME
