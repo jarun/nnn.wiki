@@ -13,7 +13,7 @@
   - du: re-scans are issued on every change in dir
   - filter mode: content refresh is very disruptive in the workflow
 - No mouse support
-- No multi-pane mode, clean and clutter-free view focused on content
+- No multi-pane mode (use tmux or terminator), clean and clutter-free view focused on content
 - Only directories in color
 - Scan each directory on visit (even in disk usage analyzer mode) rather than storing all the information from the first scan. This keeps the information up to date. Fast re-scan with highly optimized algorithms.
 - No feature bloat
