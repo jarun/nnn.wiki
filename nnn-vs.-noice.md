@@ -20,7 +20,7 @@
     - human-readable file size
     - current item in reverse video
     - number of items in current directory
-    - full name of currently selected file in 'bar'
+    - full name of currently selected file in status bar
   - Search-as-you-type
   - Navigate-as-you-type
   - Bookmarks
