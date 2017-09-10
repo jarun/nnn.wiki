@@ -26,7 +26,7 @@
   - Bookmarks
   - Custom color for directories
   - Watch directory changes
-  - In-place file rename
+  - Create, rename files and directories
   - Show details of the currently selected file (stat, file)
   - Disk usage analyzer mode (within the same fs, doesn't follow symlinks)
   - Volume capacity and volume free in help
@@ -34,7 +34,7 @@
   - Pin and jump to a directory
   - Sort numeric names in numeric order
   - Case-insensitive alphabetic content listing instead of upper case first
-  - Key `-` to jump to last visited dir, `&` to jump to initial dir, `~` takes HOME
+  - Key <kbd>-</kbd> to jump to last visited dir, <kbd>&</kbd> to jump to initial dir, <kbd>~</kbd> takes HOME
   - Support `cd .....` (with . as current dir, stops at /)
   - Roll over at the first and last entries of a directory (with Up/Down keys)
   - Remove navigation restriction with relative paths (and let permissions handle it)
@@ -42,7 +42,7 @@
   - Shortcut to invoke file path copier (set using environment variable `NNN_COPIER`)
   - Change to last visited directory on quit
   - Use readline at chdir prompt
-  - Add `^Q` as shortcut to quit (to exit even from filter mode)
+  - Add <kbd>^Q</kbd> as shortcut to quit (to exit even from filter mode)
   - Support vlock as terminal screensaver
   - Remove code to run top
   - UTF-8 support
