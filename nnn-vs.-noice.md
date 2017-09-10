@@ -39,7 +39,7 @@
   - Roll over at the first and last entries of a directory (with Up/Down keys)
   - Remove navigation restriction with relative paths (and let permissions handle it)
   - Sort entries by file size (largest to smallest)
-  - Shortcut to invoke file path copier (set using environment variable `NNN_COPIER`)
+  - Invoke absolute file path copier <kbd>^K<kbd>(set using environment variable `NNN_COPIER`)
   - Change to last visited directory on quit
   - Use readline at chdir prompt
   - Add <kbd>^Q</kbd> as shortcut to quit (to exit even from filter mode)
