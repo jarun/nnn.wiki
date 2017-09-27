@@ -21,13 +21,15 @@
     - current item in reverse video
     - number of items in current directory
     - full name of currently selected file in status bar
+    - show current entry number in status bar
   - Search-as-you-type
   - Navigate-as-you-type
   - Bookmarks
   - Custom color for directories
   - Watch directory changes
   - Create, rename files and directories
-  - Show details of the currently selected file (stat, file)
+  - Show details of the currently selected file (similar to stat, file output)
+  - Show media information, list and extract archives
   - Disk usage analyzer mode (within the same fs, doesn't follow symlinks)
   - Volume capacity and volume free in help
   - Directories first (even with sorting)
@@ -48,7 +50,7 @@
   - UTF-8 support
 
 #### File association
-  - [nlay](https://github.com/jarun/nnn/wiki/all-about-nlay) - customizable script to handle media type or action
+  - [nlay](https://github.com/jarun/nnn/wiki/all-about-nlay) - customizable script to handle actions
   - Support `NNN_USE_EDITOR` to open text files in `EDITOR` (fallback vi)
   - Support `NNN_DE_FILE_MANAGER`
 
