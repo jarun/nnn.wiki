@@ -14,6 +14,9 @@
   - filter mode: content refresh is very disruptive in the workflow
 - No mouse support
 - No multi-pane mode (use tmux or terminator), clean and clutter-free view focused on content
+- No file previews
+  - Previewing large files on selection is a wastage of time. A slow/faulty disk or over the network access makes the experience very painful.
+  - It's also a risk to privacy and confidentiality. Users should see only what they *explicitly* want to see.
 - Only directories in color
 - Scan each directory on visit (even in disk usage analyzer mode) rather than storing all the information from the first scan. This keeps the information up to date. Fast re-scan with highly optimized algorithms.
 - No feature bloat
