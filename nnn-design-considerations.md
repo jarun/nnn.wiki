@@ -1,12 +1,12 @@
 ## nnn design considerations
-- No configuration file (only a few environment variables)
-- One utility instead of multiple popular utilities like ranger, ncdu, du etc.
+- No configuration file (and less than 10 environment variables)
+- One utility instead of multiple utilities like ranger, ncdu, du etc.
 - Use a standard desktop opener to handle file associations
 - Analyze disk usage within the same filesystem, do not follow symbolic links
 - Case-insensitive alphabetic content listing instead of all uppercase first
 - Directories first in all modes (even in disk usage analyzer mode)
 - Numeric names sorted in the same order (1, 2, 3, ... 10, 11, ..., 20, 21, ...)
-- File size in binary format
+- File size in binary format (base 2 IEC standard)
 - No navigation restriction with relative paths (let permissions handle it)
 - No potentially destructive/risky operations (e.g., mv, rename-move, rm, cp), copy the absolute path (<kbd>^K</kbd>) and use <kbd>!</kbd> to run commands from a shell instead
 - Directory updates are disabled in the following modes:
@@ -15,8 +15,8 @@
 - No mouse support
 - No multi-pane mode (use tmux or terminator), clean and clutter-free view focused on content
 - No file previews
-  - Previewing large files on selection is a wastage of time. A slow/faulty disk or over the network access makes the experience very painful.
+  - Previewing large files on selection is a wastage of processing power and time. A slow/faulty disk or over the network access makes the experience very painful.
   - It's also a risk to privacy and confidentiality. Users should see only what they *explicitly* want to see.
 - Only directories in color
-- Scan each directory on visit (even in disk usage analyzer mode) rather than storing all the information from the first scan. This keeps the information up to date. Fast re-scan with highly optimized algorithms.
+- Scan each directory on visit (even in disk usage analyzer mode) rather than storing all the information from the first scan. This keeps the information up to date. To compensate, use fast re-scan with highly optimized algorithms.
 - No feature bloat
