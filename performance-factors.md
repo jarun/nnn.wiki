@@ -9,5 +9,5 @@
 - extremely fast routines to calculate and render file size
 - shifts instead of divisions and multiplications
 - optimized memory usage everywhere
-- controlled binary size (< 40KB)
+- controlled binary size (< 45KB)
 - O2 level compiler optimization
