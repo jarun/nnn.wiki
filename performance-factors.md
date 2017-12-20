@@ -7,6 +7,7 @@
 - optimized home-grown routines to manipulate strings (e.g. U64 copy if string length permits)
 - increased number of open file descriptors
 - extremely fast routines to calculate and render file size
+- floating point arithmetic limited to size calculations only (using mul instead of div with precomputed constant)
 - shifts instead of divisions and multiplications
 - optimized memory usage everywhere
 - controlled binary size (< 45KB)
