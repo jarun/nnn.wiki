@@ -57,8 +57,9 @@
 #### Optimization
   - All redundant buffer removal
   - All frequently used local chunks now static
-  - Do not deallocate, re-use memory till progrm exit
+  - Do not deallocate, re-use memory till program exit
   - Remove some redundant string allocation and manipulation
   - Simplify some roundabout procedures
   - Compiler warnings fixed
   - strip the final binary
+  - more on [performance factors](https://github.com/jarun/nnn/wiki/performance-factors)...
