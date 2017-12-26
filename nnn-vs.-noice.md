@@ -50,6 +50,7 @@
   - UTF-8 support
 
 #### File association
+  - open with custom application
   - [nlay](https://github.com/jarun/nnn/wiki/all-about-nlay) - customizable script to handle actions
   - Support `NNN_USE_EDITOR` to open text files in `EDITOR` (fallback vi)
   - Support `NNN_DE_FILE_MANAGER`
