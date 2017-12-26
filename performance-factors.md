@@ -3,7 +3,7 @@
 - quicksort to sort files based on filename, modification time, size etc.
 - no byte loss while saving file name of directory entries (0 fragmentation)
 - no copying of filename strings while sorting/filtering
-- non-matching entries are moved to the lowest slots in filter mode to skip them
+- non-matching entries are moved to the lowest slots in filter mode to ignore them in later comparisons
 - optimized home-grown routines to manipulate strings (e.g. U64 copy if string length permits)
 - increased number of open file descriptors
 - extremely fast routines to calculate and render file size
