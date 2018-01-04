@@ -4,10 +4,12 @@
 - no byte loss while saving file name of directory entries (0 fragmentation)
 - no copying of filename strings while sorting/filtering
 - non-matching entries are moved to the lowest slots in filter mode to ignore them in later comparisons
-- optimized home-grown routines to manipulate strings (e.g. U64 copy if string length permits)
+- optimized (and sometimes simplified) home-grown routines to manipulate strings
 - increased number of open file descriptors
+- all the large buffers are aligned
+- frequently used structures optimized to use SSE quad-instructions
 - extremely fast routines to calculate and render file size
-- floating point arithmetic limited to size calculations only (using mul instead of div with precomputed constant)
+- floating point arithmetic limited to size calculations only
 - shifts instead of divisions and multiplications
 - optimized memory usage everywhere, buffer reuse, minimal dynamic memory (de)allocation other than for next 64 entries in a go
 - ALL static routines
