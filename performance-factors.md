@@ -7,7 +7,7 @@
 - optimized (and sometimes simplified) home-grown routines to manipulate strings
 - increased number of open file descriptors
 - all the large buffers are aligned
-- frequently used structures optimized to use SSE quad-instructions
+- frequently used structures optimized to facilitate SSE quad-instruction support
 - extremely fast routines to calculate and render file size
 - floating point arithmetic limited to size calculations only
 - shifts instead of divisions and multiplications
