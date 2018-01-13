@@ -13,7 +13,7 @@
 - shifts instead of divisions and multiplications (probably done by most modern compilers already)
 - optimized memory usage everywhere, buffer reuse, minimal dynamic memory (de)allocation other than for next 64 entries in a go
 - ALL static routines
-- controlled binary size (< 45KB)
+- controlled binary size (< 50KB)
 - O3 level compiler optimization
 - 0 warning code (forced `-Wall -Wextra -Werror` in Travis CI)
 
