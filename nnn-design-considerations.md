@@ -8,7 +8,7 @@
 - Numeric names sorted in the same order (1, 2, 3, ... 10, 11, ..., 20, 21, ...)
 - File size in binary format (base 2 IEC standard)
 - No navigation restriction with relative paths (let permissions handle it)
-- No potentially destructive/risky operations (e.g., mv, rename-move, rm, cp), copy the absolute path (<kbd>^K</kbd>) and use <kbd>!</kbd> to run commands from a shell instead
+- No potentially destructive/risky operations (e.g., mv, rename-move, rm, cp), copy the absolute paths and use <kbd>!</kbd> to run commands from a shell instead
 - The in-place rename feature is faster (and safer) than copying file names to a text file, editing them and updating them from the text file. It opens up a wide window for human error which may corrupt multiple file names.
 - Directory updates are disabled in the following modes:
   - du: re-scans are issued on every change in dir
