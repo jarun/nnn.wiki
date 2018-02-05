@@ -14,7 +14,7 @@
 - optimized memory usage everywhere, buffer reuse, minimal dynamic memory (de)allocation other than for next 64 entries in a go
 - ALL static routines
 - controlled binary size (< 50KB)
-- O3 level compiler optimization
-- 0 warning code (forced `-Wall -Wextra -Werror` in Travis CI)
+- `O3` level compiler optimization
+- 0-warning code (forced `-Wall -Wextra -Werror` in Travis CI)
 
 However, we had been most careful not to obfuscate the code. It's reasonably well-documented too!
