@@ -11,7 +11,7 @@
 - extremely fast routines to calculate and render file size
 - floating point arithmetic limited to size calculations only
 - shifts instead of divisions and multiplications (probably done by most modern compilers already)
-- optimized memory usage everywhere, buffer reuse, minimal dynamic memory (de)allocation other than for next 64 entries in a go
+- optimized memory usage everywhere, buffer reuse, restricted dynamic memory (de)allocation
 - ALL static routines
 - controlled binary size (< 50KB)
 - `O3` level compiler optimization
