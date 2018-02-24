@@ -28,6 +28,7 @@
   - Custom color for directories
   - Watch directory changes
   - Create, rename files and directories
+  - Batch rename current dir entries in vidir
   - Show details of the currently selected file (similar to stat, file output)
   - Show media information, list and extract archives
   - Disk usage analyzer mode (within the same fs, doesn't follow symlinks)
