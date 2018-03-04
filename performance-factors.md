@@ -9,7 +9,7 @@
 - all the large buffers are aligned
 - frequently used structures optimized to facilitate SSE quad-instruction support
 - extremely fast routines to calculate and render file size
-- no floating point calculation
+- no floating point arithmetic other than human-readable file size calculation
 - shifts instead of divisions and multiplications (probably done by most modern compilers already)
 - optimized memory usage everywhere, buffer reuse, restricted dynamic memory (de)allocation
 - ALL static routines
