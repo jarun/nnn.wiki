@@ -17,7 +17,7 @@
   - tmux or terminator or tilix support multiple tabs
   - clean and clutter-free view focused on content
   - no child directory panes as at one point only one pane is actively used (parent or child)
-  - the child directory is selected when one visits parent dir from child dir
+  - the child directory is selected when user visits parent dir from child dir
 - No file previews
   - Previewing large files on selection is a wastage of processing power and time. A slow/faulty disk or over the network access makes the experience very painful.
   - It's also a risk to privacy and confidentiality. Users should see only what they *explicitly* want to see.
