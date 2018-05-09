@@ -4,7 +4,6 @@
 - no byte loss while saving file name of directory entries (0 fragmentation)
 - no copying of filename strings while sorting/filtering
 - non-matching entries are moved to the lowest slots in filter mode to ignore them in later comparisons
-- optimized (and sometimes simplified) home-grown routines to manipulate strings
 - increased number of open file descriptors
 - all the large buffers are aligned
 - frequently used structures optimized to facilitate SSE quad-instruction support
