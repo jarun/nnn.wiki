@@ -25,6 +25,7 @@
   - Search-as-you-type
   - Navigate-as-you-type
   - Bookmarks
+  - Run any number of custom scripts
   - Custom color for directories
   - Watch directory changes
   - Create, rename files and directories
