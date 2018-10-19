@@ -1,6 +1,6 @@
-1. Run tests with generated outdir files
+1. Run tests with generated `outdir` files;
 2. Update version in source;
-3. Update `VERSION` in Makefile and Makefile.native;
+3. Update `VERSION` in Makefile;
 4. Update date in man page;
 5. Update `CHANGELOG`;
 6. Create signed tag and push to GitHub;
