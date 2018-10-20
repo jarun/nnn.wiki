@@ -8,7 +8,9 @@
 - Numeric names sorted in the same order (1, 2, 3, ... 10, 11, ..., 20, 21, ...)
 - File size in binary format (base 2 IEC standard)
 - No navigation restriction with relative paths (let permissions handle it)
-- No native support of potentially destructive/risky operations (e.g., mv, rename-move, rm, cp); either copy the absolute paths and use <kbd>!</kbd> to run commands from a shell or make use of vidir integration.
+- No native support of potentially destructive/risky operations (e.g., mv, rename-move, rm, cp); options:
+  - copy the absolute paths and use <kbd>!</kbd> to run commands from a shell
+  - make use of vidir integration.
 - Directory updates are disabled in the following modes:
   - du: re-scans are issued on every change in dir
   - filter mode: content refresh is very disruptive in the workflow
