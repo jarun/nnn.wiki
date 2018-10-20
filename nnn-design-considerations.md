@@ -7,7 +7,6 @@
 - Directories first in all modes (even in disk usage analyzer mode)
 - Numeric names sorted in the same order (1, 2, 3, ... 10, 11, ..., 20, 21, ...)
 - File size in binary format (base 2 IEC standard)
-- No floating-point arithmetic
 - No navigation restriction with relative paths (let permissions handle it)
 - No native support of potentially destructive/risky operations (e.g., mv, rename-move, rm, cp); options:
   - copy the absolute paths and use <kbd>!</kbd> to run commands from a shell
