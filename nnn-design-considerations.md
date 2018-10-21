@@ -10,7 +10,8 @@
 - No navigation restriction with relative paths (let permissions handle it)
 - No native support of potentially destructive/risky operations (e.g., mv, rename-move, rm, cp); options:
   - copy the absolute paths and use <kbd>!</kbd> to run commands from a shell
-  - make use of vidir integration.
+  - make use of vidir integration
+  - integrate vim-renamer through script
 - Directory updates are disabled in the following modes:
   - du: re-scans are issued on every change in dir
   - filter mode: content refresh is very disruptive in the workflow
