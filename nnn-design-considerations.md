@@ -1,5 +1,5 @@
 ## nnn design considerations
-- No configuration file (and less than 10 environment variables)
+- No configuration file (and ~10 environment variables)
 - One utility instead of multiple utilities like ranger, ncdu, du etc.
 - Use a standard desktop opener to handle file associations
 - Analyze disk usage within the same filesystem, do not follow symbolic links
