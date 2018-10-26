@@ -1,7 +1,7 @@
 `nnn` uses highly optimized algorithms. Some of the significant factors are listed below:
 
 - quicksort to sort files based on filename, modification time, size etc.
-- no byte loss while saving file name of directory entries (0 fragmentation)
+- 0 fragmentation - no byte loss while saving file name of directory entries
 - no copying of filename strings while sorting/filtering
 - non-matching entries are moved to the lowest slots in filter mode to ignore them in later comparisons
 - increased number of open file descriptors
