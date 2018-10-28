@@ -12,12 +12,16 @@
   - copy the absolute paths and use <kbd>!</kbd> to run commands from a shell
   - make use of vidir integration
   - integrate vim-renamer through script
+  - technical issues:
+    - it's single threaded and native rm, mv. cp means we need to run another thread to show the progress in another interface. Which can be spent more productively in adding some other feature instead of re-inventing the wheel. If we block the experience isn't the same as waiting at the prompt.
+    - the above problem would be more evident on slower peripherals and network devices; avoid directly handling potentially _slow_ operations. The same users who ask for it would complain about the experience the next day.
 - Directory updates are disabled in the following modes:
   - du: re-scans are issued on every change in dir
   - filter mode: content refresh is very disruptive in the workflow
 - No mouse support
-- No multi-pane mode
-  - tmux or terminator or tilix support multiple tabs
+- No multi-pane/multi-tab mode
+  - tmux/GNU screen/terminator/tilix/AltYo/byobu does this already
+    - file paths copy-paste should work seamlessly between simultaneous instances of `nnn`
   - clean and clutter-free view focused on content
   - no child directory panes as at one point only one pane is actively used (parent or child)
   - the child directory is selected when user visits parent dir from child dir
