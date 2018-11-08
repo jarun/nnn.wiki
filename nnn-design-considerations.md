@@ -1,4 +1,5 @@
 ## nnn design considerations
+- Clean and clutter-free view focused on content
 - No configuration file (and ~10 environment variables)
 - One utility instead of multiple utilities like ranger, ncdu, du etc.
 - Use a standard desktop opener to handle file associations
@@ -19,10 +20,9 @@
   - du: re-scans are issued on every change in dir
   - filter mode: content refresh is very disruptive in the workflow
 - No mouse support
-- No multi-pane/multi-tab mode
-  - tmux/GNU screen/terminator/tilix/AltYo/byobu does this already
-    - file paths copy-paste should work seamlessly between simultaneous instances of `nnn`
-  - clean and clutter-free view focused on content
+- Limit contexts to 4
+  - Note: tmux/GNU screen/terminator/tilix/AltYo/byobu does this already
+  - file paths copy-paste should work seamlessly between contexts and instances of `nnn`
   - no child directory panes as at one point only one pane is actively used (parent or child)
   - the child directory is selected when user visits parent dir from child dir
 - No file previews
