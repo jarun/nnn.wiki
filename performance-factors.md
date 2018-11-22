@@ -12,7 +12,7 @@
 - shifts instead of divisions and multiplications (probably done by most modern compilers already)
 - optimized memory usage everywhere, buffer reuse, restricted dynamic memory (de)allocation
 - ALL static routines
-- controlled binary size (~55KB)
+- controlled binary size (~60KB)
 - `O3` level compiler optimization
 - 0-warning code (forced `-Wall -Wextra -Werror` in Travis CI)
 
