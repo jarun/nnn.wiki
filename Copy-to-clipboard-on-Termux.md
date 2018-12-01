@@ -9,6 +9,9 @@
       # Termux copier script
 
       cat /data/data/com.termux/files/home/.nnncp | xargs -0 | termux-clipboard-set
+- Make the script executable:
+
+      chmod +x /path/to/copier.sh
 - export `NNN_COPIER`:
 
       export NNN_COPIER="/path/to/copier.sh"
