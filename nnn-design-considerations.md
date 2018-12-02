@@ -1,7 +1,10 @@
-## nnn design considerations
+`nnn` is, generally speaking, _feature-constrained_. If you are looking for a file manager with tons of fancy features notwithstanding memory consumption and performance, you should look somewhere else. `nnn` includes features which you _really_ need so it can remain light enough to finish your workflow (at 100% accuracy) before your train of thought is lost. And the workflows should remain simple enough so you don't even notice there's a file manager involved.
+
+Here's a list of the design decisions behind `nnn`:
+
 - Clean and clutter-free view focused on content
 - No configuration file (and ~10 environment variables)
-- One utility instead of multiple utilities like ranger, ncdu, du etc.
+- One utility instead of multiple utilities like ranger, du, launcher etc.
 - Use a standard desktop opener to handle file associations
 - Analyze disk usage within the same filesystem, do not follow symbolic links
 - Case-insensitive alphabetic content listing instead of all uppercase first
@@ -13,7 +16,7 @@
   - du: re-scans are issued on every change in dir
   - filter mode: content refresh is very disruptive in the workflow
 - No mouse support
-- Limit contexts to 4
+- Limited (4) number of contexts; for more, use another instance
   - Note: tmux/GNU screen/terminator/tilix/AltYo/byobu does this already
   - file paths copy-paste should work seamlessly between contexts and instances of `nnn`
   - no child directory panes as at one point only one pane is actively used (parent or child)
