@@ -24,6 +24,7 @@ Here's a list of the design decisions behind `nnn`:
 - No file previews
   - Previewing large files on selection is a wastage of processing power and time. A slow/faulty disk or over the network access makes the experience very painful.
   - It's also a risk to privacy and confidentiality. Users should see only what they *explicitly* want to see.
+  - It's not a image viewer or pager or editor. There are excellent utilities which specialize in those areas and you can integrate them easily.
 - Only directories in color
 - Scan each directory on visit (even in disk usage analyzer mode) rather than storing all the information from the first scan. This keeps the information up to date. To compensate, use fast re-scan with highly optimized algorithms.
 - No feature bloat
