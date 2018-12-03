@@ -14,7 +14,7 @@ Here's a list of the design decisions behind `nnn`:
 - File size in binary format (base 2 IEC standard)
 - No navigation restriction with relative paths (let permissions handle it)
 - Directory updates are disabled in the following modes:
-  - du: re-scans are issued on every change in dir
+  - disk usage: re-scans are issued on every change in dir
   - filter mode: content refresh is very disruptive in the workflow
 - No mouse support
 - Limited (4) number of contexts; for more, use another instance
