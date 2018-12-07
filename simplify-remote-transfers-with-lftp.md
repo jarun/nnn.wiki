@@ -35,14 +35,21 @@ We will use a generic lftp setup example which you can follow to lftp to a SSH s
 
        alias mob open sftp://server_ip_address:port
 
-3. Use the `open app` key and type `lftp` to connect to this server.
+3. Create aliases in `~/.lftprc` to transfer files:
 
-4. Use the alias [`ncp`](https://github.com/jarun/nnn#get-selection-manually) to easily print the selection list and transfer the files. Sample operation:
+       # get nnn selection in a file
+       alias lst "!cat ~/.nnncp | xargs -0 echo "put -O uploads" > files.lftp"
+
+       # upload the files
+       alias mv "source files.lftp;!rm files.lftp"
+
+4. Use the `open app` key and type `lftp` to connect to this server.
+
+5. Use alias to get the selection list and transfer the files. Sample operation:
 
        lftp :~> mob
-       lftp :~> !ncp
-       /home/user/Documents/881607254535850.pdf /home/user/Documents/881608306531672.pdf /home/vaio/Documents/881609237671361.pdf
-       lftp :~> put -O uploads /home/user/Documents/881607254535850.pdf /home/user/Documents/881608306531672.pdf /home/user/Documents/881609237671361.pdf
+       lftp :~> lst
+       lftp :~> mv
        lftp :~> bye
 
 #### more help at lftp prompt
