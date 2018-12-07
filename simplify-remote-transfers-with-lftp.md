@@ -51,6 +51,6 @@ list of supported commands:
 
     lftp :~> ?
 
-help of a particular command:
+help on a particular command:
 
     lftp :~> help put
