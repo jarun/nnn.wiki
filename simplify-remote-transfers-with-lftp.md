@@ -33,6 +33,7 @@ We will use a generic lftp setup example which you can follow to lftp to a SSH s
 
 2. Create an alias for this server in `~/.lftprc`:
 
+       # this happens to be my mobile with sshd service running
        alias mob open sftp://server_ip_address:port
 
 3. Create aliases in `~/.lftprc` to transfer files:
