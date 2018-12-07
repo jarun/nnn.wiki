@@ -44,3 +44,13 @@ We will use a generic lftp setup example which you can follow to lftp to a SSH s
        /home/user/Documents/881607254535850.pdf /home/user/Documents/881608306531672.pdf /home/vaio/Documents/881609237671361.pdf
        lftp :~> put -O uploads /home/user/Documents/881607254535850.pdf /home/user/Documents/881608306531672.pdf /home/user/Documents/881609237671361.pdf
        lftp :~> bye
+
+#### more help at lftp prompt
+
+list of supported commands:
+
+    lftp :~> ?
+
+help of a particular command:
+
+    lftp :~> help put
