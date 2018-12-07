@@ -29,7 +29,7 @@ We will use a generic lftp setup example which you can follow to lftp to a SSH s
 1. Save your server and connection details in `~/.netrc`:
 
        machine sftp://server_ip_address:port login user password password
-       // you can have multiple such entries for multiple servers.
+Note: you can have multiple such entries for multiple servers.
 
 2. Create an alias for this server in `~/.lftprc`:
 
@@ -41,7 +41,7 @@ We will use a generic lftp setup example which you can follow to lftp to a SSH s
        alias lst "!cat ~/.nnncp | xargs -0 echo "put -O uploads" > files.lftp"
 
        # upload the files
-       alias mv "source files.lftp;!rm files.lftp"
+       alias mv "source files.lftp; !rm files.lftp"
 
 4. Use the `open app` key and type `lftp` to connect to this server.
 
