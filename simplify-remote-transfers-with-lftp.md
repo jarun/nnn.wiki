@@ -45,7 +45,7 @@ We will use a generic lftp setup example which you can follow to lftp to a SSH s
 
 4. Use the `open app` key and type `lftp` to connect to this server.
 
-5. Use alias to get the selection list and transfer the files. Sample operation:
+5. Use the aliases to get the selection list and transfer the files. Sample operation:
 
        lftp :~> mob
        lftp :~> lst
