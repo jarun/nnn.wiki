@@ -28,8 +28,8 @@ We will use a generic lftp setup example which you can follow to lftp to a SSH s
 
 1. Save your server and connection details in `~/.netrc`:
 
+       # server 1
        machine sftp://server_ip_address:port login user password password
-Note: you can have multiple such entries for multiple servers.
 
 2. Create an alias for this server in `~/.lftprc`:
 
