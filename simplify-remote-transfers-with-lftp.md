@@ -15,10 +15,10 @@ ls
 # create a directory
 mkdir uploads
 
-# upload some files
+# upload some files to the directory uploads
 put -O uploads file1 file2
 
-# download some files
+# download some files to the current directory
 pget -O downloads file3 file4
 ```
 
@@ -37,10 +37,10 @@ We will use a generic lftp setup example which you can follow to lftp to a SSH s
 
 3. Create aliases in `~/.lftprc` to transfer files:
 
-       # get nnn selection in a file
+       # get nnn selection and write the `put` command in a file
        alias lst "!cat ~/.nnncp | xargs -0 echo "put -O uploads" > files.lftp"
 
-       # upload the files
+       # upload the files to the directory uploads
        alias mv "source files.lftp; !rm files.lftp"
 
 4. Use the `open app` key and type `lftp` to connect to this server.
