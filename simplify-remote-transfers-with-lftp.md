@@ -1,6 +1,8 @@
 #### automation using an lftp script
 
-Use the `open with` key and type `lftp -f` to connect and transfer files to/from a remote system using a lftp script file. Sample file:
+Use the `open with` key and type `lftp -f` to connect and transfer files to/from a remote system using a lftp script file. Note that you need to press `c` at the `press 'c' for cli mode` prompt.
+
+Sample file:
 
 ```
 # lftp script_file to transfer files to/from a server
