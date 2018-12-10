@@ -29,7 +29,7 @@ We will use a generic lftp setup example which you can follow to lftp to a SSH s
 1. Save your server and connection details in `~/.netrc`:
 
        # this happens to be my mobile with sshd service running
-       machine sftp://server_ip_address:port login user password password
+       machine sftp://server_ip_address:port login your_login password your_password
 
 2. Create an alias for this server in `~/.lftprc`:
 
