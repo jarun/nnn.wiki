@@ -26,16 +26,11 @@ pget -O downloads file3 file4
 
 We will use a generic lftp setup example which you can follow to lftp to a SSH server and transfer your `nnn` selection to it.
 
-1. Save your server and connection details in `~/.netrc`:
+1. Create an alias for this server in `~/.lftprc`:
 
-       # this happens to be my mobile with sshd service running
-       machine sftp://server_ip_address:port login your_login password your_password
+       alias mob open -u username,password sftp://server_ip_address:port
 
-2. Create an alias for this server in `~/.lftprc`:
-
-       alias mob open sftp://server_ip_address:port
-
-3. Create aliases in `~/.lftprc` to transfer files:
+2. Create aliases in `~/.lftprc` to transfer files:
 
        # get nnn selection and write the `put` command in a file
        alias lst "!cat ~/.nnncp | xargs -0 echo "put -O uploads" > files.lftp"
@@ -43,9 +38,9 @@ We will use a generic lftp setup example which you can follow to lftp to a SSH s
        # upload the files to the directory uploads
        alias mv "source files.lftp; !rm files.lftp"
 
-4. Use the `open app` key and type `lftp` to connect to this server.
+3. Use the `open app` key and type `lftp` to connect to this server.
 
-5. Use the aliases to get the selection list and transfer the files. Sample operation:
+4. Use the aliases to get the selection list and transfer the files. Sample operation:
 
        lftp :~> mob
        lftp :~> lst
