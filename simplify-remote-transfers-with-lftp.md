@@ -26,7 +26,7 @@ pget -O downloads file3 file4
 
 #### connect to server and and copy selection manually
 
-We will use a generic lftp setup example which you can follow to lftp to a SSH server and transfer your `nnn` selection to it.
+We will use a generic lftp setup example using lftp aliases which you can follow to connect to a SSH server and transfer your `nnn` selection to it.
 
 1. Create an alias for this server in `~/.lftprc`:
 
