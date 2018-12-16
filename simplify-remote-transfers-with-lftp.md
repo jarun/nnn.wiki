@@ -40,7 +40,7 @@ We will use a generic lftp setup example using lftp aliases which you can follow
        # upload the files to the directory uploads
        alias mv "source files.lftp; !rm files.lftp"
 
-3. Use the `open app` key and type `lftp` to connect to this server.
+3. Use the `run a command` key and type `lftp` to connect to this server.
 
 4. Use the aliases to get the selection list and transfer the files. Sample operation:
 
