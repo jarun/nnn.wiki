@@ -1,4 +1,4 @@
-`nnn` is, generally speaking, _feature-restricted_. If you are looking for a file manager with tons of fancy features notwithstanding memory consumption and performance, you should look somewhere else. `nnn` includes features which you _really_ need so it can remain light enough to finish your workflow (at 100% accuracy) before your train of thought is lost. And the workflows should remain simple enough so you don't even notice there's a file manager involved.
+`nnn` is, generally speaking, _feature-restricted_. If you are looking for a file manager with tons of fancy features notwithstanding memory consumption and performance, you should look somewhere else. `nnn` includes features which you _really_ need so it can remain light enough to finish your workflow (at 100% accuracy) before your train of thought is lost. And the workflows should remain simple enough so you don't even notice the file manager.
 
 Here's a list of the design decisions behind `nnn`:
 
