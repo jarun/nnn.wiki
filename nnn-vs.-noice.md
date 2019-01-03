@@ -1,4 +1,4 @@
-The [nnn toppings](#nnn-toppings) section is dated and not updated anymore. `nnn` is under active development and new capabilities are being added continuously. To have a more recent overview of the current features in `nnn` please visit the features list in the project homepage and the ToDo list.
+The [nnn toppings](#nnn-toppings) section is outdated and not updated anymore. `nnn` is under active development and new capabilities are being added continuously. To have a more recent overview of the current features in `nnn` please visit the features list in the project homepage and the ToDo list.
 
 ### Original (noice) features
 
