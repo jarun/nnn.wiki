@@ -3,9 +3,10 @@
 Here's a list of the design decisions behind `nnn`:
 
 - Clean and clutter-free view focused on content
+- One utility instead of multiple utilities for related tasks e.g.
+  - file management, disk usage analysis, launching apps etc.
 - No configuration file and ~10 environment variables
-- Very limited library dependencies to remain easily portable
-- One utility instead of multiple utilities for related tasks like file management, disk usage analysis, launching apps etc.
+- Easily portable - very limited library dependencies
 - Use a standard desktop opener to handle file associations
 - Analyze disk usage within the same filesystem, do not follow symbolic links
 - Case-insensitive alphabetic content listing instead of all uppercase first
@@ -21,11 +22,11 @@ Here's a list of the design decisions behind `nnn`:
   - Note: tmux/GNU screen/terminator/tilix/AltYo/byobu does this already
   - file paths copy-paste should work seamlessly between contexts and instances of `nnn`
   - no child directory panes as at one point only one pane is actively used (parent or child)
-  - the child directory is selected when user visits parent dir from child dir
+  - select child directory when parent dir is visited from child dir
 - No file previews
   - Previewing large files on selection is a wastage of processing power and time. A slow/faulty disk or over the network access makes the experience very painful.
   - It's also a risk to privacy and confidentiality. Users should see only what they *explicitly* want to see.
   - It's not a image viewer or pager or editor. There are excellent utilities which specialize in those areas and can be integrated easily.
-- Only directories in color
+- Only directories in color, no icons
 - Scan each directory on visit (even in disk usage analyzer mode) rather than storing all the information from the first scan. This keeps the information up to date. To compensate, use fast re-scan with highly optimized algorithms.
 - No feature bloat
