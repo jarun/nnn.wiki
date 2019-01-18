@@ -21,7 +21,7 @@
 - [restrict file open](#restrict-file-open)
 - [restrict 0-byte files](#restrict-0-byte-files)
 
-### # add bookmarks
+### add bookmarks
 
 Set environment variable `NNN_BMS` as a string of `key_char:location` pairs (max 10) separated by semicolons (`;`):
 
