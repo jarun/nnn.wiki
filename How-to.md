@@ -1,28 +1,25 @@
-- [How to](#how-to)
-  - [add bookmarks](#add-bookmarks)
-  - [copy file paths](#copy-file-paths)
-    - [to clipboard](#to-clipboard)
-    - [get selection manually](#get-selection-manually)
-  - [cd on quit](#cd-on-quit)
-  - [(neo)vim plugin](#neovim-plugin)
-  - [file picker](#file-picker)
-  - [run custom scripts](#run-custom-scripts)
-    - [sample scripts](#sample-scripts)
-  - [launch applications](#launch-applications)
-  - [change dir color](#change-dir-color)
-  - [integrate patool](#integrate-patool)
-  - [remote transfers](#remote-transfers)
-  - [prompt shortcuts](#prompt-shortcuts)
-  - [set idle timeout](#set-idle-timeout)
-  - [hot-plugged drives](#hot-plugged-drives)
-  - [tmux configuration](#tmux-configuration)
-  - [BSD terminal issue](#bsd-terminal-issue)
-  - [restrict file open](#restrict-file-open)
-  - [restrict 0-byte files](#restrict-0-byte-files)
+- [add bookmarks](#add-bookmarks)
+- [copy file paths](#copy-file-paths)
+  - [to clipboard](#to-clipboard)
+  - [get selection manually](#get-selection-manually)
+- [cd on quit](#cd-on-quit)
+- [(neo)vim plugin](#neovim-plugin)
+- [file picker](#file-picker)
+- [run custom scripts](#run-custom-scripts)
+  - [sample scripts](#sample-scripts)
+- [launch applications](#launch-applications)
+- [change dir color](#change-dir-color)
+- [integrate patool](#integrate-patool)
+- [remote transfers](#remote-transfers)
+- [prompt shortcuts](#prompt-shortcuts)
+- [set idle timeout](#set-idle-timeout)
+- [hot-plugged drives](#hot-plugged-drives)
+- [tmux configuration](#tmux-configuration)
+- [BSD terminal issue](#bsd-terminal-issue)
+- [restrict file open](#restrict-file-open)
+- [restrict 0-byte files](#restrict-0-byte-files)
 
-#### HOW TO
-
-#### add bookmarks
+### add bookmarks
 
 Set environment variable `NNN_BMS` as a string of `key_char:location` pairs (max 10) separated by semicolons (`;`):
 
@@ -30,9 +27,9 @@ Set environment variable `NNN_BMS` as a string of `key_char:location` pairs (max
 
 NOTE: Bookmark keys should be single-character to use them in combination with the Leader key.
 
-#### copy file paths
+### copy file paths
 
-##### to clipboard
+#### to clipboard
 
 Along with default copy, `nnn` can pipe the absolute path of the current file or multiple files to a copier script. For example, you can use `xsel` on Linux or `pbcopy` on macOS. Here's a sample [copier script](https://github.com/jarun/nnn/blob/master/scripts/user-scripts/copier.sh).
 
@@ -40,7 +37,7 @@ To inform `nnn` of the executable copier script location:
 
     export NNN_COPIER="/path/to/copier.sh"
 
-##### get selection manually
+#### get selection manually
 
 NOTE: In the following examples we assume the copy file is at `/home/user/.nnncp`.
 
@@ -76,7 +73,7 @@ To get the list in a file:
 
     ncp > out.txt
 
-#### cd on quit
+### cd on quit
 
 To quit `nnn` and switch to the directory last opened follow the instructions below.
 
@@ -84,11 +81,11 @@ Pick the appropriate file for your shell from [`scripts/quitcd`](scripts/quitcd)
 
 As you might notice, `nnn` uses the environment variable `NNN_TMPFILE` to write the last visited directory path. You can change it.
 
-#### (neo)vim plugin
+### (neo)vim plugin
 
 `nnn` can be used as a file picker/chooser within vim or neovim. Find the plugin [here](https://github.com/mcchrish/nnn.vim).
 
-#### file picker
+### file picker
 
 To use `nnn` as a file picker and redirect the output to other programs, use [picker.sh](https://github.com/jarun/nnn/blob/master/scripts/user-scripts/picker.sh).
 
@@ -102,7 +99,7 @@ Notes:
 - pressing <kbd>Enter</kbd> on a directory enters it; when trying to pick a directory, e.g. to pipe to `cd`, use single file selection and press <kbd>q</kbd>
 - to discard selection and quit, press <kbd>^G</kbd>
 
-#### run custom scripts
+### run custom scripts
 
 `nnn` can invoke custom scripts in the current directory with the currently selected file name as argument 1.
 
@@ -114,15 +111,15 @@ Export the absolute path to the directory with your scripts or a single script:
 
 Press <kbd>R</kbd> to run the script in the current directory. You can also use this key to cancel choosing a script from the script directory and get back to the original directory.
 
-##### sample scripts
+#### sample scripts
 
 Sample scripts for use cases like sxiv or fzy integration are under [user-scripts](https://github.com/jarun/nnn/tree/master/scripts/user-scripts). Feel free to contribute yours!
 
-#### launch applications
+### launch applications
 
 Applications can be launched from the _run a command_ prompt. Use `&` to launch GUI applications in the background.
 
-#### change dir color
+### change dir color
 
 The default color for directories is blue. Option `-c` accepts color codes from 0 to 7 to use a different color:
 
@@ -130,37 +127,37 @@ The default color for directories is blue. Option `-c` accepts color codes from 
 
 Any other value disables colored directories.
 
-#### integrate patool
+### integrate patool
 
 On systems where `atool` is not available but `patool` is, drop two copies of the Python3 script [natool](https://github.com/jarun/nnn/tree/master/scripts/natool) as `atool` and `apack` somewhere in `$PATH`.
 
-#### remote transfers
+### remote transfers
 
 lftp can be used with `nnn` for automated remote transfers or copying a selection to a server. Visit the [wiki page](https://github.com/jarun/nnn/wiki/simplify-remote-transfers-with-lftp) for more details on the integration.
 
-#### prompt shortcuts
+### prompt shortcuts
 
 The prompts (expect filter prompt) support some bash-like command-line shortcuts - <kbd>^A</kbd>, <kbd>^E</kbd>, <kbd>^U</kbd>.
 
 Key <kbd>^L</kbd> clears and <kbd>Esc</kbd> exits _any_ prompt.
 
-#### set idle timeout
+### set idle timeout
 
 The terminal locker is disabled by default. To set the wait time in seconds, use environment variable `NNN_IDLE_TIMEOUT`.
 
-#### hot-plugged drives
+### hot-plugged drives
 
 Enable volume management in your DE file manager and set removable drives or media to be auto-mounted when inserted. Then visit the usual mount point location (`/mnt` or `/media/user`) in `nnn`.
 
-#### tmux configuration
+### tmux configuration
 
 `nnn` might not handle keypresses correctly when used with tmux (see issue #104 for more details). Set `TERM=xterm-256color` to address it.
 
-#### BSD terminal issue
+### BSD terminal issue
 
 By default in OpenBSD & FreeBSD, `stty` maps <kbd>^Y</kbd> to `DSUSP`. This means that typing <kbd>^Y</kbd> will suspend `nnn` as if you typed <kbd>^Z</kbd> (you can bring `nnn` back to the foreground by issuing `fg`) instead of entering multi-copy mode. You can check this with `stty -a`. If it includes the text `dsusp = ^Y`, issuing `stty dsusp undef` will disable this `DSUSP` and let `nnn` receive the <kbd>^Y</kbd> instead.
 
-#### restrict file open
+### restrict file open
 
 In order to disable opening files on accidental navigation key (<kbd>→</kbd> or <kbd>l</kbd>) press:
 
@@ -168,7 +165,7 @@ In order to disable opening files on accidental navigation key (<kbd>→</kbd> o
 
 Use <kbd>Enter</kbd> to open files.
 
-#### restrict 0-byte files
+### restrict 0-byte files
 
 Restrict opening 0-byte files due to [unexpected behaviour](https://github.com/jarun/nnn/issues/187); use _edit_ or _open with_ to open the file.
 
