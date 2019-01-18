@@ -1,3 +1,5 @@
+#### INDEX
+
 - [add bookmarks](#add-bookmarks)
 - [copy file paths](#copy-file-paths)
   - [to clipboard](#to-clipboard)
