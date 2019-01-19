@@ -13,6 +13,7 @@
 - [change dir color](#change-dir-color)
 - [integrate patool](#integrate-patool)
 - [remote transfers](#remote-transfers)
+- [take quick notes](#take-quick-notes)
 - [prompt shortcuts](#prompt-shortcuts)
 - [set idle timeout](#set-idle-timeout)
 - [hot-plugged drives](#hot-plugged-drives)
@@ -138,6 +139,14 @@ On systems where `atool` is not available but `patool` is, drop two copies of th
 ### remote transfers
 
 lftp can be used with `nnn` for automated remote transfers or copying a selection to a server. Visit the [wiki page](https://github.com/jarun/nnn/wiki/simplify-remote-transfers-with-lftp) for more details on the integration.
+
+### take quick notes
+
+Set the **_absolute_** path of a file to take quick notes and reminders anytime:
+
+    export NNN_NOTE='/home/user/.mynotes'
+
+Tip: To keep the file synced across systems you may want to specify a file synced by a cloud storage service or a network-shared directory.
 
 ### prompt shortcuts
 
