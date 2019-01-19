@@ -107,7 +107,7 @@ Notes:
 
 `nnn` can invoke custom scripts in the current directory with the currently selected file name as argument 1.
 
-Export the absolute path to the directory with your scripts or a single script:
+Export the _absolute path_ to the directory with your scripts or a single script:
 
     export NNN_SCRIPT=/home/user/scripts
     OR
