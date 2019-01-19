@@ -67,9 +67,11 @@ so you can easily handle files together (**even at the `nnn` command prompt!**):
     # bash/zsh
     ls -ltr `ncp`
     ls -ltr $(ncp)
+    ln -s $(ncp) $(ncp).ln
 
     # fish
     ls -ltr (ncp)
+    ln -s (ncp) (ncp).ln
 
 To get the list in a file:
 
