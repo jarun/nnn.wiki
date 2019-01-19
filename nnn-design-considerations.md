@@ -5,7 +5,7 @@ Here's a list of the design decisions behind `nnn`:
 - Clean and clutter-free view focused on content
 - One utility instead of multiple utilities for related tasks e.g.
   - file management, disk usage analysis, launching apps etc.
-- No configuration file and ~10 environment variables
+- No configuration file and few environment variables
 - Easily portable - very limited library dependencies
 - Use a standard desktop opener to handle file associations
 - Analyze disk usage within the same filesystem, do not follow symbolic links
