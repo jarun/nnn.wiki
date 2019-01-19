@@ -146,7 +146,7 @@ Set the **_absolute_** path of a file to take quick notes and reminders anytime:
 
     export NNN_NOTE='/home/user/.mynotes'
 
-Tip: To keep the file synced across systems you may want to specify a file synced by a cloud storage service or stored in a network-shared directory.
+Tip: To keep the file synced across systems you may want to specify a file synced by a cloud storage service or stored in a network share.
 
 ### prompt shortcuts
 
