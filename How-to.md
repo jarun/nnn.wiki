@@ -62,7 +62,7 @@ An alias may be handy, e.g. when you want to copy selection at the _run a comman
 
     alias ncp="cat /home/user/.nnncp | tr '\0' '\n'"
 
-so you can easily handle files together:
+so you can easily handle files together (**even at the `nnn` command prompt!**):
 
     # bash/zsh
     ls -ltr `ncp`
