@@ -154,7 +154,7 @@ The prompts (expect the filter prompt) support some bash-like command-line short
 
 Key <kbd>^L</kbd> clears and <kbd>Esc</kbd> exits all prompts (except the command prompt).
 
-To exit the command prompt (which uses libreadline), clear the input and press <kbd>Enter</kbd> or <kbd>^D</kbd>.
+To exit the command prompt (uses libreadline), clear the input and press <kbd>Enter</kbd> or <kbd>^D</kbd>.
 
 ### set idle timeout
 
