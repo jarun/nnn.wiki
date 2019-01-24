@@ -152,7 +152,7 @@ Tip: To keep the file synced across systems you may want to specify a file synce
 
 The prompts (expect filter prompt) support some bash-like command-line shortcuts - <kbd>^A</kbd>, <kbd>^E</kbd>, <kbd>^U</kbd>.
 
-Key <kbd>^L</kbd> clears and <kbd>Esc</kbd> exits _any_ prompt.
+Key <kbd>^L</kbd> clears and <kbd>Esc</kbd> exits all prompts (except command prompt). To exit command prompt, clear the input and press <kbd>Enter</kbd> or <kbd>^D</kbd>.
 
 ### set idle timeout
 
