@@ -150,9 +150,11 @@ Tip: To keep the file synced across systems you may want to specify a file synce
 
 ### prompt shortcuts
 
-The prompts (expect filter prompt) support some bash-like command-line shortcuts - <kbd>^A</kbd>, <kbd>^E</kbd>, <kbd>^U</kbd>.
+The prompts (expect the filter prompt) support some bash-like command-line shortcuts - <kbd>^A</kbd>, <kbd>^E</kbd>, <kbd>^U</kbd>.
 
-Key <kbd>^L</kbd> clears and <kbd>Esc</kbd> exits all prompts (except command prompt). To exit command prompt, clear the input and press <kbd>Enter</kbd> or <kbd>^D</kbd>.
+Key <kbd>^L</kbd> clears and <kbd>Esc</kbd> exits all prompts (except the command prompt).
+
+To exit the command prompt (which uses libreadline), clear the input and press <kbd>Enter</kbd> or <kbd>^D</kbd>.
 
 ### set idle timeout
 
