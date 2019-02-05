@@ -21,6 +21,7 @@
 - [BSD terminal issue](#bsd-terminal-issue)
 - [restrict file open](#restrict-file-open)
 - [restrict 0-byte files](#restrict-0-byte-files)
+- [dot files on top](#dot-files-on-top)
 
 ### add bookmarks
 
@@ -185,3 +186,9 @@ Use <kbd>Enter</kbd> to open files.
 Restrict opening 0-byte files due to [unexpected behaviour](https://github.com/jarun/nnn/issues/187); use _edit_ or _open with_ to open the file.
 
     export NNN_RESTRICT_0B=1
+
+### dot files on top
+
+To show all files starting with dot (`.`, hidden files on Linux):
+
+    export LC_COLLATE="C"
