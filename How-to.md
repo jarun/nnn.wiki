@@ -9,6 +9,7 @@
 - [file picker](#file-picker)
 - [run custom scripts](#run-custom-scripts)
   - [sample scripts](#sample-scripts)
+  - [browse images](#browse-images)
 - [launch applications](#launch-applications)
 - [change dir color](#change-dir-color)
 - [integrate patool](#integrate-patool)
@@ -120,6 +121,10 @@ Press <kbd>R</kbd> to run the script in the current directory. You can also use 
 #### sample scripts
 
 Sample scripts for use cases like sxiv or fzy integration are under [user-scripts](https://github.com/jarun/nnn/tree/master/scripts/user-scripts). Feel free to contribute yours!
+
+#### browse images
+
+`nnn` doesn't support inline previews. However, you can use the sample script [`sxiv.sh`](https://github.com/jarun/nnn/blob/master/scripts/user-scripts/sxiv.sh) (needs `sxiv`) to browse a directory of images.
 
 ### launch applications
 
