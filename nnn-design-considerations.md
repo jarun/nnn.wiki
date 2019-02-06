@@ -24,6 +24,7 @@ Here's a list of the design decisions behind `nnn`:
   - no child directory panes as at one point only one pane is actively used (parent or child)
   - select child directory when parent dir is visited from child dir
 - No file previews
+  - Mostly boils down to image previews, `sxiv` integrates very well with `nnn`
   - Previewing large files on selection is a wastage of processing power and time. A slow/faulty disk or over the network access makes the experience very painful.
   - It's also a risk to privacy and confidentiality. Users should see only what they *explicitly* want to see.
   - It's not a image viewer or pager or editor. There are excellent utilities which specialize in those areas and can be integrated easily.
