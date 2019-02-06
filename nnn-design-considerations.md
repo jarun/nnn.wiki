@@ -2,7 +2,7 @@
 
 Here's a list of the design decisions behind `nnn`:
 
-- Clean and clutter-free view focused on content
+- Clean and clutter-free single-window view focused on content
 - One utility instead of multiple utilities for related tasks e.g.
   - file management, disk usage analysis, launching apps etc.
 - No configuration file and few environment variables
