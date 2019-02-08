@@ -10,7 +10,7 @@
 - extremely fast routines to calculate and render file size
 - no floating point arithmetic
 - shifts instead of divisions and multiplications (probably done by most modern compilers already)
-- optimized memory usage everywhere, buffer reuse, restricted dynamic memory (de)allocation
+- optimized memory usage everywhere, buffer re-use, restricted dynamic memory (de)allocation
 - static routines
 - controlled binary size (~55KB)
 - `O3` level compiler optimization
