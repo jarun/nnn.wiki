@@ -3,7 +3,7 @@
 - [add bookmarks](#add-bookmarks)
 - [copy file paths](#copy-file-paths)
   - [to clipboard](#to-clipboard)
-  - [get selection manually](#get-selection-manually)
+  - [grab selection manually](#grab-selection-manually)
 - [cd on quit](#cd-on-quit)
 - [(neo)vim plugin](#neovim-plugin)
 - [file picker](#file-picker)
@@ -42,7 +42,7 @@ To inform `nnn` of the executable copier script location:
 
     export NNN_COPIER="/path/to/copier.sh"
 
-#### get selection manually
+#### grab selection manually
 
 NOTE: In the following examples we assume the copy file is at `/home/user/.nnncp`.
 
