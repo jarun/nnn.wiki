@@ -144,7 +144,7 @@ On systems where `atool` is not available but `patool` is, drop two copies of th
 
 ### remote transfers
 
-lftp can be used with `nnn` for automated remote transfers or copying a selection to a server. Visit the [wiki page](https://github.com/jarun/nnn/wiki/simplify-remote-transfers-with-lftp) for more details on the integration.
+lftp can be used with `nnn` for automated remote transfers or copying a selection to a server. Visit the [wiki page](https://github.com/jarun/nnn/wiki/remote-transfers-simplified) for more details on the integration.
 
 ### take quick notes
 
