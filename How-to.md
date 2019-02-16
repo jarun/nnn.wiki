@@ -170,6 +170,13 @@ The terminal locker is disabled by default. To set the wait time in seconds, use
 
 Enable volume management in your DE file manager and set removable drives or media to be auto-mounted when inserted. Then visit the usual mount point location (`/mnt` or `/media/user`) in `nnn`.
 
+To (un)mount manually:
+
+    lsblk
+    udisksctl mount -b /dev/sdXn
+    udisksctl unmount -b /dev/sdXn
+    udisksctl power-off -b /dev/sdXn
+
 ### tmux configuration
 
 `nnn` might not handle keypresses correctly when used with tmux (see issue #104 for more details). Set `TERM=xterm-256color` to address it.
