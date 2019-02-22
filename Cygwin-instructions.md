@@ -1,6 +1,6 @@
 ### Installation
 
-- Install the package `libncurses-devel`
+- Install the packages `libncurses-devel` and `libreadline-devel`
 - Get `nnn` source
 - Compile the package
 
