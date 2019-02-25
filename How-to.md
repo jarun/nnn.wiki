@@ -32,7 +32,7 @@ NOTE: Bookmark keys should be single-character to use them in combination with t
 
 #### to clipboard
 
-Along with default copy, `nnn` can pipe the absolute path of the current file or multiple files to a copier script. For example, you can use `xsel` on Linux or `pbcopy` on macOS. Here's a sample [copier script](https://github.com/jarun/nnn/blob/master/scripts/user-scripts/copier.sh).
+Along with default copy, `nnn` can pipe the absolute path of the current file or multiple files to a copier script. For example, you can use `xsel` on Linux or `pbcopy` on macOS. Here's a sample [copier script](https://github.com/jarun/nnn/blob/master/user-scripts/copier.sh).
 
 To inform `nnn` of the executable copier script location:
 
@@ -90,7 +90,7 @@ As you might notice, `nnn` uses the environment variable `NNN_TMPFILE` to write 
 
 ### file picker
 
-To use `nnn` as a file picker and redirect the output to other programs, use [picker.sh](https://github.com/jarun/nnn/blob/master/scripts/user-scripts/picker.sh).
+To use `nnn` as a file picker and redirect the output to other programs, use [picker.sh](https://github.com/jarun/nnn/blob/master/user-scripts/picker.sh).
 
 Ways to pick files:
 
@@ -116,11 +116,11 @@ Press <kbd>R</kbd> to run the script in the current directory. You can also use 
 
 #### sample scripts
 
-Sample scripts for use cases like sxiv or fzy integration are under [user-scripts](https://github.com/jarun/nnn/tree/master/scripts/user-scripts). Feel free to contribute yours!
+Sample scripts for use cases like sxiv or fzy integration are under [user-scripts](https://github.com/jarun/nnn/tree/master/user-scripts). Feel free to contribute yours!
 
 #### browse images
 
-`nnn` doesn't support inline previews. However, you can use the sample script [`sxiv.sh`](https://github.com/jarun/nnn/blob/master/scripts/user-scripts/sxiv.sh) (needs `sxiv`) to browse a directory of images.
+`nnn` doesn't support inline previews. However, you can use the sample script [`sxiv.sh`](https://github.com/jarun/nnn/blob/master/user-scripts/sxiv.sh) (needs `sxiv`) to browse a directory of images.
 
 ### launch applications
 
