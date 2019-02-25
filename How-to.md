@@ -10,6 +10,7 @@
 - [run custom scripts](#run-custom-scripts)
   - [sample scripts](#sample-scripts)
   - [browse images](#browse-images)
+- [show cp mv progress](#show-cp-mv-progress)
 - [launch applications](#launch-applications)
 - [change dir color](#change-dir-color)
 - [integrate patool](#integrate-patool)
@@ -121,6 +122,19 @@ Sample scripts for use cases like sxiv or fzy integration are under [user-script
 #### browse images
 
 `nnn` doesn't support inline previews. However, you can use the sample script [`sxiv.sh`](https://github.com/jarun/nnn/blob/master/user-scripts/sxiv.sh) (needs `sxiv`) to browse a directory of images.
+
+### show cp mv progress
+
+[advcpmv](https://github.com/atdt/advcpmv) is used to show cp and mv progress on Linux.
+
+To enable the feature, copy the avdcpmv-patched binaries in your PATH. Note that it's important to rename the binaries as `cpg` and `mvg`.
+
+    sudo cp src/cp /usr/local/bin/cpg
+    sudo cp src/mv /usr/local/bin/mvg
+
+Then export the required variable.
+
+    export NNN_CP_MV_PROG=1
 
 ### launch applications
 
