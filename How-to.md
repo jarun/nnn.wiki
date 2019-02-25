@@ -125,6 +125,8 @@ Sample scripts for use cases like sxiv or fzy integration are under [user-script
 
 ### show cp mv progress
 
+NOTE: BSD and macOS users can press <kbd>^T</kbd> so check the progress.
+
 [advcpmv](https://github.com/jarun/advcpmv) is used to show cp and mv progress on Linux.
 
 To enable the feature, copy the avdcpmv-patched binaries in your PATH. Note that it's important to rename the binaries as `cpg` and `mvg`.
