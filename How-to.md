@@ -105,7 +105,7 @@ Notes:
 
 ### run custom scripts
 
-`nnn` can invoke custom scripts in the current directory with the currently selected file name as argument 1.
+`nnn` can invoke custom scripts in the current directory (`$PWD` for the script) with the currently selected file name as argument.
 
 Export the **_absolute_** path to the directory with your scripts or a single script:
 
