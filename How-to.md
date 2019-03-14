@@ -7,9 +7,7 @@
 - [cd on quit](#cd-on-quit)
 - [(neo)vim plugin](#neovim-plugin)
 - [file picker](#file-picker)
-- [run custom scripts](#run-custom-scripts)
-  - [sample scripts](#sample-scripts)
-  - [browse images](#browse-images)
+- [browse images](#browse-images)
 - [show cp mv progress](#show-cp-mv-progress)
 - [launch applications](#launch-applications)
 - [change dir color](#change-dir-color)
@@ -103,23 +101,7 @@ Notes:
 - pressing <kbd>Enter</kbd> on a directory enters it; when trying to pick a directory, e.g. to pipe to `cd`, use single file selection and press <kbd>q</kbd>
 - to discard selection and quit, press <kbd>^G</kbd>
 
-### run custom scripts
-
-`nnn` can invoke custom scripts in the current directory (`$PWD` for the script) with the currently selected file name as argument.
-
-Export the **_absolute_** path to the directory with your scripts or a single script:
-
-    export NNN_SCRIPT=/home/user/scripts
-    OR
-    export NNN_SCRIPT=/usr/local/bin/nscript.sh
-
-Press <kbd>R</kbd> to run the script in the current directory. You can also use this key to cancel choosing a script from the script directory and get back to the original directory.
-
-#### sample scripts
-
-Sample scripts for use cases like sxiv or fzy integration are under [user-scripts](https://github.com/jarun/nnn/tree/master/user-scripts). Feel free to contribute yours!
-
-#### browse images
+### browse images
 
 `nnn` doesn't support inline previews. However, you can use the sample script [`sxiv.sh`](https://github.com/jarun/nnn/blob/master/user-scripts/sxiv.sh) (needs `sxiv`) to browse a directory of images.
 
