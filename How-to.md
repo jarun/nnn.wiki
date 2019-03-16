@@ -7,6 +7,7 @@
 - [cd on quit](#cd-on-quit)
 - [(neo)vim plugin](#neovim-plugin)
 - [file picker](#file-picker)
+- [launch shortcut](#launch-shortcut]
 - [browse images](#browse-images)
 - [show cp mv progress](#show-cp-mv-progress)
 - [launch applications](#launch-applications)
@@ -100,6 +101,10 @@ Notes:
 
 - pressing <kbd>Enter</kbd> on a directory enters it; when trying to pick a directory, e.g. to pipe to `cd`, use single file selection and press <kbd>q</kbd>
 - to discard selection and quit, press <kbd>^G</kbd>
+
+### launch shortcut
+
+You can launch `nnn` in your favorite terminal with a keypress anytime. See issue #224 for configuration details.
 
 ### browse images
 
