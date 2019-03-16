@@ -7,7 +7,7 @@
 - [cd on quit](#cd-on-quit)
 - [(neo)vim plugin](#neovim-plugin)
 - [file picker](#file-picker)
-- [launch shortcut](#launch-shortcut]
+- [launch shortcut](#launch-shortcut)
 - [browse images](#browse-images)
 - [show cp mv progress](#show-cp-mv-progress)
 - [launch applications](#launch-applications)
