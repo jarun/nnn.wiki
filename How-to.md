@@ -104,7 +104,7 @@ Notes:
 
 ### launch shortcut
 
-You can launch `nnn` in your favorite terminal with a keypress anytime. See issue #224 for configuration details.
+You can launch `nnn` in your favorite terminal with a keypress anytime. See [issue #224](https://github.com/jarun/nnn/issues/224) for configuration details.
 
 ### browse images
 
