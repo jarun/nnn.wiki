@@ -11,4 +11,4 @@ In debug mode `nnn` generates additional debug information which is logged in th
     /tmp/nnndbg or,
     the directory in which nnn is run
 
-To log extra information, add the `DPRINTF_*` functions.
+To log extra information, use the `DPRINTF_*` functions.
