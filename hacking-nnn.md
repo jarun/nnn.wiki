@@ -13,6 +13,7 @@
 - [launch applications](#launch-applications)
 - [change dir color](#change-dir-color)
 - [integrate patool](#integrate-patool)
+- [creating links](#creating-links)
 - [remote transfers](#remote-transfers)
 - [take quick notes](#take-quick-notes)
 - [prompt shortcuts](#prompt-shortcuts)
@@ -140,6 +141,16 @@ Any other value disables colored directories.
 ### integrate patool
 
 On systems where `atool` is not available but `patool` is, drop two copies of the Python3 script [natool](https://github.com/jarun/nnn/tree/master/scripts/natool) as `atool` and `apack` somewhere in `$PATH`.
+
+### creating links
+
+To create symbolic or hard links in batch:
+
+- select the file(s) you want to link
+- go to the target directory
+- press <kbd>n</kbd>
+- enter the link suffix (or `@` for no suffix)
+- press `s` for symbolic link or `h` for hard link
 
 ### remote transfers
 
