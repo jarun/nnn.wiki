@@ -6,6 +6,9 @@
 $ cat /usr/local/bin/nwrap
 #! /bin/sh
 
+# If you use pywal, you need to restore the scheme here
+# (cat ~/.cache/wal/sequences &)
+
 export NNN_USE_EDITOR=1
 export NNN_BMS="D:~/Downloads;v:~/Videos;s:~/Downloads/packages/user-scripts/"
 export NNN_CONTEXT_COLORS="5236"
@@ -49,3 +52,20 @@ MimeType=inode/directory;
 ```
 
 Now got to the preferred applications menu from Settings (or run `exo-preferred-applications -c`) and select `nnnfm` as your default file manager.
+
+#### On a Tiling Window Manager
+
+If you are using a Tiling Window Manager like `i3wm`, `bspwm` or `awesomewm` you can launch `nnn` with a keyboard shortcut.
+
+1. Create a `nwrap` script.
+2. Drop the script in your `PATH`.
+3. On the keyboard shortcuts section of your WM config file, you need to add a shortcut to launch `nwrap`. Here's is an example for `sxhkd`, you need to change `xfce4-terminal` to the terminal you want to use:
+
+```
+# File Manager
+super + f
+       xfce4-terminal -e nwrap
+```
+
+
+
