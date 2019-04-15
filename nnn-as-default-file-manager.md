@@ -1,6 +1,6 @@
 `nnn` can be setup as your default file manager. The following procedure is tested on the XFCE4 desktop.
 
-#### Create a script name `nwrap` with the necessary exports:
+#### Create a script `nwrap` with the necessary exports
 
 ```
 $ cat /usr/local/bin/nwrap
