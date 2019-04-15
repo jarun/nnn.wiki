@@ -23,7 +23,7 @@ alias ncp="cat ~/.nnncp | tr '\0' '\n'"
 nnn -isl
 ```
 
-Drop `nwrap` in your `PATH`.
+Make the script executable with `chmod +x nwrap` and drop `nwrap` in your `PATH`.
 
 #### Create a script `nnnfm` to invoke `nwrap` in xfce4-terminal
 
@@ -34,7 +34,7 @@ $ cat /usr/local/bin/nnnfm
 xfce4-terminal -e nwrap
 ```
 
-Drop `nnnfm` in your `PATH`.
+Make the script executable and drop `nnnfm` in your `PATH`.
 
 #### Create the nnn.desktop file
 
