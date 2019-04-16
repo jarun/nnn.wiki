@@ -31,7 +31,7 @@ Make the script executable with `chmod +x nwrap` and drop `nwrap` in your `PATH`
 $ cat /usr/local/bin/nnnfm
 #! /bin/sh
 
-xfce4-terminal -e nwrap
+xfce4-terminal -e "nwrap $@"
 ```
 
 Make the script executable and drop `nnnfm` in your `PATH`.
