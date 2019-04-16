@@ -20,7 +20,7 @@ export NNN_OPS_PROG=1
 alias ncp="cat ~/.nnncp | tr '\0' '\n'"
 
 # Start nnn with your preferred options
-nnn -isl
+nnn -isl "$@"
 ```
 
 Make the script executable with `chmod +x nwrap` and drop `nwrap` in your `PATH`.
@@ -64,7 +64,7 @@ If you are using a Tiling Window Manager like `i3wm`, `bspwm` or `awesomewm` you
 ```
 # File Manager
 super + f
-       xfce4-terminal -e nwrap
+       xfce4-terminal -e "nwrap $@"
 ```
 
 
