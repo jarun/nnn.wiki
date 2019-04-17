@@ -63,7 +63,7 @@ If you are using a Tiling Window Manager like `i3wm`, `bspwm` or `awesomewm` you
 
 ```
 # File Manager
-super + f
+super + n
        xfce4-terminal -e "nwrap $@"
 ```
 
