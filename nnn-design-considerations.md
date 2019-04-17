@@ -25,7 +25,7 @@ Here's a list of the design decisions behind `nnn`:
   - no child directory panes as at one point only one pane is actively used (parent or child)
   - select child directory when parent dir is visited from child dir
 - No file previews
-  - Mostly boils down to image previews, `sxiv` integrates very well with `nnn`. If the intention is to browse images and set one as wallpaper, `viewnior` is a good option.
+  - Mostly boils down to image previews, `sxiv` integrates very well with `nnn`. Please refer to the section [assigning keyboard shortcuts](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts) in the `sxiv` ArchWiki page to copy the current images' names to the clipboard or set it as the desktop wallpaper.
   - Previewing large files on selection is a wastage of processing power and time. A slow/faulty disk or over the network access makes the experience very painful.
   - It's also a risk to privacy and confidentiality. Users should see only what they *explicitly* want to see.
   - It's not a image viewer or pager or editor. There are excellent utilities which specialize in those areas and can be integrated easily.
