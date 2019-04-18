@@ -37,7 +37,7 @@ Along with default copy, `nnn` can pipe the absolute path of the current file or
 
 To inform `nnn` of the executable copier script location:
 
-    export NNN_COPIER="/path/to/copier"
+    export NNN_COPIER="/absolute/path/to/copier"
 
 #### grab selection manually
 
