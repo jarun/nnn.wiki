@@ -2,7 +2,7 @@
 
 `nnn` supports [plugins](https://github.com/jarun/nnn/tree/master/plugins) to extend capabilities for specific use cases.
 
-Here's a list of the design decisions behind `nnn`:
+Here's a list of the design decisions driving the core `nnn` program:
 
 - Clean and clutter-free single-window view focused on content
 - One utility instead of multiple utilities for related tasks e.g.
