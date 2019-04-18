@@ -111,7 +111,7 @@ You can launch `nnn` in your favorite terminal with a keypress anytime. See [iss
 
 ### browse images
 
-`nnn` doesn't support inline previews. However, you can use the sample script [`sxiv.sh`](https://github.com/jarun/nnn/blob/master/user-scripts/sxiv.sh) (needs `sxiv`) to browse a directory of images.
+You can use the sample script [`sxiv.sh`](https://github.com/jarun/nnn/blob/master/user-scripts/sxiv.sh) (needs `sxiv`) to browse mages in a directory, set wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts)).
 
 ### show cp mv progress
 
