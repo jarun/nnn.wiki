@@ -33,7 +33,7 @@ NOTE: Bookmark keys should be **single-character** to use them in combination wi
 
 #### to clipboard
 
-Along with default copy, `nnn` can pipe the absolute path of the current file or multiple files to a copier script. For example, you can use `xsel` on Linux or `pbcopy` on macOS. Here's a sample [copier script](https://github.com/jarun/nnn/blob/master/user-scripts/copier.sh).
+Along with default copy, `nnn` can pipe the absolute path of the current file or multiple files to a copier script. For example, you can use `xsel` on Linux or `pbcopy` on macOS. There's a sample [copier script](https://github.com/jarun/nnn/blob/master/scripts/clipboard-copier/copier) you can edit for your OS.
 
 To inform `nnn` of the executable copier script location:
 
