@@ -7,7 +7,7 @@
 - [cd on quit](#cd-on-quit)
 - [(neo)vim plugin](#neovim-plugin)
 - [file picker](#file-picker)
-- [launch shortcut](#launch-shortcut)
+- [default file manager](#default-file-manager)
 - [browse images](#browse-images)
 - [show cp mv progress](#show-cp-mv-progress)
 - [launch applications](#launch-applications)
@@ -105,9 +105,9 @@ Notes:
 - pressing <kbd>Enter</kbd> on a directory enters it; when trying to pick a directory, e.g. to pipe to `cd`, use single file selection and press <kbd>q</kbd>
 - to discard selection and quit, press <kbd>^G</kbd>
 
-### launch shortcut
+### default file manager
 
-You can launch `nnn` in your favorite terminal with a keypress anytime. See [issue #224](https://github.com/jarun/nnn/issues/224) for configuration details.
+Configuration details to set up `nnn` as the default file manager or a keybind to launch `nnn` are [here](https://github.com/jarun/nnn/wiki/nnn-as-default-file-manager).
 
 ### browse images
 
