@@ -182,9 +182,11 @@ The terminal locker is disabled by default. To set the wait time in seconds, use
 
 ### hot-plugged drives
 
-Enable volume management in your DE file manager and set removable drives or media to be auto-mounted when inserted. Then visit the usual mount point location (`/mnt` or `/media/user`) in `nnn`.
+External storage devices can be (un)mounted using the plugin [nmount](https://github.com/jarun/nnn/blob/master/plugins/nmount).
 
-To (un)mount manually:
+For automatic mounts, enable volume management in your DE file manager and set removable drives or media to be auto-mounted when inserted. Then visit the usual mount point location (`/mnt` or `/media/user`) in `nnn`.
+
+To (un)mount manually using commands:
 
     lsblk
     udisksctl mount -b /dev/sdXn
