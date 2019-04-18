@@ -130,7 +130,9 @@ Then export the required variable.
 
 ### launch applications
 
-Applications can be launched from the _run a command_ prompt. Use `&` to launch GUI applications in the background.
+GUI applications can be launched using a drop-down menu if you have [nlaunch](https://github.com/jarun/nnn/blob/master/scripts/nlaunch/nlaunch) in your `$PATH`.
+
+Otherwise, applications can be launched from the _run a command_ prompt. Use `&` to launch GUI applications in the background so you can continue using `nnn`.
 
 ### change dir color
 
