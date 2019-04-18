@@ -37,7 +37,7 @@ Along with default copy, `nnn` can pipe the absolute path of the current file or
 
 To inform `nnn` of the executable copier script location:
 
-    export NNN_COPIER="/path/to/copier.sh"
+    export NNN_COPIER="/path/to/copier"
 
 #### grab selection manually
 
@@ -93,7 +93,7 @@ Note: The extra key to _cd on quit_ is to avoid writing to a file every time `nn
 
 ### file picker
 
-To use `nnn` as a file picker and redirect the output to other programs, use [picker.sh](https://github.com/jarun/nnn/blob/master/user-scripts/picker.sh).
+To use `nnn` as a file picker and redirect the output to other programs, use [picker](https://github.com/jarun/nnn/blob/master/plugins/picker).
 
 Ways to pick files:
 
@@ -111,7 +111,7 @@ Configuration details to set up `nnn` as the default file manager or a keybind t
 
 ### browse images
 
-You can use the sample script [`sxiv.sh`](https://github.com/jarun/nnn/blob/master/user-scripts/sxiv.sh) (needs `sxiv`) to browse mages in a directory, set wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts)).
+You can use the plugin [`sxiv`](https://github.com/jarun/nnn/blob/master/plugins/sxiv) (needs `sxiv`) to browse mages in a directory, set wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts)).
 
 ### show cp mv progress
 
