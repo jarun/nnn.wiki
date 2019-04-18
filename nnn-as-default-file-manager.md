@@ -36,7 +36,7 @@ xfce4-terminal -e "nwrap $@"
 
 Make the script executable and drop `nnnfm` in your `PATH`.
 
-You can now optionally set a **keybind to launch** `nnnfm` from your DE settings.
+You can now optionally **_set a keybind to launch_** `nnnfm` from your DE settings.
 
 #### Create the nnn.desktop file
 
