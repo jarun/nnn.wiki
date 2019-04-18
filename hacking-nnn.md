@@ -27,7 +27,7 @@ Set environment variable `NNN_BMS` as a string of `key_char:location` pairs (max
 
     export NNN_BMS='d:~/Documents;u:/home/user/Cam Uploads;D:~/Downloads/'
 
-NOTE: Bookmark keys should be single-character to use them in combination with the Leader key.
+NOTE: Bookmark keys should be **single-character** to use them in combination with the Leader key.
 
 ### copy file paths
 
