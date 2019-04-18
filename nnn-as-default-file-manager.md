@@ -10,10 +10,10 @@ $ cat /usr/local/bin/nwrap
 # (cat ~/.cache/wal/sequences &)
 
 export NNN_USE_EDITOR=1
-export NNN_BMS="D:~/Downloads;v:~/Videos;s:~/Downloads/packages/user-scripts/"
+export NNN_BMS="D:~/Downloads;v:~/Videos"
 export NNN_CONTEXT_COLORS="5236"
 export NNN_IDLE_TIMEOUT=900
-export NNN_SCRIPT_DIR=/home/vaio/Downloads/packages/user-scripts
+export NNN_SCRIPT_DIR=/home/vaio/Downloads/packages/plugins
 export NNN_PLAIN_FILTER=1
 export NNN_NOTE='/home/vaio/.note'
 export NNN_OPS_PROG=1
