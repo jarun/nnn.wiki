@@ -41,26 +41,24 @@ To inform `nnn` of the executable copier script location:
 
 #### grab selection manually
 
-NOTE: In the following examples we assume the copy file is at `/home/user/.nnncp`.
-
 The file paths are `NUL`-terminated, so additional processing is required to make them usable.
 
 To get a space-separated list of the file paths in selection:
 
-    cat /home/user/.nnncp | xargs -0 echo
+    cat ~/.config/nnn/.selection | xargs -0 echo
 
 To get a newline-separated list of the file paths in selection:
 
     # bash/zsh
-    ls -ltr `cat /home/user/.nnncp | tr '\0' '\n'`
-    ls -ltr $(cat /home/user/.nnncp | tr '\0' '\n')
+    ls -ltr `cat ~/.config/nnn/.selection | tr '\0' '\n'`
+    ls -ltr $(cat ~/.config/nnn/.selection | tr '\0' '\n')
 
     # fish
-    ls -ltr (cat /home/user/.nnncp | tr '\0' '\n')
+    ls -ltr (cat ~/.config/nnn/.selection | tr '\0' '\n')
 
 An alias may be handy, e.g. when you want to copy selection at the _run a command_ prompt:
 
-    alias ncp="cat /home/user/.nnncp | tr '\0' '\n'"
+    alias ncp="cat ~/.config/nnn/.selection | tr '\0' '\n'"
 
 so you can easily handle files together (**even at the `nnn` command prompt!**):
 
