@@ -8,15 +8,10 @@
 
 ### Copy to Windows clipboard
 
-- Edit and save copier script `copier.sh`
-
-      #!/bin/sh
-      # Cygwin copier script
-
-      cat ~/.nnncp | xargs -0 | clip
+- Edit (for Cygwin) and save [copier script](https://github.com/jarun/nnn/blob/master/scripts/clipboard-copier/copier).
 - Make the script executable:
 
-      chmod +x /path/to/copier.sh
+      chmod +x /path/to/copier
 - export `NNN_COPIER`:
 
-      export NNN_COPIER="/path/to/copier.sh"
+      export NNN_COPIER="/path/to/copier"
