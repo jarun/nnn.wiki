@@ -3,15 +3,10 @@
 - Install the `termux-api` package
 
       pkg in termux-api
-- Edit and save copier script `copier.sh`
-
-      #!/bin/sh
-      # Termux copier script
-
-      cat /data/data/com.termux/files/home/.nnncp | xargs -0 | termux-clipboard-set
+- Edit (for Termux) and save the [copier script](https://github.com/jarun/nnn/blob/master/scripts/clipboard-copier/copier)
 - Make the script executable:
 
-      chmod +x /path/to/copier.sh
+      chmod +x /path/to/copier
 - export `NNN_COPIER`:
 
-      export NNN_COPIER="/path/to/copier.sh"
+      export NNN_COPIER="/path/to/copier"
