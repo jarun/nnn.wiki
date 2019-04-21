@@ -13,11 +13,10 @@ export NNN_USE_EDITOR=1
 export NNN_BMS="D:~/Downloads;v:~/Videos"
 export NNN_CONTEXT_COLORS="5236"
 export NNN_IDLE_TIMEOUT=900
-export NNN_PLUGIN_DIR=/home/vaio/Downloads/packages/nnn-plugins
 export NNN_PLAIN_FILTER=1
 export NNN_NOTE='/home/vaio/.note'
 export NNN_OPS_PROG=1
-alias ncp="cat ~/.nnncp | tr '\0' '\n'"
+alias ncp="cat ~/.config/nnn/.selection | tr '\0' '\n'"
 
 # Start nnn with your preferred options
 nnn -isl "$@"
