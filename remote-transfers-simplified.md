@@ -37,7 +37,7 @@ We will use a generic lftp setup example using lftp aliases which you can follow
 2. Create aliases in `~/.lftprc` to transfer files:
 
        # get nnn selection and write the `put` command in a file
-       alias lst "!cat ~/.nnncp | xargs -0 -I fname echo "put" \'fname\' > files.lftp"
+       alias lst "!cat ~/.config/nnn/.selection | xargs -0 -I fname echo "put" \'fname\' > files.lftp"
 
        # upload the files to the directory uploads
        alias mv "source files.lftp; !rm files.lftp"
