@@ -4,7 +4,7 @@
 
 ```
 $ cat /usr/local/bin/nwrap
-#! /bin/sh
+#!/bin/sh
 
 # If you use pywal, you need to restore the scheme here
 # (cat ~/.cache/wal/sequences &)
@@ -28,7 +28,7 @@ Make the script executable with `chmod +x nwrap` and drop `nwrap` in your `PATH`
 
 ```
 $ cat /usr/local/bin/nnnfm
-#! /bin/sh
+#!/bin/sh
 
 xfce4-terminal -e "nwrap $@"
 ```
