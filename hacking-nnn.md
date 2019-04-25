@@ -18,7 +18,6 @@
 - [take quick notes](#take-quick-notes)
 - [prompt shortcuts](#prompt-shortcuts)
 - [set idle timeout](#set-idle-timeout)
-- [hot-plugged drives](#hot-plugged-drives)
 - [dot files on top](#dot-files-on-top)
 
 ### add bookmarks
@@ -177,19 +176,6 @@ To exit the command prompt (uses libreadline), clear the input and press <kbd>En
 ### set idle timeout
 
 The terminal locker is disabled by default. To set the wait time in seconds, use environment variable `NNN_IDLE_TIMEOUT`.
-
-### hot-plugged drives
-
-External storage devices can be (un)mounted using the plugin [nmount](https://github.com/jarun/nnn/blob/master/plugins/nmount).
-
-For automatic mounts, enable volume management in your DE file manager and set removable drives or media to be auto-mounted when inserted. Then visit the usual mount point location (`/mnt` or `/media/user`) in `nnn`.
-
-To (un)mount manually using commands:
-
-    lsblk
-    udisksctl mount -b /dev/sdXn
-    udisksctl unmount -b /dev/sdXn
-    udisksctl power-off -b /dev/sdXn
 
 ### dot files on top
 
