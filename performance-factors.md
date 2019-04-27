@@ -35,7 +35,7 @@ Stripped binary (or script) size and memory usage of `nnn` and some other popula
 Performance comparison with `ls` when listing a directory with 2083 files (listing in `nnn` takes less than 50% time):
 
 ```
-~/G/nnn$ time strace -c nnn /usr/bin | wc -l
+$ time strace -c nnn /usr/bin | wc -l
 % time     seconds  usecs/call     calls    errors syscall
 ------ ----------- ----------- --------- --------- ----------------
  82.70    0.008177           4      2083           newfstatat
@@ -68,7 +68,7 @@ Performance comparison with `ls` when listing a directory with 2083 files (listi
 0inputs+0outputs (0major+544minor)pagefaults 0swaps
 
 
-~/G/nnn$ time strace -c ls -l /usr/bin | wc -l
+$ time strace -c ls -l /usr/bin | wc -l
 % time     seconds  usecs/call     calls    errors syscall
 ------ ----------- ----------- --------- --------- ----------------
  33.63    0.006839           3      2084           lstat
