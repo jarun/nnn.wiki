@@ -32,7 +32,9 @@ Stripped binary (or script) size and memory usage of `nnn` and some other popula
 <b>  55K</b>   15740  <b> 4348</b>   2460 S   0.1   nnn -S
 </pre>
 
-Performance comparison with `ls` when listing a directory with 2083 files (listing in `nnn` takes less than 50% time):
+#### nnn vs. ls
+
+In a sample one-shot run, to list a directory with 2083 files `nnn` took less than 50% time:
 
 ```
 $ time nnn /usr/bin
