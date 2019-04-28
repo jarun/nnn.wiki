@@ -127,7 +127,7 @@ Then export the required variable.
 
 ### launch applications
 
-GUI applications can be launched using a drop-down menu if you have [`nlaunch`](https://github.com/jarun/nnn/blob/master/scripts/nlaunch/nlaunch) in your `$PATH`.
+GUI applications can be launched using a drop-down menu if you have [`nlaunch`](https://github.com/jarun/nnn/tree/master/scripts/nlaunch) in your `$PATH`.
 
 Otherwise, applications can be launched from the _run a command_ prompt. Use `&` to launch GUI applications in the background so you can continue using `nnn`.
 
