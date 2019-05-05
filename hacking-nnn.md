@@ -68,7 +68,7 @@ GUI applications can be launched using a drop-down menu if you have [`nlaunch`](
 
 If you are not using `nlaunch`, applications can be launched from the prompt. Use `&` to launch GUI applications in the background so you can continue using `nnn`.
 
-Note that you can also launch an instance of your favorite terminal in the current directory (_open terminal here..._) this way.
+Note that you can also launch an instance of your favorite terminal in the current directory (_**open terminal here...**_) this way.
 
 ### prompt shortcuts
 
