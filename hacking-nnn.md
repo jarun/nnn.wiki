@@ -7,15 +7,15 @@
 - [default file manager](#default-file-manager)
 - [browse images](#browse-images)
 - [take quick notes](#take-quick-notes)
+- [launch applications](#launch-applications)
 - [prompt shortcuts](#prompt-shortcuts)
 - [copy file paths](#copy-file-paths)
   - [to clipboard](#to-clipboard)
   - [grab selection manually](#grab-selection-manually)
 - [file picker](#file-picker)
 - [show cp mv progress](#show-cp-mv-progress)
-- [launch applications](#launch-applications)
 - [integrate patool](#integrate-patool)
-- [creating links](#creating-links)
+- [creating batch links](#creating-batch-links)
 - [remote transfers](#remote-transfers)
 - [set idle timeout](#set-idle-timeout)
 - [dot files on top](#dot-files-on-top)
@@ -61,6 +61,14 @@ Set the **_absolute_** path of a file to take quick notes and reminders anytime:
     export NNN_NOTE='/home/user/.mynotes'
 
 Tip: To keep the file synced across systems you may want to specify a file synced by a cloud storage service or stored in a network share.
+
+### launch applications
+
+GUI applications can be launched using a drop-down menu if you have [`nlaunch`](https://github.com/jarun/nnn/tree/master/scripts/nlaunch) in your `$PATH`.
+
+If you are not using `nlaunch`, applications can be launched from the prompt. Use `&` to launch GUI applications in the background so you can continue using `nnn`.
+
+Note that you can also launch an instance of your favorite terminal in the current directory (_open terminal here..._) this way.
 
 ### prompt shortcuts
 
@@ -145,17 +153,11 @@ Then export the required variable.
 
     export NNN_CP_MV_PROG=1
 
-### launch applications
-
-GUI applications can be launched using a drop-down menu if you have [`nlaunch`](https://github.com/jarun/nnn/tree/master/scripts/nlaunch) in your `$PATH`.
-
-If you are not using `nlaunch`, applications can be launched from the prompt. Use `&` to launch GUI applications in the background so you can continue using `nnn`.
-
 ### integrate patool
 
 On systems where `atool` is not available but `patool` is, drop two copies of the Python3 script [natool](https://github.com/jarun/nnn/tree/master/scripts/natool) as `atool` and `apack` somewhere in `$PATH`.
 
-### creating links
+### creating batch links
 
 To create symbolic or hard links in batch:
 
