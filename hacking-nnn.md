@@ -12,7 +12,6 @@
 - [file picker](#file-picker)
 - [show cp mv progress](#show-cp-mv-progress)
 - [launch applications](#launch-applications)
-- [change dir color](#change-dir-color)
 - [integrate patool](#integrate-patool)
 - [creating links](#creating-links)
 - [remote transfers](#remote-transfers)
@@ -135,14 +134,6 @@ Then export the required variable.
 GUI applications can be launched using a drop-down menu if you have [`nlaunch`](https://github.com/jarun/nnn/tree/master/scripts/nlaunch) in your `$PATH`.
 
 If you are not using `nlaunch`, applications can be launched from the prompt. Use `&` to launch GUI applications in the background so you can continue using `nnn`.
-
-### change dir color
-
-The default color for directories is blue. Option `-c` accepts color codes from 0 to 7 to use a different color:
-
-    0-black, 1-red, 2-green, 3-yellow, 4-blue, 5-magenta, 6-cyan, 7-white
-
-Any other value disables colored directories.
 
 ### integrate patool
 
