@@ -1,14 +1,15 @@
 #### INDEX
 
 - [add bookmarks](#add-bookmarks)
+- [cd on quit](#cd-on-quit)
+- [(neo)vim plugin](#neovim-plugin)
+- [open as root](#open-as-root)
+- [default file manager](#default-file-manager)
+- [browse images](#browse-images)
 - [copy file paths](#copy-file-paths)
   - [to clipboard](#to-clipboard)
   - [grab selection manually](#grab-selection-manually)
-- [cd on quit](#cd-on-quit)
-- [(neo)vim plugin](#neovim-plugin)
 - [file picker](#file-picker)
-- [default file manager](#default-file-manager)
-- [browse images](#browse-images)
 - [show cp mv progress](#show-cp-mv-progress)
 - [launch applications](#launch-applications)
 - [change dir color](#change-dir-color)
@@ -27,6 +28,32 @@ Set environment variable `NNN_BMS` as a string of `key_char:location` pairs (max
     export NNN_BMS='d:~/Documents;u:/home/user/Cam Uploads;D:~/Downloads/'
 
 NOTE: Bookmark keys should be **single-character** to use them in combination with the Leader key.
+
+### cd on quit
+
+To quit `nnn` and switch to the directory last opened follow the instructions below.
+
+Pick the appropriate file for your shell from [`scripts/quitcd`](https://github.com/jarun/nnn/tree/master/scripts/quitcd) and add the contents to your shell's rc file. You'll need to spawn a new shell for the change to take effect. You should start `nnn` as `n` (or modify the function name to something else). To change directory on quit press `^G` while exiting.
+
+As you might notice, `nnn` uses the environment variable `NNN_TMPFILE` to write the last visited directory path. You can change it.
+
+Note: The extra key to _cd on quit_ is to avoid writing to a file every time `nnn` quits. This also gives the user the flexibility to choose which directory (s)he wants to land into after starting `nnn` rather than having it decided beforehand.
+
+### (neo)vim plugin
+
+`nnn` can be used as a file picker/chooser within vim or neovim. Find the plugin [here](https://github.com/mcchrish/nnn.vim).
+
+### open as root
+
+If you are a sudoer, open a new instance of `nnn` from the prompt with `sudo nnn`.
+
+### default file manager
+
+Configuration details to set up `nnn` as the default file manager or a keybind to launch `nnn` are [here](https://github.com/jarun/nnn/wiki/nnn-as-default-file-manager).
+
+### browse images
+
+You can use the plugin [`sxiv`](https://github.com/jarun/nnn/blob/master/plugins/sxiv) (needs `sxiv`) to browse mages in a directory, set wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts)).
 
 ### copy file paths
 
@@ -74,20 +101,6 @@ To get the list in a file:
 
     ncp > out.txt
 
-### cd on quit
-
-To quit `nnn` and switch to the directory last opened follow the instructions below.
-
-Pick the appropriate file for your shell from [`scripts/quitcd`](https://github.com/jarun/nnn/tree/master/scripts/quitcd) and add the contents to your shell's rc file. You'll need to spawn a new shell for the change to take effect. You should start `nnn` as `n` (or modify the function name to something else). To change directory on quit press `^G` while exiting.
-
-As you might notice, `nnn` uses the environment variable `NNN_TMPFILE` to write the last visited directory path. You can change it.
-
-Note: The extra key to _cd on quit_ is to avoid writing to a file every time `nnn` quits. This also gives the user the flexibility to choose which directory (s)he wants to land into after starting `nnn` rather than having it decided beforehand.
-
-### (neo)vim plugin
-
-`nnn` can be used as a file picker/chooser within vim or neovim. Find the plugin [here](https://github.com/mcchrish/nnn.vim).
-
 ### file picker
 
 To use `nnn` as a file picker and redirect the output to other programs, use [picker](https://github.com/jarun/nnn/blob/master/plugins/picker).
@@ -101,14 +114,6 @@ Notes:
 
 - pressing <kbd>Enter</kbd> on a directory enters it; when trying to pick a directory, e.g. to pipe to `cd`, use single file selection and press <kbd>q</kbd>
 - to discard selection and quit, press <kbd>^G</kbd>
-
-### default file manager
-
-Configuration details to set up `nnn` as the default file manager or a keybind to launch `nnn` are [here](https://github.com/jarun/nnn/wiki/nnn-as-default-file-manager).
-
-### browse images
-
-You can use the plugin [`sxiv`](https://github.com/jarun/nnn/blob/master/plugins/sxiv) (needs `sxiv`) to browse mages in a directory, set wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts)).
 
 ### show cp mv progress
 
@@ -129,7 +134,7 @@ Then export the required variable.
 
 GUI applications can be launched using a drop-down menu if you have [`nlaunch`](https://github.com/jarun/nnn/tree/master/scripts/nlaunch) in your `$PATH`.
 
-Otherwise, applications can be launched from the _run a command_ prompt. Use `&` to launch GUI applications in the background so you can continue using `nnn`.
+If you are not using `nlaunch`, applications can be launched from the prompt. Use `&` to launch GUI applications in the background so you can continue using `nnn`.
 
 ### change dir color
 
