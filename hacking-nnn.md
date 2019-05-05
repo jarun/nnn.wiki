@@ -6,6 +6,8 @@
 - [open as root](#open-as-root)
 - [default file manager](#default-file-manager)
 - [browse images](#browse-images)
+- [take quick notes](#take-quick-notes)
+- [prompt shortcuts](#prompt-shortcuts)
 - [copy file paths](#copy-file-paths)
   - [to clipboard](#to-clipboard)
   - [grab selection manually](#grab-selection-manually)
@@ -15,8 +17,6 @@
 - [integrate patool](#integrate-patool)
 - [creating links](#creating-links)
 - [remote transfers](#remote-transfers)
-- [take quick notes](#take-quick-notes)
-- [prompt shortcuts](#prompt-shortcuts)
 - [set idle timeout](#set-idle-timeout)
 - [dot files on top](#dot-files-on-top)
 
@@ -53,6 +53,22 @@ Configuration details to set up `nnn` as the default file manager or a keybind t
 ### browse images
 
 You can use the plugin [`sxiv`](https://github.com/jarun/nnn/blob/master/plugins/sxiv) (needs `sxiv`) to browse mages in a directory, set wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts)).
+
+### take quick notes
+
+Set the **_absolute_** path of a file to take quick notes and reminders anytime:
+
+    export NNN_NOTE='/home/user/.mynotes'
+
+Tip: To keep the file synced across systems you may want to specify a file synced by a cloud storage service or stored in a network share.
+
+### prompt shortcuts
+
+The prompts (expect the filter prompt) support some bash-like command-line shortcuts - <kbd>^A</kbd> (or <kbd>Home</kbd>), <kbd>^E</kbd> (or <kbd>End</kbd>), <kbd>^U</kbd>.
+
+Key <kbd>^L</kbd> clears and <kbd>Esc</kbd> exits all prompts (except the command prompt).
+
+To exit the command prompt (uses libreadline), clear the input and press <kbd>Enter</kbd> or <kbd>^D</kbd>.
 
 ### copy file paths
 
@@ -151,23 +167,9 @@ To create symbolic or hard links in batch:
 
 ### remote transfers
 
-lftp can be used with `nnn` for automated remote transfers or copying a selection to a server. Visit the [wiki page](https://github.com/jarun/nnn/wiki/remote-transfers-simplified) for more details on the integration.
+`nnn` can mount remotes over SSHFS. For servers you connect to regularly it's a super simple solution to transfer files.
 
-### take quick notes
-
-Set the **_absolute_** path of a file to take quick notes and reminders anytime:
-
-    export NNN_NOTE='/home/user/.mynotes'
-
-Tip: To keep the file synced across systems you may want to specify a file synced by a cloud storage service or stored in a network share.
-
-### prompt shortcuts
-
-The prompts (expect the filter prompt) support some bash-like command-line shortcuts - <kbd>^A</kbd> (or <kbd>Home</kbd>), <kbd>^E</kbd> (or <kbd>End</kbd>), <kbd>^U</kbd>.
-
-Key <kbd>^L</kbd> clears and <kbd>Esc</kbd> exits all prompts (except the command prompt).
-
-To exit the command prompt (uses libreadline), clear the input and press <kbd>Enter</kbd> or <kbd>^D</kbd>.
+For infrequent servers, lftp can be used with `nnn` for automated remote transfers or copying a selection to a server. Visit the [wiki page](https://github.com/jarun/nnn/wiki/remote-transfers-simplified) for more details on the integration.
 
 ### set idle timeout
 
