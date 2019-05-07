@@ -42,6 +42,6 @@ $ time ls -l /usr/bin
 - static routines
 - controlled binary size (~50KB)
 - `O3` level compiler optimization
-- 0-warning statically-analyzed code (forced `-Wall -Wextra -Werror` in Travis CI)
+- 0-warning statically-analyzed code (forced `-Wall -Wextra -Werror` in CI)
 
 However, we had been most careful not to obfuscate the code. It's reasonably well-documented too!
