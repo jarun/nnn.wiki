@@ -22,7 +22,11 @@ $ time nnn /usr/bin
 $ time ls -l /usr/bin
 0.02user 0.08system 0:00.09elapsed 117%CPU (0avgtext+0avgdata 3696maxresident)k
 0inputs+0outputs (0major+527minor)pagefaults 0swaps
+```
 
+`nnn` roughly makes one-third the calls made by `ls`.
+
+```
 $ time strace -c /usr/local/bin/nnn /usr/bin | wc -l
 % time     seconds  usecs/call     calls    errors syscall
 ------ ----------- ----------- --------- --------- ----------------
