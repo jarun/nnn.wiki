@@ -111,11 +111,10 @@ $ time strace -c ls -l /usr/bin | wc -l
 - all the large buffers are aligned
 - frequently used structures optimized to facilitate SSE quad-instruction support
 - extremely fast routines to calculate and render file size
-- no floating point arithmetic
 - shifts instead of divisions and multiplications (probably done by most modern compilers already)
 - optimized memory usage everywhere, buffer re-use, restricted dynamic memory (de)allocation
 - static routines
-- controlled binary size (~50KB)
+- controlled binary size (~55KB)
 - `O3` level compiler optimization
 - 0-warning statically-analyzed code (forced `-Wall -Wextra -Werror` in CI)
 
