@@ -20,7 +20,6 @@ Here's a list of the design decisions driving the core `nnn` program:
 - Directory updates are disabled in the following modes:
   - disk usage: re-scans are issued on every change in dir
   - filter mode: content refresh is very disruptive in the workflow
-- No mouse support
 - Limited (4) number of contexts; for more, use another instance
   - Note: tmux/GNU screen/terminator/tilix/AltYo/byobu support split views
   - file paths copy-paste should work seamlessly between contexts and instances of `nnn`
@@ -28,6 +27,7 @@ Here's a list of the design decisions driving the core `nnn` program:
   - select child directory when parent dir is visited from child dir
 - No file previews (in core `nnn`)
   - Mostly boils down to image previews, `sxiv` integrates very well with `nnn`. Please refer to the section [assigning keyboard shortcuts](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts) in the `sxiv` ArchWiki page to copy the current images' names to the clipboard or to set it as the desktop wallpaper.
+  - Text preview of PDF files is supported through plugin.
   - Previewing large files on selection is a wastage of processing power and time. A slow/faulty disk or over the network access makes the experience very painful.
   - It's also a risk to privacy and confidentiality. Users should see only what they *explicitly* want to see.
   - It's not a image viewer or pager or editor. There are excellent utilities which specialize in those areas and can be integrated easily.
