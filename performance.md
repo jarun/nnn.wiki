@@ -28,37 +28,37 @@ $ time ls -l /usr/bin
 `nnn` roughly makes one-third the calls made by `ls`.
 
 ```
-$ time strace -c nnn /usr/bin | wc -l
+$ time strace -c /usr/local/bin/nnn /usr/bin | wc -l
 % time     seconds  usecs/call     calls    errors syscall
 ------ ----------- ----------- --------- --------- ----------------
- 89.09    0.013479           7      1990           lstat
-  7.74    0.001171         293         4           getdents
-  0.58    0.000088           6        14           openat
-  0.47    0.000071           3        23         3 ioctl
-  0.40    0.000061          61         1           munmap
-  0.30    0.000046           5        10           brk
-  0.30    0.000045           5        10           mprotect
-  0.23    0.000035           2        15           close
-  0.19    0.000028           3         9           rt_sigaction
-  0.17    0.000025           2        15           fstat
-  0.12    0.000018           3         6           write
-  0.12    0.000018           0        57         1 stat
-  0.09    0.000014           2         9         7 access
-  0.05    0.000008           1         8           read
-  0.05    0.000008           1        14           mmap
-  0.04    0.000006           6         1           inotify_init1
-  0.03    0.000004           2         2           chdir
-  0.03    0.000004           4         1           sysinfo
-  0.00    0.000000           0         1           lseek
+ 92.56    0.014030           7      1989           newfstatat
+  4.95    0.000751         188         4           getdents
+  1.19    0.000180           3        57         1 stat
+  0.53    0.000081          81         1           inotify_add_watch
+  0.15    0.000023           2        15           close
+  0.11    0.000017           2        10           brk
+  0.10    0.000015           1        14           openat
+  0.08    0.000012           2         6           write
+  0.07    0.000010           0        23         3 ioctl
+  0.05    0.000007           0        15           fstat
+  0.05    0.000007           7         1         1 unlink
+  0.04    0.000006           1         8           read
+  0.04    0.000006           0        14           mmap
+  0.04    0.000006           6         1           inotify_rm_watch
+  0.03    0.000005           5         1           sysinfo
+  0.01    0.000002           2         1           lseek
+  0.00    0.000000           0         2           lstat
+  0.00    0.000000           0        10           mprotect
+  0.00    0.000000           0         1           munmap
+  0.00    0.000000           0         9           rt_sigaction
+  0.00    0.000000           0         9         7 access
   0.00    0.000000           0         1           execve
-  0.00    0.000000           0         1         1 unlink
   0.00    0.000000           0         1           arch_prctl
-  0.00    0.000000           0         1           inotify_add_watch
-  0.00    0.000000           0         1           inotify_rm_watch
+  0.00    0.000000           0         1           inotify_init1
 ------ ----------- ----------- --------- --------- ----------------
-100.00    0.015129                  2195        12 total
-0.01user 0.04system 0:00.07elapsed 74%CPU (0avgtext+0avgdata 3536maxresident)k
-4192inputs+0outputs (10major+547minor)pagefaults 0swaps
+100.00    0.015158                  2194        12 total
+0.01user 0.05system 0:00.08elapsed 84%CPU (0avgtext+0avgdata 3524maxresident)k
+4576inputs+0outputs (10major+545minor)pagefaults 0swaps
 0
 
 $ time strace -c ls -l /usr/bin | wc -l
