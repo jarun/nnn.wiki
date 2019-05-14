@@ -61,6 +61,7 @@ $ time strace -c /usr/local/bin/nnn /usr/bin | wc -l
 4576inputs+0outputs (10major+545minor)pagefaults 0swaps
 0
 
+$ export LS_COLORS='ex=00:su=00:sg=00:ca=00:'
 $ time strace -c ls -l /usr/bin | wc -l
 % time     seconds  usecs/call     calls    errors syscall
 ------ ----------- ----------- --------- --------- ----------------
