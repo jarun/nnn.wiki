@@ -24,7 +24,7 @@ $ time ls -l /usr/bin
 0inputs+0outputs (0major+527minor)pagefaults 0swaps
 ```
 
-`nnn` roughly makes one-third the calls made by `ls`.
+`nnn` roughly makes one-third the calls made by `ls` (`$LS_COLORS` set to `ex=00:su=00:sg=00:ca=00:`).
 
 ```
 $ time strace -c /usr/local/bin/nnn /usr/bin | wc -l
