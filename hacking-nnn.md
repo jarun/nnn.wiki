@@ -155,7 +155,7 @@ Then export the required variable.
 
 ### integrate patool
 
-On systems where `atool` is not available but `patool` is, drop two copies of the Python3 script [natool](https://github.com/jarun/nnn/tree/master/scripts/natool) as `atool` and `apack` somewhere in `$PATH`.
+On systems where `atool` is not available but `patool` is, drop a copy of the Python3 script [natool](https://github.com/jarun/nnn/tree/master/scripts/natool) as `atool` somewhere in `$PATH`.
 
 ### creating batch links
 
