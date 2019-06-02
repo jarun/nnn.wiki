@@ -117,6 +117,7 @@ NOTE: Each reading is taken separately at cold boot.
 - extremely fast routines to calculate and render file size
 - shifts instead of divisions and multiplications (probably done by most modern compilers already)
 - optimized memory usage everywhere, buffer re-use, restricted dynamic memory (de)allocation
+- no floating point arithmetic
 - static routines
 - controlled binary size (~55KB)
 - `O3` level compiler optimization
