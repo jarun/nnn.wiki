@@ -34,7 +34,9 @@ To quit `nnn` and switch to the directory last opened follow the instructions be
 
 Pick the appropriate file for your shell from [`scripts/quitcd`](https://github.com/jarun/nnn/tree/master/scripts/quitcd) and add the contents to your shell's rc file. You'll need to spawn a new shell for the change to take effect. You should start `nnn` as `n` (or modify the function name to something else). To change directory on quit press `^G` while exiting.
 
-If opted, `nnn` writes the last working directory to `${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.lastd`).
+If opted, `nnn` writes the last working directory to
+
+    ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.lastd
 
 Note: The extra key to _cd on quit_ is to avoid writing to a file every time `nnn` quits. This also gives the user the flexibility to choose which directory (s)he wants to land into after starting `nnn` rather than having it decided beforehand.
 
