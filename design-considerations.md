@@ -21,7 +21,7 @@ Here's a list of the design decisions driving the core `nnn` program:
   - disk usage: re-scans are issued on every change in dir
   - filter mode: content refresh is very disruptive in the workflow
 - Limited (4) number of contexts; for more, use another instance
-  - Note: tmux/GNU screen/terminator/tilix/AltYo/byobu support split views
+  - Note: dvtm/tmux/GNU screen/terminator/tilix/AltYo/byobu support split views
   - file paths copy-paste should work seamlessly between contexts and instances of `nnn`
   - no child directory panes as at one point only one pane is actively used (parent or child)
   - select child directory when parent dir is visited from child dir
