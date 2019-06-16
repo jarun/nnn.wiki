@@ -3,7 +3,7 @@
 - Install the `termux-api` package
 
       pkg in termux-api
-- Edit (for Termux) and save the [copier script](https://github.com/jarun/nnn/blob/master/scripts/clipboard-copier/copier).
+- Edit (for Termux) and save the [copier script](https://github.com/jarun/nnn/blob/master/misc/clipboard-copier/copier).
 - Make the script executable:
 
       chmod +x /path/to/copier
