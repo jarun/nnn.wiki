@@ -53,7 +53,7 @@ The [nnn toppings](#nnn-toppings) section is outdated and not updated anymore. `
 
 #### File association
   - open with custom application
-  - [nlay](https://github.com/jarun/nnn/wiki/all-about-nlay) - customizable script to handle actions
+  - [nlay](https://github.com/jarun/nnn/tree/master/misc/nlay) - customizable script to handle actions (retired)
   - Support `NNN_USE_EDITOR` to open text files in `EDITOR` (fallback vi)
   - Support `NNN_DE_FILE_MANAGER`
 
@@ -65,4 +65,4 @@ The [nnn toppings](#nnn-toppings) section is outdated and not updated anymore. `
   - Simplify some roundabout procedures
   - Compiler warnings fixed
   - strip the final binary
-  - more on [performance factors](https://github.com/jarun/nnn/wiki/performance-factors)...
+  - more on [performance](https://github.com/jarun/nnn/wiki/performance)...
