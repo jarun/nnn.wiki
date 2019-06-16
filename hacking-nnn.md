@@ -32,7 +32,7 @@ NOTE: Bookmark keys should be **single-character** to use them in combination wi
 
 To quit `nnn` and switch to the directory last opened follow the instructions below.
 
-Pick the appropriate file for your shell from [`scripts/quitcd`](https://github.com/jarun/nnn/tree/master/scripts/quitcd) and add the contents to your shell's rc file. You'll need to spawn a new shell for the change to take effect. You should start `nnn` as `n` (or modify the function name to something else). To change directory on quit press `^G` while exiting.
+Pick the appropriate file for your shell from [`misc/quitcd`](https://github.com/jarun/nnn/tree/master/misc/quitcd) and add the contents to your shell's rc file. You'll need to spawn a new shell for the change to take effect. You should start `nnn` as `n` (or modify the function name to something else). To change directory on quit press `^G` while exiting.
 
 If opted, `nnn` writes the last working directory to
 
@@ -66,7 +66,7 @@ Tip: To keep the file synced across systems you may want to specify a file synce
 
 ### launch applications
 
-GUI applications can be launched using a drop-down menu if you have [`nlaunch`](https://github.com/jarun/nnn/tree/master/scripts/nlaunch) in your `$PATH`.
+GUI applications can be launched using a drop-down menu if you have [`nlaunch`](https://github.com/jarun/nnn/tree/master/misc/nlaunch) in your `$PATH`.
 
 If you are not using `nlaunch`, applications can be launched from the prompt. Use `&` to launch GUI applications in the background so you can continue using `nnn`.
 
@@ -84,7 +84,7 @@ To exit the command prompt (uses libreadline), clear the input and press <kbd>En
 
 #### to clipboard
 
-Along with default copy, `nnn` can pipe the absolute path of the current file or multiple files to a copier script. For example, you can use `xsel` on Linux or `pbcopy` on macOS. There's a sample [copier script](https://github.com/jarun/nnn/blob/master/scripts/clipboard-copier/copier) you can edit for your OS.
+Along with default copy, `nnn` can pipe the absolute path of the current file or multiple files to a copier script. For example, you can use `xsel` on Linux or `pbcopy` on macOS. There's a sample [copier script](https://github.com/jarun/nnn/blob/master/misc/clipboard-copier/copier) you can edit for your OS.
 
 To inform `nnn` of the executable copier script location:
 
@@ -157,7 +157,7 @@ Then export the required variable.
 
 ### integrate patool
 
-On systems where `atool` is not available but `patool` is, drop a copy of the Python3 script [natool](https://github.com/jarun/nnn/tree/master/scripts/natool) as `atool` somewhere in `$PATH`.
+On systems where `atool` is not available but `patool` is, drop a copy of the Python3 script [natool](https://github.com/jarun/nnn/tree/master/misc/natool) as `atool` somewhere in `$PATH`.
 
 ### creating batch links
 
