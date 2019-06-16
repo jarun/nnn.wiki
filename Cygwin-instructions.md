@@ -8,7 +8,7 @@
 
 ### Copy to Windows clipboard
 
-- Edit (for Cygwin) and save [copier script](https://github.com/jarun/nnn/blob/master/scripts/clipboard-copier/copier).
+- Edit (for Cygwin) and save [copier script](https://github.com/jarun/nnn/blob/master/misc/clipboard-copier/copier).
 - Make the script executable:
 
       chmod +x /path/to/copier
