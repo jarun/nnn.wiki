@@ -101,15 +101,15 @@ To get a space-separated list of the file paths in selection:
 To get a newline-separated list of the file paths in selection:
 
     # bash/zsh
-    ls -ltr `cat ~/.config/nnn/.selection | tr '\0' '\n'`
-    ls -ltr $(cat ~/.config/nnn/.selection | tr '\0' '\n')
+    ls -ltr `cat ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection | tr '\0' '\n'`
+    ls -ltr $(cat ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection | tr '\0' '\n')
 
     # fish
-    ls -ltr (cat ~/.config/nnn/.selection | tr '\0' '\n')
+    ls -ltr (cat ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection | tr '\0' '\n')
 
 An alias may be handy, e.g. when you want to copy selection at the _run a command_ prompt:
 
-    alias ncp="cat ~/.config/nnn/.selection | tr '\0' '\n'"
+    alias ncp="cat ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection | tr '\0' '\n'"
 
 so you can easily handle files together (**even at the `nnn` command prompt!**):
 
