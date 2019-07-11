@@ -48,6 +48,10 @@ Note: The extra key to _cd on quit_ is to avoid writing to a file every time `nn
 
 If you are a sudoer, open a new instance of `nnn` from the prompt with `sudo nnn`.
 
+You can also have a short and sweet (but powerful) alias (which also works at the `nnn` prompt):
+
+    alias N='sudo nnn -disl'
+
 ### default file manager
 
 Configuration details to set up `nnn` as the default file manager or a keybind to launch `nnn` are [here](https://github.com/jarun/nnn/wiki/nnn-as-default-file-manager).
@@ -139,6 +143,15 @@ Notes:
 
 - pressing <kbd>Enter</kbd> on a directory enters it; when trying to pick a directory, e.g. to pipe to `cd`, use single file selection and press <kbd>q</kbd>
 - to discard selection and quit, press <kbd>^G</kbd>
+
+Sample picker mode use case:
+
+```
+$ ls -l $(nnn -p -)
+-rw-rw-r-- 1 vaio vaio 14722 Jul 10 07:24 /home/vaio/GitHub/nnn/CHANGELOG
+-rw-rw-r-- 1 vaio vaio  1472 Jul  7 21:49 /home/vaio/GitHub/nnn/LICENSE
+-rw-rw-r-- 1 vaio vaio  1697 Jul 10 07:24 /home/vaio/GitHub/nnn/Makefile
+```
 
 ### show cp mv progress
 
