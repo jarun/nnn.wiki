@@ -153,6 +153,10 @@ $ ls -l $(nnn -p -)
 -rw-rw-r-- 1 vaio vaio  1697 Jul 10 07:24 /home/vaio/GitHub/nnn/Makefile
 ```
 
+```
+$ neomutt -a $(nnn -p -) ...
+```
+
 ### show cp mv progress
 
 **NOTE:** BSD and macOS users can press <kbd>^T</kbd> to check the progress.
