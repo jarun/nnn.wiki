@@ -147,7 +147,7 @@ Notes:
 Example picker mode use cases:
 
 ```
-// List some files
+// list some files
 $ ls -l $(nnn -p -)
 -rw-rw-r-- 1 vaio vaio 14722 Jul 10 07:24 /home/vaio/GitHub/nnn/CHANGELOG
 -rw-rw-r-- 1 vaio vaio  1472 Jul  7 21:49 /home/vaio/GitHub/nnn/LICENSE
@@ -157,6 +157,11 @@ $ ls -l $(nnn -p -)
 ```
 // Attach some files and send a mail
 $ neomutt -a $(nnn -p -) ...
+```
+
+```
+// append some files to MOC playlist
+$ mocp -a $(nnn -p -)
 ```
 
 ### show cp mv progress
