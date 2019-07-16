@@ -2,12 +2,14 @@
 
 - [add bookmarks](#add-bookmarks)
 - [cd on quit](#cd-on-quit)
+- [Shell depth indicator](#Shell-depth-indicator)
 - [(neo)vim plugin](#neovim-plugin)
 - [open as root](#open-as-root)
 - [default file manager](#default-file-manager)
 - [browse images](#browse-images)
 - [take quick notes](#take-quick-notes)
 - [launch applications](#launch-applications)
+- [Create your own plugins](#Create-your-own-plugins)
 - [prompt shortcuts](#prompt-shortcuts)
 - [copy file paths](#copy-file-paths)
   - [to clipboard](#to-clipboard)
@@ -85,6 +87,15 @@ GUI applications can be launched using a drop-down menu if you have [`nlaunch`](
 If you are not using `nlaunch`, applications can be launched from the prompt. Use `&` to launch GUI applications in the background so you can continue using `nnn`.
 
 Note that you can also launch an instance of your favorite terminal in the current directory (_**open terminal here...**_) this way.
+
+### Create your own plugins
+
+You can create your own plugins by putting them in `${XDG_CONFIG_HOME:-$HOME/.config}/nnn/plugins`. For example you could create a executable shell script `git-changes`:
+
+    #!/usr/bin/env sh
+    git log -p -- "$@"
+
+And then trigger it by hitting the key `R` and selecting `git-changes` which will conveniently show the git log of changes to the particular file along with the code for a quick and easy review. 
 
 ### prompt shortcuts
 
