@@ -2,14 +2,14 @@
 
 - [add bookmarks](#add-bookmarks)
 - [cd on quit](#cd-on-quit)
-- [Shell depth indicator](#Shell-depth-indicator)
+- [shell depth indicator](#shell-depth-indicator)
 - [(neo)vim plugin](#neovim-plugin)
 - [open as root](#open-as-root)
 - [default file manager](#default-file-manager)
 - [browse images](#browse-images)
 - [take quick notes](#take-quick-notes)
 - [launch applications](#launch-applications)
-- [Create your own plugins](#Create-your-own-plugins)
+- [create your own plugins](#create-your-own-plugins)
 - [prompt shortcuts](#prompt-shortcuts)
 - [copy file paths](#copy-file-paths)
   - [to clipboard](#to-clipboard)
@@ -42,7 +42,7 @@ If opted, `nnn` writes the last working directory to
 
 Note: The extra key to _cd on quit_ is to avoid writing to a file every time `nnn` quits. This also gives the user the flexibility to choose which directory (s)he wants to land into after starting `nnn` rather than having it decided beforehand.
 
-### Shell depth indicator
+### shell depth indicator
 
 If you use `!` to spawn a shell in the current directory, it could be nice to add: 
 
@@ -88,7 +88,7 @@ If you are not using `nlaunch`, applications can be launched from the prompt. Us
 
 Note that you can also launch an instance of your favorite terminal in the current directory (_**open terminal here...**_) this way.
 
-### Create your own plugins
+### create your own plugins
 
 You can create your own plugins by putting them in `${XDG_CONFIG_HOME:-$HOME/.config}/nnn/plugins`. For example you could create a executable shell script `git-changes`:
 
