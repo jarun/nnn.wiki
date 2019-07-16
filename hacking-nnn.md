@@ -70,7 +70,9 @@ Configuration details to set up `nnn` as the default file manager or a keybind t
 
 ### browse images
 
-You can use the plugin [`sxiv`](https://github.com/jarun/nnn/blob/master/plugins/sxiv) (needs `sxiv`) to browse mages in a directory, set wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts)).
+The plugin `sxiv` (needs `sxiv`) is particualrly useful to browse mages in a directory, set wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts)).
+
+There are 2 additional plugins - `viuimg` (browse images directly in the terminal) and `thumb` (show image thumbnails in the terminal (needs `lsix`) to cater to images.
 
 ### take quick notes
 
