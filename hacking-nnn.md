@@ -87,7 +87,7 @@ and then have the file on some path, say:
 
 And then add:
 
-    export PAGER=less``
+    export PAGER=less
     [ -r "$HOME/git/lesspipe/lesspipe.sh" ] && export LESSOPEN="| $HOME/git/lesspipe/lesspipe.sh %s"
 
 To your `~/.bashrc` or your shell rc.
