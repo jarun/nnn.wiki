@@ -119,6 +119,6 @@ NOTE: Each reading is taken separately at cold boot.
 - optimized memory usage everywhere, buffer re-use, restricted dynamic memory (de)allocation
 - no floating point arithmetic
 - static routines
-- controlled binary size (~55KB)
+- controlled binary size (~58KB)
 - `O3` level compiler optimization
 - 0-warning statically-analyzed code (forced `-Wall -Wextra -Werror` in CI)
