@@ -105,7 +105,7 @@ NOTE: Each reading is taken separately at cold boot.
 
 #### OPTIMIZATION
 
-`nnn` uses highly optimized algorithms. Some of the significant factors are listed below:
+`nnn` uses highly optimized algorithms for performance. Some of the significant factors are listed below:
 
 - quicksort with pre-filters to sort files based on filename, modification time, size etc.
 - 0 fragmentation - no byte loss while saving file name of directory entries
