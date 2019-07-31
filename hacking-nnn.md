@@ -3,7 +3,6 @@
 - [add bookmarks](#add-bookmarks)
 - [cd on quit](#cd-on-quit)
 - [shell depth indicator](#shell-depth-indicator)
-- [(neo)vim plugin](#neovim-plugin)
 - [open as root](#open-as-root)
 - [default file manager](#default-file-manager)
 - [adjust your pager to view files better](#adjust-your-pager-to-view-files-better)
@@ -51,10 +50,6 @@ If you use `!` to spawn a shell in the current directory, it could be nice to ad
 To your shells rc. This will have your prompt indicate that you are within a shell that will return you to nnn when you are done.
 
 This together with [cd on quit](#cd-on-quit) becomes a powerful combination. 
-
-### (neo)vim plugin
-
-`nnn` can be used as a file picker/chooser within vim or neovim. Find the plugin [here](https://github.com/mcchrish/nnn.vim).
 
 ### open as root
 
