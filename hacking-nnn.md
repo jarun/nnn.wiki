@@ -20,7 +20,6 @@
 - [integrate patool](#integrate-patool)
 - [creating batch links](#creating-batch-links)
 - [remote transfers](#remote-transfers)
-- [set idle timeout](#set-idle-timeout)
 - [dot files on top](#dot-files-on-top)
 
 ### add bookmarks
@@ -268,10 +267,6 @@ To create symbolic or hard links in batch:
 `nnn` can mount remotes over SSHFS. For servers you connect to regularly it's a super simple solution to transfer files.
 
 For infrequent servers, lftp can be used with `nnn` for automated remote transfers or copying a selection to a server. Visit the [wiki page](https://github.com/jarun/nnn/wiki/remote-transfers-simplified) for more details on the integration.
-
-### set idle timeout
-
-The terminal locker is disabled by default. To set the wait time in seconds, use environment variable `NNN_IDLE_TIMEOUT`.
 
 ### dot files on top
 
