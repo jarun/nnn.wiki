@@ -20,6 +20,7 @@
 - [creating batch links](#creating-batch-links)
 - [remote transfers](#remote-transfers)
 - [dot files on top](#dot-files-on-top)
+- [disable bold fonts](#disable-bold-fonts)
 
 ### add bookmarks
 
@@ -268,3 +269,7 @@ For infrequent servers, lftp can be used with `nnn` for automated remote transfe
 To show all files starting with dot (`.`, hidden files on Linux):
 
     export LC_COLLATE="C"
+
+### disable bold fonts
+
+Most modern terminal emulators have the option to disable bold fonts.
