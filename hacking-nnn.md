@@ -58,7 +58,7 @@ If you are a sudoer, open a new instance of `nnn` from the prompt with `sudo nnn
 
 You can also have a short and sweet (but powerful) alias (which also works at the `nnn` prompt):
 
-    alias N='sudo nnn -di'
+    alias N='sudo nnn -dHi'
 
 ### default file manager
 
