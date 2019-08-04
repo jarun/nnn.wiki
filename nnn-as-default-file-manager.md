@@ -14,7 +14,7 @@ export NNN_CONTEXT_COLORS="5236"
 alias ncp="cat ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection | tr '\0' '\n'"
 
 # Start nnn with your preferred options
-nnn -isl "$@"
+nnn -is "$@"
 ```
 
 Make the script executable with `chmod +x nwrap` and drop `nwrap` in your `PATH`.
