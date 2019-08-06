@@ -57,9 +57,9 @@ Set up a script (say `ewrap`) to open the editor in a new terminal window:
 xfce4-terminal -e "vim $@"
 ```
 
-Make `ewrap` executbale and drop it somewhere in your PATH.
+Make `ewrap` executable and drop it somewhere in your `$PATH`.
 
-Set VISUAL/EDITOR (as per your current setting) to `ewrap`:
+Set `$VISUAL` (or `$EDITOR` if you don't have `$VISUAL) to `ewrap`:
 
     export VISUAL=ewrap
 
