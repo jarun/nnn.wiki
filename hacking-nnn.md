@@ -61,6 +61,8 @@ Set `$VISUAL` (or `$EDITOR` if you don't have `$VISUAL) to `ewrap`:
 
     export VISUAL=ewrap
 
+NOTE: If you are using a tiling window manager, the new terminal window with the editor would open beside your current window. In case of traditional window managers, the new window will be placed as per the window manager's placement configuration e.g. smart or centered on XFCE4.
+
 ### shell depth indicator
 
 If you use `!` to spawn a shell in the current directory, it could be nice to add: 
