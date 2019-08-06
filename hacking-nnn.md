@@ -2,6 +2,7 @@
 
 - [add bookmarks](#add-bookmarks)
 - [cd on quit](#cd-on-quit)
+- [open text file in separate window](#open-text-file-in-separate-window)
 - [shell depth indicator](#shell-depth-indicator)
 - [open as root](#open-as-root)
 - [default file manager](#default-file-manager)
@@ -41,6 +42,26 @@ If opted, `nnn` writes the last working directory to
     ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.lastd
 
 Note: The extra key to _cd on quit_ is to avoid writing to a file every time `nnn` quits. This also gives the user the flexibility to choose which directory (s)he wants to land into after starting `nnn` rather than having it decided beforehand.
+
+### open text file in separate window
+
+Set `NNN_USE_EDITOR`:
+
+    export NNN_USE_EDITOR=1
+
+Set up a script (say `ewrap`) to open the editor in a new terminal window:
+
+```
+#!/usr/bin/env sh
+
+xfce4-terminal -e "vim $@"
+```
+
+Make `ewrap` executbale and drop it somewhere in your PATH.
+
+Set VISUAL/EDITOR (as per your current setting) to `ewrap`:
+
+    export VISUAL=ewrap
 
 ### shell depth indicator
 
