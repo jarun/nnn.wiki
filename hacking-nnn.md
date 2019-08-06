@@ -45,8 +45,6 @@ Note: The extra key to _cd on quit_ is to avoid writing to a file every time `nn
 
 ### open text file in separate window
 
-Set `NNN_USE_EDITOR`:
-
     export NNN_USE_EDITOR=1
 
 Set up a script (say `ewrap`) to open the editor in a new terminal window:
