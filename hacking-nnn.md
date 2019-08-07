@@ -2,7 +2,7 @@
 
 - [add bookmarks](#add-bookmarks)
 - [cd on quit](#cd-on-quit)
-- [open text file in separate window](#open-text-file-in-separate-window)
+- [open text files in separate window](#open-text-files-in-separate-window)
 - [shell depth indicator](#shell-depth-indicator)
 - [open as root](#open-as-root)
 - [default file manager](#default-file-manager)
@@ -43,7 +43,7 @@ If opted, `nnn` writes the last working directory to
 
 Note: The extra key to _cd on quit_ is to avoid writing to a file every time `nnn` quits. This also gives the user the flexibility to choose which directory (s)he wants to land into after starting `nnn` rather than having it decided beforehand.
 
-### open text file in separate window
+### open text files in separate window
 
     export NNN_USE_EDITOR=1
 
