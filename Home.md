@@ -6,7 +6,6 @@
 - [open text files in separate window](#open-text-files-in-separate-window)
 - [shell depth indicator](#shell-depth-indicator)
 - [open as root](#open-as-root)
-- [use as default file manager](#use-as-default-file-manager)
 - [adjust your pager to view files better](#adjust-your-pager-to-view-files-better)
 - [browse images](#browse-images)
 - [take quick notes](#take-quick-notes)
@@ -27,13 +26,13 @@
 
 ## quickstart
 
-1. Install the [utilities you may need](#utility-dependencies) based on your regular workflows.
+1. Install the [utilities you may need](https://github.com/jarun/nnn#utility-dependencies) based on your regular workflows.
 2. Configure [cd on quit](#cd-on-quit).
 3. Optionally open all text files in `$EDITOR` (fallback vi): `export NNN_USE_EDITOR=1`
 4. For additional functionality [install plugins](https://github.com/jarun/nnn/tree/master/plugins#installing-plugins) and the GUI app launcher [`nlaunch`](https://github.com/jarun/nnn/tree/master/misc/nlaunch).
 
 - Don't memorize keys. Arrows, <kbd>/</kbd> and <kbd>q</kbd> suffice. Press <kbd>?</kbd> for help on keyboard shortcuts anytime.
-- To set `nnn` as the default file manager, follow these [instructions](#use-as-default-file-manager).
+- To set `nnn` as the default file manager, follow these [instructions](https://github.com/jarun/nnn/wiki/nnn-as-default-file-manager).
 
 ## add bookmarks
 
@@ -92,10 +91,6 @@ If you are a sudoer, open a new instance of `nnn` from the prompt with `sudo nnn
 You can also have a short and sweet (but powerful) alias (which also works at the `nnn` prompt):
 
     alias N='sudo nnn -dHi'
-
-## use as default file manager
-
-Configuration details to set up `nnn` as the default file manager or a keybind to launch `nnn` are [here](https://github.com/jarun/nnn/wiki/nnn-as-default-file-manager).
 
 ## adjust your pager to view files better
 
