@@ -16,7 +16,7 @@
   - [to clipboard](#to-clipboard)
   - [grab selection manually](#grab-selection-manually)
 - [file picker](#file-picker)
-- [SSHFS mount](#sshfs-mounts)
+- [SSHFS mounts](#sshfs-mounts)
 - [show cp mv progress](#show-cp-mv-progress)
 - [integrate patool](#integrate-patool)
 - [creating batch links](#creating-batch-links)
