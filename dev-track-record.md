@@ -136,5 +136,5 @@
 - [ ] ~do away with the end selection key (need to check)~ (the end selection key helps to avoid writing to selection file (on disk) every time a file is selected)
 - [ ] ~show total number of files in du mode~ (apparently it has to be counted in nftw callback, with adjustments like file type check, hardlink check, which means unreasonable overhead)
 - [ ] ~threaded/multicore nftw(3)~ (overkill, we are already very fast)
-- [ ] ~use scandir instead of readdir~ (we are using custom alphanum sort, see commit https://github.com/jarun/nnn/commit/691291245a88d1c2277d8900a13f41b00685a72c)
+- [ ] ~use scandir instead of readdir~ (we are using custom alphanum sort)
 - [ ] ~modify packagecore.yml and probably Makefile to generate OpenSUSE Leap package~
