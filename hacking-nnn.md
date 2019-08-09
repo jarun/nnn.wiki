@@ -252,7 +252,7 @@ $ mocp -a $(nnn -p -)
 
 ## show cp mv progress
 
-**NOTE:** BSD and macOS users can press <kbd>^T</kbd> to check the progress.
+**Note:** BSD and macOS users can press <kbd>^T</kbd> to check the progress.
 
 [advcpmv](https://github.com/jarun/advcpmv) is used to show cp and mv progress on Linux.
 
@@ -269,7 +269,7 @@ Then export the required variable.
 
 On systems where `atool` is not available but `patool` is, drop a copy of the Python3 script [natool](https://github.com/jarun/nnn/tree/master/misc/natool) as `atool` somewhere in `$PATH`.
 
-### creating batch links
+#### creating batch links
 
 To create symbolic or hard links in batch:
 
