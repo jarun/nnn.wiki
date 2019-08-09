@@ -1,4 +1,4 @@
-#### INDEX
+## Index
 
 - [add bookmarks](#add-bookmarks)
 - [cd on quit](#cd-on-quit)
@@ -23,7 +23,7 @@
 - [dot files on top](#dot-files-on-top)
 - [disable bold fonts](#disable-bold-fonts)
 
-### add bookmarks
+## add bookmarks
 
 Set environment variable `NNN_BMS` as a string of `key_char:location` pairs (max 10) separated by semicolons (`;`):
 
@@ -31,7 +31,7 @@ Set environment variable `NNN_BMS` as a string of `key_char:location` pairs (max
 
 NOTE: Bookmark keys should be **single-character** to use them in combination with the Leader key.
 
-### cd on quit
+## cd on quit
 
 To quit `nnn` and switch to the directory last opened follow the instructions below.
 
@@ -43,7 +43,7 @@ If opted, `nnn` writes the last working directory to
 
 Note: The extra key to _cd on quit_ is to avoid writing to a file every time `nnn` quits. This also gives the user the flexibility to choose which directory (s)he wants to land into after starting `nnn` rather than having it decided beforehand.
 
-### open text files in separate window
+## open text files in separate window
 
     export NNN_USE_EDITOR=1
 
@@ -63,7 +63,7 @@ Set `$VISUAL` (or `$EDITOR` if you don't have `$VISUAL) to `ewrap`:
 
 NOTE: If you are using a tiling window manager, the new terminal window with the editor would open beside your current window. In case of traditional window managers, the new window will be placed as per the window manager's placement configuration e.g. smart or centered on XFCE4.
 
-### shell depth indicator
+## shell depth indicator
 
 If you use `!` to spawn a shell in the current directory, it could be nice to add: 
 
@@ -73,7 +73,7 @@ To your shells rc. This will have your prompt indicate that you are within a she
 
 This together with [cd on quit](#cd-on-quit) becomes a powerful combination. 
 
-### open as root
+## open as root
 
 If you are a sudoer, open a new instance of `nnn` from the prompt with `sudo nnn`.
 
@@ -81,11 +81,11 @@ You can also have a short and sweet (but powerful) alias (which also works at th
 
     alias N='sudo nnn -dHi'
 
-### default file manager
+## default file manager
 
 Configuration details to set up `nnn` as the default file manager or a keybind to launch `nnn` are [here](https://github.com/jarun/nnn/wiki/nnn-as-default-file-manager).
 
-### adjust your pager to view files better
+## adjust your pager to view files better
 
 **Note: This that this is severe abuse of your pager, but it makes your life richer.**
 
@@ -131,13 +131,13 @@ Note that you might want to install the following packages:
 
 In the future that `lesspipe.sh` link might change to using `atool` rather than these seperate archive handlers.
 
-### browse images
+## browse images
 
 The plugin `sxiv` (needs `sxiv`) is particularly useful to browse mages in a directory, set wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts)).
 
 There are 2 additional plugins - `viuimg` (browse images directly in the terminal) and `thumb` (show image thumbnails in the terminal (needs `lsix`) to cater to images.
 
-### take quick notes
+## take quick notes
 
 Set the **_absolute_** path of a file to take quick notes and reminders anytime:
 
@@ -145,7 +145,7 @@ Set the **_absolute_** path of a file to take quick notes and reminders anytime:
 
 Tip: To keep the file synced across systems you may want to specify a file synced by a cloud storage service or stored in a network share.
 
-### launch applications
+## launch applications
 
 GUI applications can be launched using a drop-down menu if you have [`nlaunch`](https://github.com/jarun/nnn/tree/master/misc/nlaunch) in your `$PATH`.
 
@@ -153,7 +153,7 @@ If you are not using `nlaunch`, applications can be launched from the prompt. Us
 
 Note that you can also launch an instance of your favorite terminal in the current directory (_**open terminal here...**_) this way.
 
-### create your own plugins
+## create your own plugins
 
 You can create your own plugins by putting them in `${XDG_CONFIG_HOME:-$HOME/.config}/nnn/plugins`. For example you could create a executable shell script `git-changes`:
 
@@ -162,7 +162,7 @@ You can create your own plugins by putting them in `${XDG_CONFIG_HOME:-$HOME/.co
 
 And then trigger it by hitting the key `R` and selecting `git-changes` which will conveniently show the git log of changes to the particular file along with the code for a quick and easy review. 
 
-### prompt shortcuts
+## prompt shortcuts
 
 The prompts (expect the filter prompt) support some bash-like command-line shortcuts - <kbd>^A</kbd> (or <kbd>Home</kbd>), <kbd>^E</kbd> (or <kbd>End</kbd>), <kbd>^U</kbd>.
 
@@ -170,7 +170,7 @@ Key <kbd>^L</kbd> clears and <kbd>Esc</kbd> exits all prompts (except the comman
 
 To exit the command prompt (uses libreadline), clear the input and press <kbd>Enter</kbd> or <kbd>^D</kbd>.
 
-### copy file paths
+## copy file paths
 
 #### to clipboard
 
@@ -216,7 +216,7 @@ To get the list in a file:
 
     ncp > out.txt
 
-### file picker
+## file picker
 
 To use `nnn` as a file picker and redirect the output to other programs, use [picker](https://github.com/jarun/nnn/blob/master/plugins/picker).
 
@@ -250,7 +250,7 @@ $ neomutt -a $(nnn -p -) ...
 $ mocp -a $(nnn -p -)
 ```
 
-### show cp mv progress
+## show cp mv progress
 
 **NOTE:** BSD and macOS users can press <kbd>^T</kbd> to check the progress.
 
@@ -265,7 +265,7 @@ Then export the required variable.
 
     export NNN_CP_MV_PROG=1
 
-### integrate patool
+## integrate patool
 
 On systems where `atool` is not available but `patool` is, drop a copy of the Python3 script [natool](https://github.com/jarun/nnn/tree/master/misc/natool) as `atool` somewhere in `$PATH`.
 
@@ -279,18 +279,18 @@ To create symbolic or hard links in batch:
 - enter the link suffix (or `@` for no suffix)
 - press `s` for symbolic link or `h` for hard link
 
-### remote transfers
+## remote transfers
 
 `nnn` can mount remotes over SSHFS. For servers you connect to regularly it's a super simple solution to transfer files.
 
 For infrequent servers, lftp can be used with `nnn` for automated remote transfers or copying a selection to a server. Visit the [wiki page](https://github.com/jarun/nnn/wiki/remote-transfers-simplified) for more details on the integration.
 
-### dot files on top
+## dot files on top
 
 To show all files starting with dot (`.`, hidden files on Linux):
 
     export LC_COLLATE="C"
 
-### disable bold fonts
+## disable bold fonts
 
 Most modern terminal emulators have the option to disable bold fonts.
