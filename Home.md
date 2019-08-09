@@ -140,9 +140,11 @@ In the future that `lesspipe.sh` link might change to using `atool` rather than 
 
 ## browse images
 
-The plugin `sxiv` (needs `sxiv`) is particularly useful to browse mages in a directory, set wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts)).
+There are 3 plugins for viewing images:
 
-There are 2 additional plugins - `viuimg` (browse images directly in the terminal) and `thumb` (show image thumbnails in the terminal (needs `lsix`) to cater to images.
+- `viuimg` - browse images in the terminal
+- `thumb` - show image thumbnails in the terminal
+- `sxiv` - opens its own window and particularly useful to browse mages in a directory, set wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts))
 
 ## take quick notes
 
