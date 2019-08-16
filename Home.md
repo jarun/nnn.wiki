@@ -5,10 +5,10 @@
 - [cd on quit](#cd-on-quit)
 - [image and video thumbnails](#image-and-video-thumbnails)
 - [text files in separate window](#text-files-in-separate-window)
-- [shell depth indicator](#shell-depth-indicator)
+- [launch applications](#launch-applications)
 - [open as root](#open-as-root)
 - [take quick notes](#take-quick-notes)
-- [launch applications](#launch-applications)
+- [shell depth indicator](#shell-depth-indicator)
 - [create your own plugins](#create-your-own-plugins)
 - [prompt shortcuts](#prompt-shortcuts)
 - [copy file paths](#copy-file-paths)
@@ -83,15 +83,13 @@ NOTE: If you are using a tiling window manager, the new terminal window with the
 
 Known issue: Bulk rename wouldn't work because the control returns to `nnn` after the terminal emulator is spawned.
 
-## shell depth indicator
+## launch applications
 
-If you use `!` to spawn a shell in the current directory, it could be nice to add: 
+GUI applications can be launched using a drop-down menu if you have [`nlaunch`](https://github.com/jarun/nnn/tree/master/misc/nlaunch) in your `$PATH`.
 
-    [ -n "$NNNLVL" ] && PS1="N$NNNLVL $PS1"
+If you are not using `nlaunch`, applications can be launched from the prompt. Use `&` to launch GUI applications in the background so you can continue using `nnn`.
 
-To your shells rc. This will have your prompt indicate that you are within a shell that will return you to nnn when you are done.
-
-This together with [cd on quit](#cd-on-quit) becomes a powerful combination. 
+Note that you can also launch an instance of your favorite terminal in the current directory (_**open terminal here...**_) this way.
 
 ## open as root
 
@@ -109,13 +107,15 @@ Set the **_absolute_** path of a file to take quick notes and reminders anytime:
 
 Tip: To keep the file synced across systems you may want to specify a file synced by a cloud storage service or stored in a network share.
 
-## launch applications
+## shell depth indicator
 
-GUI applications can be launched using a drop-down menu if you have [`nlaunch`](https://github.com/jarun/nnn/tree/master/misc/nlaunch) in your `$PATH`.
+If you use `!` to spawn a shell in the current directory, it could be nice to add: 
 
-If you are not using `nlaunch`, applications can be launched from the prompt. Use `&` to launch GUI applications in the background so you can continue using `nnn`.
+    [ -n "$NNNLVL" ] && PS1="N$NNNLVL $PS1"
 
-Note that you can also launch an instance of your favorite terminal in the current directory (_**open terminal here...**_) this way.
+To your shells rc. This will have your prompt indicate that you are within a shell that will return you to nnn when you are done.
+
+This together with [cd on quit](#cd-on-quit) becomes a powerful combination.
 
 ## create your own plugins
 
