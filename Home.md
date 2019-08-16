@@ -7,6 +7,7 @@
 - [text files in separate window](#text-files-in-separate-window)
 - [launch applications](#launch-applications)
 - [open as root](#open-as-root)
+- [file picker](#file-picker)
 - [take quick notes](#take-quick-notes)
 - [shell depth indicator](#shell-depth-indicator)
 - [create your own plugins](#create-your-own-plugins)
@@ -14,7 +15,6 @@
 - [copy file paths](#copy-file-paths)
   - [to clipboard](#to-clipboard)
   - [grab selection manually](#grab-selection-manually)
-- [file picker](#file-picker)
 - [SSHFS mounts](#sshfs-mounts)
 - [show cp mv progress](#show-cp-mv-progress)
 - [integrate patool](#integrate-patool)
@@ -99,6 +99,40 @@ You can also have a short and sweet (but powerful) alias (which also works at th
 
     alias N='sudo nnn -dHi'
 
+## file picker
+
+To use `nnn` as a file picker and redirect the output to other programs, use [picker](https://github.com/jarun/nnn/blob/master/plugins/picker).
+
+Ways to pick files:
+
+- use selection and press <kbd>q</kbd> to quit
+- press <kbd>Enter</kbd> to pick any earlier selection and the current entry (to avoid selecting the last file in the selection twice, press <kbd>q</kbd> instead).
+
+Notes:
+
+- pressing <kbd>Enter</kbd> on a directory enters it; when trying to pick a directory, e.g. to pipe to `cd`, use single file selection and press <kbd>q</kbd>
+- to discard selection and quit, press <kbd>^G</kbd>
+
+Example picker mode use cases:
+
+```
+// list some files
+$ ls -l $(nnn -p -)
+-rw-rw-r-- 1 vaio vaio 14722 Jul 10 07:24 /home/vaio/GitHub/nnn/CHANGELOG
+-rw-rw-r-- 1 vaio vaio  1472 Jul  7 21:49 /home/vaio/GitHub/nnn/LICENSE
+-rw-rw-r-- 1 vaio vaio  1697 Jul 10 07:24 /home/vaio/GitHub/nnn/Makefile
+```
+
+```
+// Attach some files and send a mail
+$ neomutt -a $(nnn -p -) ...
+```
+
+```
+// append some files to MOC playlist
+$ mocp -a $(nnn -p -)
+```
+
 ## take quick notes
 
 Set the **_absolute_** path of a file to take quick notes and reminders anytime:
@@ -179,40 +213,6 @@ so you can easily handle files together (**even at the `nnn` command prompt!**):
 To get the list in a file:
 
     ncp > out.txt
-
-## file picker
-
-To use `nnn` as a file picker and redirect the output to other programs, use [picker](https://github.com/jarun/nnn/blob/master/plugins/picker).
-
-Ways to pick files:
-
-- use selection and press <kbd>q</kbd> to quit
-- press <kbd>Enter</kbd> to pick any earlier selection and the current entry (to avoid selecting the last file in the selection twice, press <kbd>q</kbd> instead).
-
-Notes:
-
-- pressing <kbd>Enter</kbd> on a directory enters it; when trying to pick a directory, e.g. to pipe to `cd`, use single file selection and press <kbd>q</kbd>
-- to discard selection and quit, press <kbd>^G</kbd>
-
-Example picker mode use cases:
-
-```
-// list some files
-$ ls -l $(nnn -p -)
--rw-rw-r-- 1 vaio vaio 14722 Jul 10 07:24 /home/vaio/GitHub/nnn/CHANGELOG
--rw-rw-r-- 1 vaio vaio  1472 Jul  7 21:49 /home/vaio/GitHub/nnn/LICENSE
--rw-rw-r-- 1 vaio vaio  1697 Jul 10 07:24 /home/vaio/GitHub/nnn/Makefile
-```
-
-```
-// Attach some files and send a mail
-$ neomutt -a $(nnn -p -) ...
-```
-
-```
-// append some files to MOC playlist
-$ mocp -a $(nnn -p -)
-```
 
 ## SSHFS mounts
 
