@@ -8,6 +8,7 @@
 - [launch applications](#launch-applications)
 - [open as root](#open-as-root)
 - [file picker](#file-picker)
+- [SSHFS mounts](#sshfs-mounts)
 - [take quick notes](#take-quick-notes)
 - [shell depth indicator](#shell-depth-indicator)
 - [create your own plugins](#create-your-own-plugins)
@@ -15,7 +16,6 @@
 - [copy file paths](#copy-file-paths)
   - [to clipboard](#to-clipboard)
   - [grab selection manually](#grab-selection-manually)
-- [SSHFS mounts](#sshfs-mounts)
 - [show cp mv progress](#show-cp-mv-progress)
 - [integrate patool](#integrate-patool)
 - [creating batch links](#creating-batch-links)
@@ -133,6 +133,33 @@ $ neomutt -a $(nnn -p -) ...
 $ mocp -a $(nnn -p -)
 ```
 
+## SSHFS mounts
+
+To connect to and mount remote shares using SSHFS, `nnn` requires the ssh configuration file `~/.ssh/config` to have the host entries. sshfs reads this file.
+
+Example host entry for a Termux environment on Android device:
+
+```
+Host phone
+    HostName 192.168.0.102
+    User u0_a117
+    Port 8022
+```
+
+The above host `phone` will be mounted at `${XDG_CONFIG_HOME:-$HOME/.config}/nnn/phone`. `nnn` creates the directory `phone` if it doesn't exist.
+
+If you need to pass options to the `sshfs` command, you can do so:
+
+    export NNN_SSHFS_OPTS='sshfs -o reconnect,idmap=user,cache_timeout=3600'
+
+The options must be preceded by `sshfs` and comma-separated without any space between them.
+
+Notes:
+
+1. `nnn` takes you to the mount point after successful mounts. To jump back to the last directory, press the usual <kbd>-</kbd>.
+2. `nnn` doesn't delete the mount point on unmount to prevent accidental data loss. **Please ensure the mount point is not mounted if you are deleting it manually.**
+3. More information on [SSHFS](https://wiki.archlinux.org/index.php/SSHFS).
+
 ## take quick notes
 
 Set the **_absolute_** path of a file to take quick notes and reminders anytime:
@@ -213,33 +240,6 @@ so you can easily handle files together (**even at the `nnn` command prompt!**):
 To get the list in a file:
 
     ncp > out.txt
-
-## SSHFS mounts
-
-To connect to and mount remote shares using SSHFS, `nnn` requires the ssh configuration file `~/.ssh/config` to have the host entries. sshfs reads this file.
-
-Example host entry for a Termux environment on Android device:
-
-```
-Host phone
-    HostName 192.168.0.102
-    User u0_a117
-    Port 8022
-```
-
-The above host `phone` will be mounted at `${XDG_CONFIG_HOME:-$HOME/.config}/nnn/phone`. `nnn` creates the directory `phone` if it doesn't exist.
-
-If you need to pass options to the `sshfs` command, you can do so:
-
-    export NNN_SSHFS_OPTS='sshfs -o reconnect,idmap=user,cache_timeout=3600'
-
-The options must be preceded by `sshfs` and comma-separated without any space between them.
-
-Notes:
-
-1. `nnn` takes you to the mount point after successful mounts. To jump back to the last directory, press the usual <kbd>-</kbd>.
-2. `nnn` doesn't delete the mount point on unmount to prevent accidental data loss. **Please ensure the mount point is not mounted if you are deleting it manually.**
-3. More information on [SSHFS](https://wiki.archlinux.org/index.php/SSHFS).
 
 ## show cp mv progress
 
