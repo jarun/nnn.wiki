@@ -3,10 +3,10 @@
 - [quickstart](#quickstart)
 - [add bookmarks](#add-bookmarks)
 - [cd on quit](#cd-on-quit)
+- [image and video thumbnails](#image-and-video-thumbnails)
 - [text files in separate window](#text-files-in-separate-window)
 - [shell depth indicator](#shell-depth-indicator)
 - [open as root](#open-as-root)
-- [image and video thumbnails](#image-and-video-thumbnails)
 - [take quick notes](#take-quick-notes)
 - [launch applications](#launch-applications)
 - [create your own plugins](#create-your-own-plugins)
@@ -52,6 +52,15 @@ If opted, `nnn` writes the last working directory to
 
 Note: The extra key to _cd on quit_ is to avoid writing to a file every time `nnn` quits. This also gives the user the flexibility to choose which directory (s)he wants to land into after starting `nnn` rather than having it decided beforehand.
 
+## image and video thumbnails
+
+There are 4 plugins for viewing images and image/video thumbnails:
+
+- `viuimg` - browse images in the terminal
+- `thumb` - show image thumbnails in the terminal
+- `vidthumb` - show video thumbnails in the terminal
+- `sxiv` - opens its own window and particularly useful to browse mages in a directory, set wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts))
+
 ## text files in separate window
 
     export NNN_USE_EDITOR=1
@@ -91,15 +100,6 @@ If you are a sudoer, open a new instance of `nnn` from the prompt with `sudo nnn
 You can also have a short and sweet (but powerful) alias (which also works at the `nnn` prompt):
 
     alias N='sudo nnn -dHi'
-
-## image and video thumbnails
-
-There are 4 plugins for viewing images and image/video thumbnails:
-
-- `viuimg` - browse images in the terminal
-- `thumb` - show image thumbnails in the terminal
-- `vidthumb` - show video thumbnails in the terminal
-- `sxiv` - opens its own window and particularly useful to browse mages in a directory, set wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts))
 
 ## take quick notes
 
