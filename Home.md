@@ -6,7 +6,7 @@
 - [open text files in separate window](#open-text-files-in-separate-window)
 - [shell depth indicator](#shell-depth-indicator)
 - [open as root](#open-as-root)
-- [browse images](#browse-images)
+- [image and video thumbnails](#image-and-video-thumbnails)
 - [take quick notes](#take-quick-notes)
 - [launch applications](#launch-applications)
 - [create your own plugins](#create-your-own-plugins)
