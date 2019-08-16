@@ -1,4 +1,4 @@
-The following procedure is tested on Ubuntu 16.04 amd64 for the `norl` target.
+The following procedure is tested on Ubuntu 16.04 amd64 for the **`norl`** target.
 
 1. Install the GPM development library.
 
