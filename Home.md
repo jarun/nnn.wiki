@@ -19,7 +19,6 @@
 - [show cp mv progress](#show-cp-mv-progress)
 - [integrate patool](#integrate-patool)
 - [creating batch links](#creating-batch-links)
-- [remote transfers](#remote-transfers)
 - [dot files on top](#dot-files-on-top)
 - [disable bold fonts](#disable-bold-fonts)
 
@@ -269,12 +268,6 @@ To create symbolic or hard links in batch:
 - press <kbd>n</kbd>
 - enter the link suffix (or `@` for no suffix)
 - press `s` for symbolic link or `h` for hard link
-
-## remote transfers
-
-`nnn` can mount remotes over SSHFS. For servers you connect to regularly it's a super simple solution to transfer files.
-
-For infrequent servers, lftp can be used with `nnn` for automated remote transfers or copying a selection to a server. Visit the [wiki page](https://github.com/jarun/nnn/wiki/remote-transfers-simplified) for more details on the integration.
 
 ## dot files on top
 
