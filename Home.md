@@ -94,10 +94,11 @@ You can also have a short and sweet (but powerful) alias (which also works at th
 
 ## browse images
 
-There are 3 plugins for viewing images:
+There are 4 plugins for viewing images and image/video thumbnails:
 
 - `viuimg` - browse images in the terminal
 - `thumb` - show image thumbnails in the terminal
+- `vidthumb` - show video thumbnails in the terminal
 - `sxiv` - opens its own window and particularly useful to browse mages in a directory, set wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts))
 
 ## take quick notes
