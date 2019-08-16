@@ -92,7 +92,7 @@ You can also have a short and sweet (but powerful) alias (which also works at th
 
     alias N='sudo nnn -dHi'
 
-## browse images
+## image and video thumbnails
 
 There are 4 plugins for viewing images and image/video thumbnails:
 
