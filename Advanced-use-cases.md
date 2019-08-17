@@ -65,6 +65,21 @@ super + n
        xfce4-terminal -e "nwrap $@"
 ```
 
+# Show cp mv progress
+
+**Note:** BSD and macOS users can press <kbd>^T</kbd> to check the progress.
+
+[advcpmv](https://github.com/jarun/advcpmv) is used to show cp and mv progress on Linux.
+
+To enable the feature, copy the avdcpmv-patched binaries in your PATH. Note that it's important to rename the binaries as `cpg` and `mvg`.
+
+    sudo cp src/cp /usr/local/bin/cpg
+    sudo cp src/mv /usr/local/bin/mvg
+
+Then export the required variable.
+
+    export NNN_CP_MV_PROG=1
+
 # Copy to Termux clipboard
 
 - Install the [Termux:API](https://play.google.com/store/apps/details?id=com.termux.api) app from Google Play
