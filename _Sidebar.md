@@ -5,6 +5,16 @@ Getting started:
 - [[Preview image, video|https://github.com/jarun/nnn/wiki#preview-image-video]]
 - [[Read pdf as text|https://github.com/jarun/nnn/wiki#read-pdf-as-text]]
 - [[Text files in new window|https://github.com/jarun/nnn/wiki#text-files-in-new-window]]
+- [[Launch applications|https://github.com/jarun/nnn/wiki#launch-applications]]
+- [[Open as root|https://github.com/jarun/nnn/wiki#open-as-root]]
+- [[File picker|https://github.com/jarun/nnn/wiki#file-picker]]
+- [[SSHFS mounts|https://github.com/jarun/nnn/wiki#sshfs-mounts]]
+- [[Take quick notes|https://github.com/jarun/nnn/wiki#take-quick-notes]]
+- [[Shell depth indicator|https://github.com/jarun/nnn/wiki#shell-depth-indicator]]
+- [[Prompt shortcuts|https://github.com/jarun/nnn/wiki#prompt-shortcuts]]
+- [[Copy file paths|https://github.com/jarun/nnn/wiki#copy-file-paths]]
+- [[Show cp mv progress|https://github.com/jarun/nnn/wiki#show-cp-mv-progress]]
+- [[Integrate patool|https://github.com/jarun/nnn/wiki#integrate-patool]]
 
 Users:
 - [[Configure as default FM|Configure as default FM]]
