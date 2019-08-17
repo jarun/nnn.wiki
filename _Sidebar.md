@@ -2,7 +2,7 @@ Getting started:
 - [[Quickstart|https://github.com/jarun/nnn/wiki#quickstart]]
 - [[Add bookmarks|https://github.com/jarun/nnn/wiki#add-bookmarks]]
 - [[Configure cd on quit|https://github.com/jarun/nnn/wiki#configure-cd-on-quit]]
-- [[Hot-plugged drives|https://github.com/jarun/nnn/wiki#hot-plugged drives]]
+- [[Hot-plugged drives|https://github.com/jarun/nnn/wiki#hot-plugged-drives]]
 - [[Preview image, video|https://github.com/jarun/nnn/wiki#preview-image-video]]
 - [[Read pdf as text|https://github.com/jarun/nnn/wiki#read-pdf-as-text]]
 - [[Text files in new window|https://github.com/jarun/nnn/wiki#text-files-in-new-window]]
