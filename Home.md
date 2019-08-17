@@ -5,7 +5,7 @@
 - [Configure cd on quit](#configure-cd-on-quit)
 - [Preview image, video](#preview-image-video)
 - [Read pdf as text](#read-pdf-as-text)
-- [Text files in separate window](#text-files-in-separate-window)
+- [Text files in new window](#text-files-in-new-window)
 - [Launch applications](#launch-applications)
 - [Open as root](#open-as-root)
 - [File picker](#file-picker)
@@ -66,7 +66,7 @@ The plugin `pdfview` can convert and render PDF files as text in the terminal.
 
 It has 2 methods to convert PDF to text. Please go through the script for the details.
 
-## Text files in separate window
+## Text files in new window
 
     export NNN_USE_EDITOR=1
 
