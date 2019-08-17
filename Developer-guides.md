@@ -78,7 +78,7 @@ Webpage: https://github.com/jarun/nnn
 
 # Compile on Cygwin
 
-### Installation
+#### Installation
 
 - Install the packages `libncurses-devel` and `libreadline-devel`
 - Get `nnn` source
@@ -86,7 +86,7 @@ Webpage: https://github.com/jarun/nnn
 
       make strip install
 
-### Copy to Windows clipboard
+#### Copy to Windows clipboard
 
 - Edit (for Cygwin) and save [copier script](https://github.com/jarun/nnn/blob/master/misc/clipboard-copier/copier).
 - Make the script executable:
