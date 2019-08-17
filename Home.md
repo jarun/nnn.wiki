@@ -225,10 +225,6 @@ To get the list in a file:
 
     ncp > out.txt
 
-## Integrate patool
-
-On systems where `atool` is not available but `patool` is, drop a copy of the Python3 script [natool](https://github.com/jarun/nnn/tree/master/misc/natool) as `atool` somewhere in `$PATH`.
-
 ## Creating batch links
 
 To create symbolic or hard links in batch:
