@@ -21,10 +21,10 @@ Beginner:
 - [[Disable bold fonts|https://github.com/jarun/nnn/wiki#disable-bold-fonts]]
 
 Advanced:
-- [[Configure as default FM|Configure as default FM]]
-- [[Copy to Termux clipboard|Copy to Termux clipboard]]
-- [[Remote transfers with lftp|Remote transfers with lftp]]
-- [[Pager improvements|Pager improvements]]
+- [[Configure as default FM|https://github.com/jarun/nnn/wiki/Advanced-use-cases#configure-as-default-fm]]
+- [[Copy to Termux clipboard|https://github.com/jarun/nnn/wiki/Advanced-use-cases#copy-to-termux-clipboard]]
+- [[Pager improvements|https://github.com/jarun/nnn/wiki/Advanced-use-cases#pager-improvements]]
+- [[Remote transfers with lftp|https://github.com/jarun/nnn/wiki/Advanced-use-cases#remote-transfers-with-lftp]]
 - [[Troubleshooting|Troubleshooting]]
 
 Stats, info:
