@@ -1,3 +1,9 @@
+# Getting started
+
+We understand you are checking out a new file manager. Getting accustomed to a new terminal utility can be tricky. `nnn` does have its share of [concepts and workflows](https://github.com/jarun/nnn#concepts). However, it's written in a way to unfold only when the user is ready. For example, the interface of `nnn` is intentionally kept minimal so a new user can start with bare minimum and play around with it.
+
+This intention of the wiki is to make the transition simpler and keep the learning curve low. It's editable by anyone, so if you find something interesting please share with others.
+
 ## Quickstart
 
 1. Install the [utilities you may need](https://github.com/jarun/nnn#utility-dependencies) based on your regular workflows.
