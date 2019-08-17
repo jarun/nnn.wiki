@@ -1,6 +1,7 @@
-Users:
 - [[Getting started|Home]]
   - [[quickstart|https://github.com/jarun/nnn/wiki#quickstart]]
+
+Users:
 - [[Configure as default FM|Configure as default FM]]
 - [[Copy to Termux clipboard|Copy to Termux clipboard]]
 - [[Remote transfers with lftp|Remote transfers with lftp]]
