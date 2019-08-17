@@ -2,7 +2,7 @@
 
 - [quickstart](#quickstart)
 - [add bookmarks](#add-bookmarks)
-- [cd on quit](#cd-on-quit)
+- [configure cd on quit](#configure-cd-on-quit)
 - [image and video thumbnails](#image-and-video-thumbnails)
 - [text files in separate window](#text-files-in-separate-window)
 - [launch applications](#launch-applications)
@@ -39,7 +39,7 @@ Set environment variable `NNN_BMS` as a string of `key_char:location` pairs (max
 
 NOTE: Bookmark keys should be **single-character** to use them in combination with the Leader key.
 
-## cd on quit
+## configure cd on quit
 
 To quit `nnn` and switch to the directory last opened follow the instructions below.
 
