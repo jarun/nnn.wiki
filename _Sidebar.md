@@ -1,11 +1,3 @@
-Stats, info:
-
-- [[Performance|Performance]]
-- [[Design considerations|Design considerations]]
-- [[Optimization techniques|Optimization techniques]]
-- [[Feature history|Feature history]]
-- [[Comparison: nnn vs. noice|Comparison: nnn vs. noice]]
-
 Users:
 - [[Getting started|Home]]
 - [[Configure as default FM|Configure as default FM]]
@@ -13,6 +5,14 @@ Users:
 - [[Remote transfers with lftp|Remote transfers with lftp]]
 - [[Pager improvements|Pager improvements]]
 - [[Troubleshooting|Troubleshooting]]
+
+Stats, info:
+
+- [[Performance|Performance]]
+- [[Design considerations|Design considerations]]
+- [[Optimization techniques|Optimization techniques]]
+- [[Feature history|Feature history]]
+- [[Comparison: nnn vs. noice|Comparison: nnn vs. noice]]
 
 Developers:
 - [[Compile for Pi|Compile for Pi]]
