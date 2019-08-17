@@ -225,21 +225,6 @@ To get the list in a file:
 
     ncp > out.txt
 
-## Show cp mv progress
-
-**Note:** BSD and macOS users can press <kbd>^T</kbd> to check the progress.
-
-[advcpmv](https://github.com/jarun/advcpmv) is used to show cp and mv progress on Linux.
-
-To enable the feature, copy the avdcpmv-patched binaries in your PATH. Note that it's important to rename the binaries as `cpg` and `mvg`.
-
-    sudo cp src/cp /usr/local/bin/cpg
-    sudo cp src/mv /usr/local/bin/mvg
-
-Then export the required variable.
-
-    export NNN_CP_MV_PROG=1
-
 ## Integrate patool
 
 On systems where `atool` is not available but `patool` is, drop a copy of the Python3 script [natool](https://github.com/jarun/nnn/tree/master/misc/natool) as `atool` somewhere in `$PATH`.
