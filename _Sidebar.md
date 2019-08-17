@@ -14,7 +14,6 @@ Beginner:
 - [[Shell depth indicator|https://github.com/jarun/nnn/wiki#shell-depth-indicator]]
 - [[Prompt shortcuts|https://github.com/jarun/nnn/wiki#prompt-shortcuts]]
 - [[Copy file paths|https://github.com/jarun/nnn/wiki#copy-file-paths]]
-- [[Integrate patool|https://github.com/jarun/nnn/wiki#integrate-patool]]
 - [[Creating batch links|https://github.com/jarun/nnn/wiki#creating-batch-links]]
 - [[Hidden files on top|https://github.com/jarun/nnn/wiki#hidden-files-on-top]]
 - [[Disable bold fonts|https://github.com/jarun/nnn/wiki#disable-bold-fonts]]
