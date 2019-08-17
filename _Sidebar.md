@@ -1,3 +1,10 @@
+Stats, info:
+
+- [[Performance|Performance]]
+- [[Design considerations|Design considerations]]
+- [[Feature history|Feature history]]
+- [[Comparison: nnn vs. noice|Comparison: nnn vs. noice]]
+
 Users:
 - [[Wiki Overview|Home]]
 - [[Configure as default FM|Configure as default FM]]
