@@ -64,7 +64,7 @@ In addition, the plaugin `sxiv` (opens its own window) is particularly useful to
 
 ## read pdf as text
 
-The plugin `pdfview` can convert and render PDF files as text in the terminal
+The plugin `pdfview` can convert and render PDF files as text in the terminal.
 
 ## text files in separate window
 
