@@ -128,7 +128,7 @@ In the future that `lesspipe.sh` link might change to using `atool` rather than 
 
 # Remote transfers with lftp
 
-Broadly speaking, any terminal utility can be integrated with `nnn` easily. For remote file transfers, `lftp` is the preferred tool. Let's dicuss how the workflow can be simplified with `nnn`'s capabilities and `lftp` combined together.
+Broadly speaking, any terminal utility can be integrated with `nnn` easily. For remote file transfers, `lftp` is the preferred tool. Let's discuss how the workflow can be simplified with `nnn`'s capabilities and `lftp` combined together.
 
 #### automation using an lftp script
 
