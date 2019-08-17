@@ -1,4 +1,4 @@
-Getting started:
+Beginner:
 - [[Quickstart|https://github.com/jarun/nnn/wiki#quickstart]]
 - [[Add bookmarks|https://github.com/jarun/nnn/wiki#add-bookmarks]]
 - [[Configure cd on quit|https://github.com/jarun/nnn/wiki#configure-cd-on-quit]]
