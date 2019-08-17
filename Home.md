@@ -1,28 +1,26 @@
 ## Getting started
 
-- [quickstart](#quickstart)
-- [add bookmarks](#add-bookmarks)
-- [configure cd on quit](#configure-cd-on-quit)
-- [preview image, video](#preview-image-video)
-- [read pdf as text](#read-pdf-as-text)
-- [text files in separate window](#text-files-in-separate-window)
-- [launch applications](#launch-applications)
-- [open as root](#open-as-root)
-- [file picker](#file-picker)
+- [Quickstart](#quickstart)
+- [Add bookmarks](#add-bookmarks)
+- [Configure cd on quit](#configure-cd-on-quit)
+- [Preview image, video](#preview-image-video)
+- [Read pdf as text](#read-pdf-as-text)
+- [Text files in separate window](#text-files-in-separate-window)
+- [Launch applications](#launch-applications)
+- [Open as root](#open-as-root)
+- [File picker](#file-picker)
 - [SSHFS mounts](#sshfs-mounts)
-- [take quick notes](#take-quick-notes)
-- [shell depth indicator](#shell-depth-indicator)
-- [prompt shortcuts](#prompt-shortcuts)
-- [copy file paths](#copy-file-paths)
-  - [to clipboard](#to-clipboard)
-  - [grab selection manually](#grab-selection-manually)
-- [show cp mv progress](#show-cp-mv-progress)
-- [integrate patool](#integrate-patool)
-- [creating batch links](#creating-batch-links)
-- [dot files on top](#dot-files-on-top)
-- [disable bold fonts](#disable-bold-fonts)
+- [Take quick notes](#take-quick-notes)
+- [Shell depth indicator](#shell-depth-indicator)
+- [Prompt shortcuts](#prompt-shortcuts)
+- [Copy file paths](#copy-file-paths)
+- [Show cp mv progress](#show-cp-mv-progress)
+- [Integrate patool](#integrate-patool)
+- [Creating batch links](#creating-batch-links)
+- [Dot files on top](#dot-files-on-top)
+- [Disable bold fonts](#disable-bold-fonts)
 
-## quickstart
+## Quickstart
 
 1. Install the [utilities you may need](https://github.com/jarun/nnn#utility-dependencies) based on your regular workflows.
 2. Configure [cd on quit](#cd-on-quit).
@@ -32,15 +30,15 @@
 - Don't memorize keys. Arrows, <kbd>/</kbd> and <kbd>q</kbd> suffice. Press <kbd>?</kbd> for help on keyboard shortcuts anytime.
 - To set `nnn` as the default file manager, follow these [instructions](https://github.com/jarun/nnn/wiki/Configure-as-default-FM).
 
-## add bookmarks
+## Add bookmarks
 
 Set environment variable `NNN_BMS` as a string of `key_char:location` pairs (max 10) separated by semicolons (`;`):
 
     export NNN_BMS='d:~/Documents;u:/home/user/Cam Uploads;D:~/Downloads/'
 
-NOTE: Bookmark keys should be **single-character** to use them in combination with the Leader key.
+Note: Bookmark keys should be **single-character** to use them in combination with the Leader key.
 
-## configure cd on quit
+## Configure cd on quit
 
 To quit `nnn` and switch to the directory last opened follow the instructions below.
 
@@ -52,7 +50,7 @@ If opted, `nnn` writes the last working directory to
 
 Note: The extra key to _cd on quit_ is to avoid writing to a file every time `nnn` quits. This also gives the user the flexibility to choose which directory (s)he wants to land into after starting `nnn` rather than having it decided beforehand.
 
-## preview image, video
+## Preview image, video
 
 There are several plugins for previewing images and videos in the terminal:
 
@@ -62,13 +60,13 @@ There are several plugins for previewing images and videos in the terminal:
 
 In addition, the plaugin `sxiv` (opens its own window) is particularly useful to browse mages in a directory, set wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts))
 
-## read pdf as text
+## Read pdf as text
 
 The plugin `pdfview` can convert and render PDF files as text in the terminal.
 
 It has 2 methods to convert PDF to text. Please go through the script for the details.
 
-## text files in separate window
+## Text files in separate window
 
     export NNN_USE_EDITOR=1
 
@@ -86,11 +84,11 @@ Set `$VISUAL` (or `$EDITOR` if you don't have `$VISUAL) to `ewrap`:
 
     export VISUAL=ewrap
 
-NOTE: If you are using a tiling window manager, the new terminal window with the editor would open beside your current window. In case of traditional window managers, the new window will be placed as per the window manager's placement configuration e.g. smart or centered on XFCE4.
+Note: If you are using a tiling window manager, the new terminal window with the editor would open beside your current window. In case of traditional window managers, the new window will be placed as per the window manager's placement configuration e.g. smart or centered on XFCE4.
 
 Known issue: Bulk rename wouldn't work because the control returns to `nnn` after the terminal emulator is spawned.
 
-## launch applications
+## Launch applications
 
 GUI applications can be launched using a drop-down menu if you have [`nlaunch`](https://github.com/jarun/nnn/tree/master/misc/nlaunch) in your `$PATH`.
 
@@ -98,7 +96,7 @@ If you are not using `nlaunch`, applications can be launched from the prompt. Us
 
 Note that you can also launch an instance of your favorite terminal in the current directory (_**open terminal here...**_) this way.
 
-## open as root
+## Open as root
 
 If you are a sudoer, open a new instance of `nnn` from the prompt with `sudo nnn`.
 
@@ -106,7 +104,7 @@ You can also have a short and sweet (but powerful) alias (which also works at th
 
     alias N='sudo nnn -dHi'
 
-## file picker
+## File picker
 
 To use `nnn` as a file picker and redirect the output to other programs, use [picker](https://github.com/jarun/nnn/blob/master/plugins/picker).
 
@@ -167,7 +165,7 @@ Notes:
 2. `nnn` doesn't delete the mount point on unmount to prevent accidental data loss. **Please ensure the mount point is not mounted if you are deleting it manually.**
 3. More information on [SSHFS](https://wiki.archlinux.org/index.php/SSHFS).
 
-## take quick notes
+## Take quick notes
 
 Set the **_absolute_** path of a file to take quick notes and reminders anytime:
 
@@ -175,7 +173,7 @@ Set the **_absolute_** path of a file to take quick notes and reminders anytime:
 
 Tip: To keep the file synced across systems you may want to specify a file synced by a cloud storage service or stored in a network share.
 
-## shell depth indicator
+## Shell depth indicator
 
 If you use `!` to spawn a shell in the current directory, it could be nice to add: 
 
@@ -185,7 +183,7 @@ To your shells rc. This will have your prompt indicate that you are within a she
 
 This together with [cd on quit](#cd-on-quit) becomes a powerful combination.
 
-## prompt shortcuts
+## Prompt shortcuts
 
 The prompts (expect the filter prompt) support some bash-like command-line shortcuts - <kbd>^A</kbd> (or <kbd>Home</kbd>), <kbd>^E</kbd> (or <kbd>End</kbd>), <kbd>^U</kbd>.
 
@@ -193,9 +191,9 @@ Key <kbd>^L</kbd> clears and <kbd>Esc</kbd> exits all prompts (except the comman
 
 To exit the command prompt (uses libreadline), clear the input and press <kbd>Enter</kbd> or <kbd>^D</kbd>.
 
-## copy file paths
+## Copy file paths
 
-#### to clipboard
+### to clipboard
 
 Along with default copy, `nnn` can pipe the absolute path of the current file or multiple files to a copier script. For example, you can use `xsel` on Linux or `pbcopy` on macOS. There's a sample [copier script](https://github.com/jarun/nnn/blob/master/misc/clipboard-copier/copier) you can edit for your OS.
 
@@ -203,7 +201,7 @@ To inform `nnn` of the executable copier script location:
 
     export NNN_COPIER="/absolute/path/to/copier"
 
-#### grab selection manually
+### grab selection manually
 
 The file paths are `NUL`-terminated, so additional processing is required to make them usable.
 
@@ -239,7 +237,7 @@ To get the list in a file:
 
     ncp > out.txt
 
-## show cp mv progress
+## Show cp mv progress
 
 **Note:** BSD and macOS users can press <kbd>^T</kbd> to check the progress.
 
@@ -254,11 +252,11 @@ Then export the required variable.
 
     export NNN_CP_MV_PROG=1
 
-## integrate patool
+## Integrate patool
 
 On systems where `atool` is not available but `patool` is, drop a copy of the Python3 script [natool](https://github.com/jarun/nnn/tree/master/misc/natool) as `atool` somewhere in `$PATH`.
 
-#### creating batch links
+## Creating batch links
 
 To create symbolic or hard links in batch:
 
@@ -268,12 +266,12 @@ To create symbolic or hard links in batch:
 - enter the link suffix (or `@` for no suffix)
 - press `s` for symbolic link or `h` for hard link
 
-## dot files on top
+## Dot files on top
 
 To show all files starting with dot (`.`, hidden files on Linux):
 
     export LC_COLLATE="C"
 
-## disable bold fonts
+## Disable bold fonts
 
 Most modern terminal emulators have the option to disable bold fonts.
