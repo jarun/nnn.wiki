@@ -11,7 +11,6 @@
 - [SSHFS mounts](#sshfs-mounts)
 - [take quick notes](#take-quick-notes)
 - [shell depth indicator](#shell-depth-indicator)
-- [create your own plugins](#create-your-own-plugins)
 - [prompt shortcuts](#prompt-shortcuts)
 - [copy file paths](#copy-file-paths)
   - [to clipboard](#to-clipboard)
@@ -177,15 +176,6 @@ If you use `!` to spawn a shell in the current directory, it could be nice to ad
 To your shells rc. This will have your prompt indicate that you are within a shell that will return you to nnn when you are done.
 
 This together with [cd on quit](#cd-on-quit) becomes a powerful combination.
-
-## create your own plugins
-
-You can create your own plugins by putting them in `${XDG_CONFIG_HOME:-$HOME/.config}/nnn/plugins`. For example you could create a executable shell script `git-changes`:
-
-    #!/usr/bin/env sh
-    git log -p -- "$@"
-
-And then trigger it by hitting the key `R` and selecting `git-changes` which will conveniently show the git log of changes to the particular file along with the code for a quick and easy review. 
 
 ## prompt shortcuts
 
