@@ -22,8 +22,6 @@ Set environment variable `NNN_BMS` as a string of `key_char:location` pairs (max
 
 ## Configure cd on quit
 
-To quit `nnn` and switch to the directory last opened follow the instructions below.
-
 Pick the appropriate file for your shell from [`misc/quitcd`](https://github.com/jarun/nnn/tree/master/misc/quitcd) and add the contents to your shell's rc file. You'll need to spawn a new shell for the change to take effect. You should start `nnn` as `n` (or modify the function name to something else). To change directory on quit press `^G` while exiting.
 
 If opted, `nnn` writes the last working directory to
@@ -34,13 +32,13 @@ If opted, `nnn` writes the last working directory to
 
 ## Preview image, video
 
-There are several plugins for previewing images and videos in the terminal:
+There are several plugins to preview images and videos in the terminal:
 
 - `thumb` - show image thumbnails in the terminal
 - `vidthumb` - show video thumbnails in the terminal
 - `viuimg` - browse images in the terminal
 
-In addition, the plaugin `sxiv` (opens its own window) is particularly useful to browse mages in a directory, set wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts))
+In addition, the plugin `sxiv` (opens its own window) is particularly useful to browse images in a directory, set the wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts))
 
 ## Read pdf as text
 
@@ -52,7 +50,7 @@ It has 2 methods to convert PDF to text. Please go through the script for the de
 
     export NNN_USE_EDITOR=1
 
-Set up a script (say `ewrap`) to open the editor in a new terminal window. You may want to change the terminal and the editor in the sample snippet below:
+Set up a script (say `ewrap`) to open the editor in a new terminal window (you may want to change the terminal and the editor in the sample snippet below):
 
 ```
 #!/usr/bin/env sh
