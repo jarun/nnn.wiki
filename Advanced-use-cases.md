@@ -1,4 +1,4 @@
-## Configure as default FM
+# Configure as default FM
 
 It's possible to configure `nnn` as your default file manager and set a keybind to launch it. The procedure is tested on the XFCE4 desktop.
 
@@ -65,7 +65,7 @@ super + n
        xfce4-terminal -e "nwrap $@"
 ```
 
-## Copy to Termux clipboard
+# Copy to Termux clipboard
 
 - Install the [Termux:API](https://play.google.com/store/apps/details?id=com.termux.api) app from Google Play
 - On Android 7 you have to "protect" Termux:API by going into the settings / protected apps menu otherwise calls to the API like termux-battery-status will hang forever
@@ -80,7 +80,7 @@ super + n
 
       export NNN_COPIER="/path/to/copier"
 
-## Pager improvements
+# Pager improvements
 
 **Note: This is severe abuse of your pager, but it makes your life richer.**
 
@@ -126,7 +126,7 @@ Note that you might want to install the following packages:
 
 In the future that `lesspipe.sh` link might change to using `atool` rather than these separate archive handlers.
 
-## Remote transfers with lftp
+# Remote transfers with lftp
 
 Broadly speaking, any terminal utility can be integrated with `nnn` easily. For remote file transfers, `lftp` is the preferred tool. Let's dicuss how the workflow can be simplified with `nnn`'s capabilities and `lftp` combined together.
 
