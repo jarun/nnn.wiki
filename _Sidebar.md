@@ -35,8 +35,8 @@ Stats, info:
 - [[From noice to nnn|From noice to nnn]]
 
 Developer:
-- [[Compile for Pi|Compile for Pi]]
-- [[Compile on Cygwin|Compile on Cygwin]]
-- [[Compile statically|Compile statically]]
-- [[Debugging nnn|Debugging nnn]]
+- [[Compile for Pi|https://github.com/jarun/nnn/wiki/Developer-guides#compile-for-pi]]
+- [[Compile on Cygwin|https://github.com/jarun/nnn/wiki/Developer-guides#compile-on-cygwin]]
+- [[Compile statically|https://github.com/jarun/nnn/wiki/Developer-guides#compile-statically]]
+- [[Debugging nnn|https://github.com/jarun/nnn/wiki/Developer-guides#debugging-nnn]]
 - [[Release checklist|Release checklist]]
