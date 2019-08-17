@@ -1,5 +1,3 @@
-# Getting started
-
 ## Quickstart
 
 1. Install the [utilities you may need](https://github.com/jarun/nnn#utility-dependencies) based on your regular workflows.
