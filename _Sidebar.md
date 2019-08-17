@@ -31,10 +31,8 @@ Stats, info:
 - [[Performance|Performance]]
 - [[Design considerations|Design considerations]]
 - [[Optimization techniques|Optimization techniques]]
-- [[Why fork?|Why fork?]]
-- [[The name|The name]]
 - [[Feature history|Feature history]]
-- [[Comparison: nnn vs. noice|Comparison: nnn vs. noice]]
+- [[From noice to nnn|From noice to nnn]]
 
 Developer:
 - [[Compile for Pi|Compile for Pi]]
