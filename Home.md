@@ -20,6 +20,8 @@ Set environment variable `NNN_BMS` as a string of `key_char:location` pairs (max
 
     export NNN_BMS='d:~/Documents;u:/home/user/Cam Uploads;D:~/Downloads/'
 
+**Note:** To jump back and forth a specific directory during a session, you can pin the directory and visit it as you need.
+
 ## Configure cd on quit
 
 Pick the appropriate file for your shell from [`misc/quitcd`](https://github.com/jarun/nnn/tree/master/misc/quitcd) and add the contents to your shell's rc file. You'll need to spawn a new shell for the change to take effect. You should start `nnn` as `n` (or modify the function name to something else). To change directory on quit press `^G` while exiting.
