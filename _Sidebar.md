@@ -2,6 +2,8 @@ Home:
 - [[Getting started|Home]]
   - [[quickstart|https://github.com/jarun/nnn/wiki#quickstart]]
   - [[add bookmarks|https://github.com/jarun/nnn/wiki#add-bookmarks]]
+  - [[configure cd on quit|https://github.com/jarun/nnn/wiki#configure-cd-on-quit]]
+  - [[image, video, pdf previews|#image-video-pdf-previews]]
 
 Users:
 - [[Configure as default FM|Configure as default FM]]
