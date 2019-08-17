@@ -86,7 +86,7 @@ If you are not using `nlaunch`, applications can be launched from the prompt. Us
 
 ## Open as root
 
-If you are a sudoer, open a new instance of `nnn` from the prompt with `sudo nnn`.
+If you are a sudoer, open a new instance of `nnn` from the built-in prompt with `sudo nnn`.
 
 You can also have a short and sweet (but powerful) alias (which also works at the `nnn` prompt):
 
