@@ -103,8 +103,8 @@ Ways to pick files:
 
 **Notes:**
 
-- pressing <kbd>Enter</kbd> on a directory enters it; when trying to pick a directory, e.g. to pipe to `cd`, use single file selection and press <kbd>q</kbd>
-- to discard selection and quit, press <kbd>^G</kbd>
+1. pressing <kbd>Enter</kbd> on a directory enters it; when trying to pick a directory, e.g. to pipe to `cd`, use single file selection and press <kbd>q</kbd>
+2. to discard selection and quit, press <kbd>^G</kbd>
 
 Example picker mode use cases:
 
