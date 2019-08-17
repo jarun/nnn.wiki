@@ -30,6 +30,12 @@ If opted, `nnn` writes the last working directory to
 
 **Note:** The extra key to _cd on quit_ is to avoid writing to a file every time `nnn` quits. This also gives the user the flexibility to choose which directory (s)he wants to land into after starting `nnn` rather than having it decided beforehand.
 
+## Hot-plugged drives
+
+External storage devices can be (un)mounted using the plugin [nmount](https://github.com/jarun/nnn/blob/master/plugins/nmount).
+
+For auto-mounting external storage drives use udev rules or udisks wrappers.
+
 ## Preview image, video
 
 There are several plugins to preview images and videos in the terminal:
