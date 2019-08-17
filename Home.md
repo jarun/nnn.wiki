@@ -32,7 +32,7 @@ If opted, `nnn` writes the last working directory to
 
 ## Hot-plugged drives
 
-External storage devices can be (un)mounted using the plugin [nmount](https://github.com/jarun/nnn/blob/master/plugins/nmount).
+External storage devices can be (un)mounted using the plugin `nmount`.
 
 For auto-mounting external storage drives use udev rules or udisks wrappers.
 
