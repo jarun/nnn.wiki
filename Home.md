@@ -36,7 +36,7 @@ Set environment variable `NNN_BMS` as a string of `key_char:location` pairs (max
 
     export NNN_BMS='d:~/Documents;u:/home/user/Cam Uploads;D:~/Downloads/'
 
-Note: Bookmark keys should be **single-character** to use them in combination with the Leader key.
+**Note:** Bookmark keys should be **single-character** to use them in combination with the Leader key.
 
 ## Configure cd on quit
 
@@ -48,7 +48,7 @@ If opted, `nnn` writes the last working directory to
 
     ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.lastd
 
-Note: The extra key to _cd on quit_ is to avoid writing to a file every time `nnn` quits. This also gives the user the flexibility to choose which directory (s)he wants to land into after starting `nnn` rather than having it decided beforehand.
+**Note:** The extra key to _cd on quit_ is to avoid writing to a file every time `nnn` quits. This also gives the user the flexibility to choose which directory (s)he wants to land into after starting `nnn` rather than having it decided beforehand.
 
 ## Preview image, video
 
@@ -84,9 +84,9 @@ Set `$VISUAL` (or `$EDITOR` if you don't have `$VISUAL) to `ewrap`:
 
     export VISUAL=ewrap
 
-Note: If you are using a tiling window manager, the new terminal window with the editor would open beside your current window. In case of traditional window managers, the new window will be placed as per the window manager's placement configuration e.g. smart or centered on XFCE4.
+**Note:** If you are using a tiling window manager, the new terminal window with the editor would open beside your current window. In case of traditional window managers, the new window will be placed as per the window manager's placement configuration e.g. smart or centered on XFCE4.
 
-Known issue: Bulk rename wouldn't work because the control returns to `nnn` after the terminal emulator is spawned.
+**Known issue:** Bulk rename wouldn't work because the control returns to `nnn` after the terminal emulator is spawned.
 
 ## Launch applications
 
@@ -94,7 +94,7 @@ GUI applications can be launched using a drop-down menu if you have [`nlaunch`](
 
 If you are not using `nlaunch`, applications can be launched from the prompt. Use `&` to launch GUI applications in the background so you can continue using `nnn`.
 
-Note that you can also launch an instance of your favorite terminal in the current directory (_**open terminal here...**_) this way.
+**Note:** You can also launch an instance of your favorite terminal in the current directory (_**open terminal here...**_) this way.
 
 ## Open as root
 
@@ -113,7 +113,7 @@ Ways to pick files:
 - use selection and press <kbd>q</kbd> to quit
 - press <kbd>Enter</kbd> to pick any earlier selection and the current entry (to avoid selecting the last file in the selection twice, press <kbd>q</kbd> instead).
 
-Notes:
+**Notes:**
 
 - pressing <kbd>Enter</kbd> on a directory enters it; when trying to pick a directory, e.g. to pipe to `cd`, use single file selection and press <kbd>q</kbd>
 - to discard selection and quit, press <kbd>^G</kbd>
@@ -159,7 +159,7 @@ If you need to pass options to the `sshfs` command, you can do so:
 
 The options must be preceded by `sshfs` and comma-separated without any space between them.
 
-Notes:
+**Notes:**
 
 1. `nnn` takes you to the mount point after successful mounts. To jump back to the last directory, press the usual <kbd>-</kbd>.
 2. `nnn` doesn't delete the mount point on unmount to prevent accidental data loss. **Please ensure the mount point is not mounted if you are deleting it manually.**
@@ -193,7 +193,7 @@ To exit the command prompt (uses libreadline), clear the input and press <kbd>En
 
 ## Copy file paths
 
-### to clipboard
+#### to clipboard
 
 Along with default copy, `nnn` can pipe the absolute path of the current file or multiple files to a copier script. For example, you can use `xsel` on Linux or `pbcopy` on macOS. There's a sample [copier script](https://github.com/jarun/nnn/blob/master/misc/clipboard-copier/copier) you can edit for your OS.
 
@@ -201,7 +201,7 @@ To inform `nnn` of the executable copier script location:
 
     export NNN_COPIER="/absolute/path/to/copier"
 
-### grab selection manually
+#### grab selection manually
 
 The file paths are `NUL`-terminated, so additional processing is required to make them usable.
 
