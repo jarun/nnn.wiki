@@ -173,7 +173,7 @@ This together with [cd on quit](#cd-on-quit) becomes a powerful combination.
 
 ## Prompt shortcuts
 
-The prompts (expect the filter prompt) support some bash-like command-line shortcuts - <kbd>^A</kbd> (or <kbd>Home</kbd>), <kbd>^E</kbd> (or <kbd>End</kbd>), <kbd>^U</kbd>.
+The prompts (except the filter prompt) support some bash-like command-line shortcuts - <kbd>^A</kbd> (or <kbd>Home</kbd>), <kbd>^E</kbd> (or <kbd>End</kbd>), <kbd>^U</kbd>.
 
 Key <kbd>^L</kbd> clears and <kbd>Esc</kbd> exits all prompts (except the command prompt).
 
