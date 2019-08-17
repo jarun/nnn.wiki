@@ -1,6 +1,7 @@
 Home:
 - [[Getting started|Home]]
   - [[quickstart|https://github.com/jarun/nnn/wiki#quickstart]]
+  - [[add bookmarks|https://github.com/jarun/nnn/wiki#add-bookmarks]]
 
 Users:
 - [[Configure as default FM|Configure as default FM]]
