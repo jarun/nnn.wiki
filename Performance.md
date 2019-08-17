@@ -101,4 +101,4 @@ $ time strace -c ls -l /usr/bin | wc -l
 1989
 ```
 
-NOTE: Each reading is taken separately at cold boot.
+**NOTE**: Each reading is taken at cold boot.
