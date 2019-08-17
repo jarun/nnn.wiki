@@ -17,7 +17,7 @@
 - [Show cp mv progress](#show-cp-mv-progress)
 - [Integrate patool](#integrate-patool)
 - [Creating batch links](#creating-batch-links)
-- [Dot files on top](#dot-files-on-top)
+- [Hidden files on top](#hidden-files-on-top)
 - [Disable bold fonts](#disable-bold-fonts)
 
 ## Quickstart
@@ -266,7 +266,7 @@ To create symbolic or hard links in batch:
 - enter the link suffix (or `@` for no suffix)
 - press `s` for symbolic link or `h` for hard link
 
-## Dot files on top
+## Hidden files on top
 
 To show all files starting with dot (`.`, hidden files on Linux):
 
