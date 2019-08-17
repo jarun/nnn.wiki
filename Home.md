@@ -3,7 +3,7 @@
 - [quickstart](#quickstart)
 - [add bookmarks](#add-bookmarks)
 - [configure cd on quit](#configure-cd-on-quit)
-- [image, video thumbnails](#image-video-thumbnails)
+- [preview image, video](#preview-image-video)
 - [read pdf as text](#read-pdf-as-text)
 - [text files in separate window](#text-files-in-separate-window)
 - [launch applications](#launch-applications)
@@ -52,7 +52,7 @@ If opted, `nnn` writes the last working directory to
 
 Note: The extra key to _cd on quit_ is to avoid writing to a file every time `nnn` quits. This also gives the user the flexibility to choose which directory (s)he wants to land into after starting `nnn` rather than having it decided beforehand.
 
-## image, video thumbnails
+## preview image, video
 
 There are several plugins for previewing images and videos in the terminal:
 
