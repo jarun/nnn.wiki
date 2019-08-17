@@ -3,7 +3,7 @@
 - [quickstart](#quickstart)
 - [add bookmarks](#add-bookmarks)
 - [configure cd on quit](#configure-cd-on-quit)
-- [image, video in terminal](#image-video-in-terminal)
+- [image, video thumbnails](#image-video-thumbnails)
 - [read pdf as text](#read-pdf-as-text)
 - [text files in separate window](#text-files-in-separate-window)
 - [launch applications](#launch-applications)
@@ -52,13 +52,13 @@ If opted, `nnn` writes the last working directory to
 
 Note: The extra key to _cd on quit_ is to avoid writing to a file every time `nnn` quits. This also gives the user the flexibility to choose which directory (s)he wants to land into after starting `nnn` rather than having it decided beforehand.
 
-## image, video in terminal
+## image, video thumbnails
 
-There are several plugins for previewing images, videos and pdfs in the terminal:
+There are several plugins for previewing images and videos in the terminal:
 
-- `viuimg` - browse images in the terminal
 - `thumb` - show image thumbnails in the terminal
 - `vidthumb` - show video thumbnails in the terminal
+- `viuimg` - browse images in the terminal
 
 In addition, the plaugin `sxiv` (opens its own window) is particularly useful to browse mages in a directory, set wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts))
 
