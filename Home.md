@@ -1,3 +1,5 @@
+## Getting started
+
 - [quickstart](#quickstart)
 - [add bookmarks](#add-bookmarks)
 - [cd on quit](#cd-on-quit)
