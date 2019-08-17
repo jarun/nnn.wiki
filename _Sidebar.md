@@ -36,7 +36,7 @@ Stats, info:
 - [[Feature history|Feature history]]
 - [[Comparison: nnn vs. noice|Comparison: nnn vs. noice]]
 
-Developers:
+Developer:
 - [[Compile for Pi|Compile for Pi]]
 - [[Compile on Cygwin|Compile on Cygwin]]
 - [[Compile statically|Compile statically]]
