@@ -1,24 +1,4 @@
-## Getting started
-
-- [Quickstart](#quickstart)
-- [Add bookmarks](#add-bookmarks)
-- [Configure cd on quit](#configure-cd-on-quit)
-- [Preview image, video](#preview-image-video)
-- [Read pdf as text](#read-pdf-as-text)
-- [Text files in new window](#text-files-in-new-window)
-- [Launch applications](#launch-applications)
-- [Open as root](#open-as-root)
-- [File picker](#file-picker)
-- [SSHFS mounts](#sshfs-mounts)
-- [Take quick notes](#take-quick-notes)
-- [Shell depth indicator](#shell-depth-indicator)
-- [Prompt shortcuts](#prompt-shortcuts)
-- [Copy file paths](#copy-file-paths)
-- [Show cp mv progress](#show-cp-mv-progress)
-- [Integrate patool](#integrate-patool)
-- [Creating batch links](#creating-batch-links)
-- [Hidden files on top](#hidden-files-on-top)
-- [Disable bold fonts](#disable-bold-fonts)
+# Getting started
 
 ## Quickstart
 
