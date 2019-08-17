@@ -1,3 +1,4 @@
+Home:
 - [[Getting started|Home]]
   - [[quickstart|https://github.com/jarun/nnn/wiki#quickstart]]
 
