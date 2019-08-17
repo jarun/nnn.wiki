@@ -3,7 +3,7 @@ Home:
   - [[quickstart|https://github.com/jarun/nnn/wiki#quickstart]]
   - [[add bookmarks|https://github.com/jarun/nnn/wiki#add-bookmarks]]
   - [[configure cd on quit|https://github.com/jarun/nnn/wiki#configure-cd-on-quit]]
-  - [[image, video thumbnails|https://github.com/jarun/nnn/wiki#image-video-thumbnails]]
+  - [[preview image, video|https://github.com/jarun/nnn/wiki#preview-image-video]]
   - [[read pdf as text|https://github.com/jarun/nnn/wiki#read-pdf-as-text]]
 
 Users:
