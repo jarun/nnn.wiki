@@ -21,7 +21,7 @@
 - [x] per-context detail/light mode
 - [x] case-insensitive version compare
 - [x] FreeDesktop compliant trashing
-- [x] Show a `+` symbol before selected entries
+- [x] show a `+` symbol before selected entries
 - [x] _wild_ mode (option `-w`, key <kbd>^W</kbd>) for _nav-as-you-type_
 - [x] POSIX-compliant GUI app launcher with drop-down menu (key <kbd>=</kbd>)
 - [x] show permissions in detail mode
