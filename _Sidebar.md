@@ -6,7 +6,7 @@ Stats, info:
 - [[Comparison: nnn vs. noice|Comparison: nnn vs. noice]]
 
 Users:
-- [[Wiki Overview|Home]]
+- [[Getting started|Getting started]]
 - [[Configure as default FM|Configure as default FM]]
 - [[Copy to Termux clipboard|Copy to Termux clipboard]]
 - [[Remote transfers with lftp|Remote transfers with lftp]]
