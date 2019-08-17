@@ -14,7 +14,6 @@ Beginner:
 - [[Shell depth indicator|https://github.com/jarun/nnn/wiki#shell-depth-indicator]]
 - [[Prompt shortcuts|https://github.com/jarun/nnn/wiki#prompt-shortcuts]]
 - [[Copy file paths|https://github.com/jarun/nnn/wiki#copy-file-paths]]
-- [[Show cp mv progress|https://github.com/jarun/nnn/wiki#show-cp-mv-progress]]
 - [[Integrate patool|https://github.com/jarun/nnn/wiki#integrate-patool]]
 - [[Creating batch links|https://github.com/jarun/nnn/wiki#creating-batch-links]]
 - [[Hidden files on top|https://github.com/jarun/nnn/wiki#hidden-files-on-top]]
@@ -22,6 +21,7 @@ Beginner:
 
 Advanced:
 - [[Configure as default FM|https://github.com/jarun/nnn/wiki/Advanced-use-cases#configure-as-default-fm]]
+- [[Show cp mv progress|https://github.com/jarun/nnn/wiki/Advanced-use-cases#show-cp-mv-progress]]
 - [[Copy to Termux clipboard|https://github.com/jarun/nnn/wiki/Advanced-use-cases#copy-to-termux-clipboard]]
 - [[Pager improvements|https://github.com/jarun/nnn/wiki/Advanced-use-cases#pager-improvements]]
 - [[Remote transfers with lftp|https://github.com/jarun/nnn/wiki/Advanced-use-cases#remote-transfers-with-lftp]]
