@@ -4,7 +4,7 @@ Getting started:
 - [[Configure cd on quit|https://github.com/jarun/nnn/wiki#configure-cd-on-quit]]
 - [[Preview image, video|https://github.com/jarun/nnn/wiki#preview-image-video]]
 - [[Read pdf as text|https://github.com/jarun/nnn/wiki#read-pdf-as-text]]
-- [[Text files in separate window|https://github.com/jarun/nnn/wiki#text-files-in-separate-window]]
+- [[Text files in new window|https://github.com/jarun/nnn/wiki#text-files-in-new-window]]
 
 Users:
 - [[Configure as default FM|Configure as default FM]]
