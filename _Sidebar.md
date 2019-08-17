@@ -1,9 +1,9 @@
 Getting started:
-- [[quickstart|https://github.com/jarun/nnn/wiki#quickstart]]
-- [[add bookmarks|https://github.com/jarun/nnn/wiki#add-bookmarks]]
-- [[configure cd on quit|https://github.com/jarun/nnn/wiki#configure-cd-on-quit]]
-- [[preview image, video|https://github.com/jarun/nnn/wiki#preview-image-video]]
-- [[read pdf as text|https://github.com/jarun/nnn/wiki#read-pdf-as-text]]
+- [[Quickstart|https://github.com/jarun/nnn/wiki#quickstart]]
+- [[Add bookmarks|https://github.com/jarun/nnn/wiki#add-bookmarks]]
+- [[Configure cd on quit|https://github.com/jarun/nnn/wiki#configure-cd-on-quit]]
+- [[Preview image, video|https://github.com/jarun/nnn/wiki#preview-image-video]]
+- [[Read pdf as text|https://github.com/jarun/nnn/wiki#read-pdf-as-text]]
 
 Users:
 - [[Configure as default FM|Configure as default FM]]
