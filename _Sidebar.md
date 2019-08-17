@@ -32,6 +32,7 @@ Stats, info:
 - [[Design considerations|Design considerations]]
 - [[Optimization techniques|Optimization techniques]]
 - [[Why fork?|Why fork?]]
+- [[The name|The name]]
 - [[Feature history|Feature history]]
 - [[Comparison: nnn vs. noice|Comparison: nnn vs. noice]]
 
