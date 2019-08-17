@@ -20,8 +20,6 @@ Set environment variable `NNN_BMS` as a string of `key_char:location` pairs (max
 
     export NNN_BMS='d:~/Documents;u:/home/user/Cam Uploads;D:~/Downloads/'
 
-**Note:** Bookmark keys should be **single-character** to use them in combination with the Leader key.
-
 ## Configure cd on quit
 
 To quit `nnn` and switch to the directory last opened follow the instructions below.
