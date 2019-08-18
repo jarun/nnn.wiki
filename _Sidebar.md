@@ -1,3 +1,5 @@
+![logo](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Noto_Emoji_Pie_1f42c.svg/480px-Noto_Emoji_Pie_1f42c.svg.png)
+
 Beginner:
 - [[Quickstart|https://github.com/jarun/nnn/wiki#quickstart]]
 - [[Add bookmarks|https://github.com/jarun/nnn/wiki#add-bookmarks]]
