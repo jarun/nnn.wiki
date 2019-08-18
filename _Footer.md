@@ -1,1 +1,1 @@
-[[Top↑|https://github.com/jarun/nnn/wiki#getting-started]]
+[[Top↑|#]]
