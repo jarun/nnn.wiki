@@ -1,1 +1,1 @@
-[[Home↑|https://github.com/jarun/nnn/wiki]]
+[[Home 🏠|https://github.com/jarun/nnn/wiki]]
