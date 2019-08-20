@@ -6,7 +6,7 @@
 
 # The name
 
-The name `nnn` is a recursive acronym from _Nnn is Not Noice_, suggested by a longtime friend.
+The name `nnn` is a recursive acronym from _NNN's Not Noice!_, suggested by a longtime friend.
 
 # nnn vs. noice
 
