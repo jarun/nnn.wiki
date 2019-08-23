@@ -76,9 +76,7 @@ To enable the feature, copy the avdcpmv-patched binaries in your PATH. Note that
     sudo cp src/cp /usr/local/bin/cpg
     sudo cp src/mv /usr/local/bin/mvg
 
-Then export the required variable.
-
-    export NNN_CP_MV_PROG=1
+Use the relevant program option to show the progress.
 
 # Copy to Termux clipboard
 
