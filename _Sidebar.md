@@ -2,6 +2,13 @@
 <a><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Noto_Emoji_Oreo_1f42c.svg/128px-Noto_Emoji_Oreo_1f42c.svg.png" /></a>
 </p>
 
+Concepts:
+- [[Contexts|https://github.com/jarun/nnn/wiki#contexts]]
+- [[Selection|https://github.com/jarun/nnn/wiki#selection]]
+- [[Filters|https://github.com/jarun/nnn/wiki#filters]]
+- [[Navigate-as-you-type|https://github.com/jarun/nnn/wiki#navigate-as-you-type]]
+- [[File indicators|https://github.com/jarun/nnn/wiki#file-indicators]]
+
 Beginner:
 - [[Quickstart|https://github.com/jarun/nnn/wiki/Basic-use-cases#quickstart]]
 - [[Add bookmarks|https://github.com/jarun/nnn/wiki/Basic-use-cases#add-bookmarks]]
