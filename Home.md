@@ -31,7 +31,7 @@ Any number of `nnn` instances can be opened simultaneously using a terminal mult
 
     dvtm -m '\\' n n
 
-Note that the `dvtm` MOD key is redefined to <kbd>\</kbd> as the default one (<kbd>^G</kbd>) is also an `nnn` shortcut.
+Note that the `dvtm` MOD key is redefined to <kbd>\\</kbd> as the default one (<kbd>^G</kbd>) is also an `nnn` shortcut.
 
 ## Selection
 
