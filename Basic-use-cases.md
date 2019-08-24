@@ -1,4 +1,4 @@
-# Quickstart
+## Quickstart
 
 1. Install the [utilities you may need](https://github.com/jarun/nnn#utility-dependencies) based on your regular workflows.
 2. Configure [cd on quit](#configure-cd-on-quit).
