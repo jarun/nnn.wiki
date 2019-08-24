@@ -27,11 +27,11 @@ colors: 0-black, 1-red, 2-green, 3-yellow, 4-blue (default), 5-magenta, 6-cyan, 
 
 #### Dual pane
 
-Any number of `nnn` instances can be opened simultaneously using a terminal multiplexter. For example, to open 2 instances or a dual pane mode in `dvtm`, have the following alias:
+Any number of `nnn` instances can be opened simultaneously using a terminal multiplexter. For example, to open 2 instances or a dual pane mode in `dvtm`, run:
 
-    alias n2="dvtm -m '\\' nnn nnn"
+    dvtm -m '\\' n n
 
-Note that the `dvtm` MOD key is redefined to <kbd>^H</kbd> as the default one (<kbd>^G</kbd>) is also an `nnn` shortcut.
+Note that the `dvtm` MOD key is redefined to <kbd>\</kbd> as the default one (<kbd>^G</kbd>) is also an `nnn` shortcut.
 
 ## Selection
 
