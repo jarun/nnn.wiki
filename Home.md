@@ -23,6 +23,19 @@ Each context can have its own directory color specified in `NNN_CONTEXT_COLORS`.
 
 colors: 0-black, 1-red, 2-green, 3-yellow, 4-blue (default), 5-magenta, 6-cyan, 7-white
 
+| Code | Color |
+|:---:| --- |
+| `0` | Black |
+| `1` | Red |
+| `2` | Green |
+| `3` | Yellow |
+| `4` | Blue |
+| `5` | Magenta |
+| `6` | Cyan |
+| `7` | White |
+
+`4` (Blue) is the default.
+
 #### Dual pane
 
 Any number of `nnn` instances can be opened simultaneously using a terminal multiplexter. For example, to open 2 instances or a dual pane mode in `dvtm`, run:
@@ -75,7 +88,7 @@ This mode takes navigation to the next level when short, unique keypress sequenc
 
 The following indicators are used in the detail view:
 
-| Indicator | File Type |
+| Indicator | File type |
 |:---:| --- |
 | `/` | Directory |
 | `*` | Executable |
