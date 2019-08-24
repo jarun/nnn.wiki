@@ -1,246 +1,84 @@
 # Getting started
 
-We understand you are checking out a new terminal utility and getting accustomed can be tricky. `nnn` does have its share of [building blocks and workflows](https://github.com/jarun/nnn#concepts). However, it's written in a way to unfold only when the user is ready. E.g., the interface of `nnn` is intentionally kept minimal so a new user can start with the bare minimum and play around with just 7 familiar keys. (S)he will press <kbd>d</kbd> and eventually add an alias with the `-d` program option only when (s)he wants to dive deeper.
+We understand you are checking out a new terminal utility and getting accustomed can be tricky. `nnn` does have its share of building blocks and workflows. However, it's written in a way to unfold only when the user is ready. E.g., the interface of `nnn` is intentionally kept minimal so a new user can start with the bare minimum and play around with just 7 familiar keys. (S)he will press <kbd>d</kbd> and eventually add an alias with the `-d` program option only when (s)he wants to dive deeper.
 
 The intention of this wiki is to make the transition simpler and keep the learning curve low. It's editable by anyone. If you find something interesting please share with others.
 
-## Quickstart
+## Contexts
 
-1. Install the [utilities you may need](https://github.com/jarun/nnn#utility-dependencies) based on your regular workflows.
-2. Configure [cd on quit](#configure-cd-on-quit).
-3. Optionally open all text files in `$EDITOR` (fallback vi): `export NNN_USE_EDITOR=1`
-4. For additional functionality [install plugins](https://github.com/jarun/nnn/tree/master/plugins#installing-plugins) and the GUI app launcher [`nlaunch`](https://github.com/jarun/nnn/tree/master/misc/nlaunch).
+Contexts serve the purpose of exploring multiple directories simultaneously. 4 contexts are available. The status of the contexts are shown in the top left corner:
 
-- Don't memorize keys. Arrows, <kbd>/</kbd> and <kbd>q</kbd> suffice. Press <kbd>?</kbd> for help on keyboard shortcuts anytime.
-- To set `nnn` as the default file manager, follow these [instructions](https://github.com/jarun/nnn/wiki/Advanced-use-cases#configure-as-default-fm).
+- the current context is in reverse video
+- other active contexts are underlined
+- rest are inactive
 
-## Add bookmarks
+On context creation, the state of the previous context is copied. Each context remembers its last visited directory.
 
-Set environment variable `NNN_BMS` as a string of `key_char:location` pairs (max 10) separated by semicolons (`;`):
+#### Context-specific color
 
-    export NNN_BMS='d:~/Documents;u:/home/user/Cam Uploads;D:~/Downloads/'
+Each context can have its own directory color specified in `NNN_CONTEXT_COLORS`.
 
-**Note:** To jump back and forth a specific directory during a session, you can pin the directory and visit it as you need.
+colors: 0-black, 1-red, 2-green, 3-yellow, 4-blue (default), 5-magenta, 6-cyan, 7-white
 
-## Configure cd on quit
+#### Dual pane
 
-Pick the appropriate file for your shell from [`misc/quitcd`](https://github.com/jarun/nnn/tree/master/misc/quitcd) and add the contents to your shell's rc file. You'll need to spawn a new shell for the change to take effect. You should start `nnn` as `n` (or modify the function name to something else). To change directory on quit press `^G` while exiting.
+Any number of `nnn` instances can be opened simultaneously using a terminal multiplexter. For example, to open 2 instances or a dual pane mode in `dvtm`, have the following alias:
 
-If opted, `nnn` writes the last working directory to
+    alias n2="dvtm -m '^h' nnn nnn"
 
-    ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.lastd
+Note that the `dvtm` MOD key is redefined to <kbd>^H</kbd> as the default one (<kbd>^G</kbd>) is also an `nnn` shortcut.
 
-**Note:** The extra key to _cd on quit_ is to avoid writing to a file every time `nnn` quits. This also gives the user the flexibility to choose which directory (s)he wants to land into after starting `nnn` rather than having it decided beforehand.
+## Selection
 
-## Hot-plugged drives
+Use <kbd>^K</kbd> to select the file under the cursor.
 
-External storage devices can be (un)mounted using the plugin `nmount`.
+To select multiple files:
 
-For auto-mounting external storage drives use udev rules or udisks wrappers.
+- press <kbd>^Y</kbd> to enter selection mode. In this mode it's possible to
+  - cherry-pick individual files one by one by pressing <kbd>^K</kbd> on each entry (works across directories and contexts); or,
+  - navigate to another file in the same directory to select a range of files
+- press <kbd>^Y</kbd> again to save the selection and exit selection mode.
 
-## Preview image, video
+_NOTE:_ If you are on BSD/macOS, please check the [BSD terminal issue](https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue) with <kbd>^Y</kbd> for workaround.
 
-There are several plugins to preview images and videos in the terminal:
+Selected files are visually indicated by a `+` before the entries.
 
-- `thumb` - show image thumbnails in the terminal
-- `vidthumb` - show video thumbnails in the terminal
-- `viuimg` - browse images in the terminal
+The selection can now be listed, copied, moved, removed, archived or linked.
 
-In addition, the plugin `sxiv` (opens its own window) is particularly useful to browse images in a directory, set the wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts))
+Navigate to a target directory then use <kbd>P</kbd> (cp) or <kbd>V</kbd> (mv) to copy or move the selected files.
 
-## Read pdf as text
+Absolute paths of the selected files are copied to the temporary file `.selection` in the config directory. The path is shown in the help and configuration screen. If `$NNN_COPIER` is set the file paths are also copied to the system clipboard.
 
-The plugin `pdfview` can convert and render PDF files as text in the terminal.
+## Filters
 
-It has 2 methods to convert PDF to text. Please go through the script for the details.
+Filters support regexes (default) to instantly (search-as-you-type) list the matching entries in the current directory.
 
-## Text files in new window
+Common use cases:
+- to list all matches starting with the filter expression, start the expression with a `^` (caret) symbol
+- type `\.mkv` to list all MKV files
+- use `.*` to match any character (_sort of_ fuzzy search)
 
-    export NNN_USE_EDITOR=1
+There is a program option to filter entries by substring match instead of regex.
 
-Set up a script (say `ewrap`) to open the editor in a new terminal window (you may want to change the terminal and the editor in the sample snippet below):
+## Navigate-as-you-type
 
-```
-#!/usr/bin/env sh
+In this mode directories are opened in filter mode, allowing continuous navigation. Works best with the **arrow keys**.
 
-xfce4-terminal -e "vim $@"
-```
+When there's a unique match and it's a directory, `nnn` auto selects the directory and enters it in this mode. Use the relevant program option to disable this behaviour.
 
-Make `ewrap` executable and drop it somewhere in your `$PATH`.
+This mode takes navigation to the next level when short, unique keypress sequences are possible. For example, to reach `nnn` development directory (located at `~/GitHub/nnn`) from my `$HOME` (which is the default directory the terminal starts in), I use the sequence <kbd>g</kbd><kbd>n</kbd>.
 
-Set `$VISUAL` (or `$EDITOR` if you don't have `$VISUAL) to `ewrap`:
+## File indicators
 
-    export VISUAL=ewrap
+The following indicators are used in the detail view:
 
-**Note:** If you are using a tiling window manager, the new terminal window with the editor would open beside your current window. In case of traditional window managers, the new window will be placed as per the window manager's placement configuration e.g. smart or centered on XFCE4.
-
-**Known issue:** Bulk rename wouldn't work because the control returns to `nnn` after the terminal emulator is spawned.
-
-## Launch applications
-
-GUI applications can be launched using a drop-down menu if you have [`nlaunch`](https://github.com/jarun/nnn/tree/master/misc/nlaunch) in your `$PATH`.
-
-If you are not using `nlaunch`, applications can be launched from the prompt. Use `&` to launch GUI applications in the background so you can continue using `nnn`.
-
-**Note:** You can also launch an instance of your favorite terminal in the current directory (_**open terminal here...**_) this way.
-
-## Open as root
-
-If you are a sudoer, open a new instance of `nnn` from the built-in prompt with `sudo nnn`.
-
-You can also have a short and sweet (but powerful) alias (which also works at the `nnn` prompt):
-
-    alias N='sudo nnn -dHi'
-
-## File picker
-
-To use `nnn` as a file picker and redirect the output to other programs, use [picker](https://github.com/jarun/nnn/blob/master/plugins/picker).
-
-Ways to pick files:
-
-- use selection and press <kbd>q</kbd> to quit
-- press <kbd>Enter</kbd> to pick any earlier selection and the current entry (to avoid selecting the last file in the selection twice, press <kbd>q</kbd> instead).
-
-**Notes:**
-
-1. pressing <kbd>Enter</kbd> on a directory enters it; when trying to pick a directory, e.g. to pipe to `cd`, use single file selection and press <kbd>q</kbd>
-2. to discard selection and quit, press <kbd>^G</kbd>
-
-Example picker mode use cases:
-
-```
-// list some files
-$ ls -l $(nnn -p -)
--rw-rw-r-- 1 vaio vaio 14722 Jul 10 07:24 /home/vaio/GitHub/nnn/CHANGELOG
--rw-rw-r-- 1 vaio vaio  1472 Jul  7 21:49 /home/vaio/GitHub/nnn/LICENSE
--rw-rw-r-- 1 vaio vaio  1697 Jul 10 07:24 /home/vaio/GitHub/nnn/Makefile
-```
-
-```
-// Attach some files and send a mail
-$ neomutt -a $(nnn -p -) ...
-```
-
-```
-// append some files to MOC playlist
-$ mocp -a $(nnn -p -)
-```
-
-## SSHFS mounts
-
-To connect to and mount remote shares using SSHFS, `nnn` requires the ssh configuration file `~/.ssh/config` to have the host entries. sshfs reads this file.
-
-Example host entry for a Termux environment on Android device:
-
-```
-Host phone
-    HostName 192.168.0.102
-    User u0_a117
-    Port 8022
-```
-
-The above host `phone` will be mounted at `${XDG_CONFIG_HOME:-$HOME/.config}/nnn/phone`. `nnn` creates the directory `phone` if it doesn't exist.
-
-If you need to pass options to the `sshfs` command, you can do so:
-
-    export NNN_SSHFS_OPTS='sshfs -o reconnect,idmap=user,cache_timeout=3600'
-
-The options must be preceded by `sshfs` and comma-separated without any space between them.
-
-**Notes:**
-
-1. `nnn` takes you to the mount point after successful mounts. To jump back to the last directory, press the usual <kbd>-</kbd>.
-2. `nnn` doesn't delete the mount point on unmount to prevent accidental data loss. **Please ensure the mount point is not mounted if you are deleting it manually.**
-3. More information on [SSHFS](https://wiki.archlinux.org/index.php/SSHFS).
-
-## Take quick notes
-
-Set the **_absolute_** path of a file to take quick notes and reminders anytime:
-
-    export NNN_NOTE='/home/user/.mynotes'
-
-Tip: To keep the file synced across systems you may want to specify a file synced by a cloud storage service or stored in a network share.
-
-## Shell depth indicator
-
-If you use `!` to spawn a shell in the current directory, it could be nice to add: 
-
-    [ -n "$NNNLVL" ] && PS1="N$NNNLVL $PS1"
-
-To your shells rc. This will have your prompt indicate that you are within a shell that will return you to nnn when you are done.
-
-This together with [cd on quit](#cd-on-quit) becomes a powerful combination.
-
-## Prompt shortcuts
-
-The prompts (except the filter prompt) support some bash-like command-line shortcuts - <kbd>^A</kbd> (or <kbd>Home</kbd>), <kbd>^E</kbd> (or <kbd>End</kbd>), <kbd>^U</kbd>.
-
-Key <kbd>^L</kbd> clears and <kbd>Esc</kbd> exits all prompts (except the command prompt).
-
-To exit the command prompt (uses libreadline), clear the input and press <kbd>Enter</kbd> or <kbd>^D</kbd>.
-
-## Copy file paths
-
-#### to clipboard
-
-Along with default copy, `nnn` can pipe the absolute path of the current file or multiple files to a copier script. For example, you can use `xsel` on Linux or `pbcopy` on macOS. There's a sample [copier script](https://github.com/jarun/nnn/blob/master/misc/clipboard-copier/copier) you can edit for your OS.
-
-To inform `nnn` of the executable copier script location:
-
-    export NNN_COPIER="/absolute/path/to/copier"
-
-#### grab selection manually
-
-The file paths are `NUL`-terminated, so additional processing is required to make them usable.
-
-To get a space-separated list of the file paths in selection:
-
-    cat ~/.config/nnn/.selection | xargs -0 echo
-
-To get a newline-separated list of the file paths in selection:
-
-    # bash/zsh
-    ls -ltr `cat ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection | tr '\0' '\n'`
-    ls -ltr $(cat ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection | tr '\0' '\n')
-
-    # fish
-    ls -ltr (cat ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection | tr '\0' '\n')
-
-An alias may be handy, e.g. when you want to copy selection at the _run a command_ prompt:
-
-    alias ncp="cat ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection | tr '\0' '\n'"
-
-so you can easily handle files together (**even at the `nnn` command prompt!**):
-
-    # bash/zsh
-    ls -ltr `ncp`
-    ls -ltr $(ncp)
-    vimdiff $(ncp) // compare 2 selected files
-
-    # fish
-    ls -ltr (ncp)
-    vimdiff (ncp) // compare 2 selected files
-
-To get the list in a file:
-
-    ncp > out.txt
-
-## Creating batch links
-
-To create symbolic or hard links in batch:
-
-- select the file(s) you want to link
-- go to the target directory
-- press <kbd>n</kbd>
-- enter the link suffix (or `@` for no suffix)
-- press `s` for symbolic link or `h` for hard link
-
-## Hidden files on top
-
-To show all files starting with dot (`.`, hidden files on Linux):
-
-    export LC_COLLATE="C"
-
-## Disable bold fonts
-
-Most modern terminal emulators have the option to disable bold fonts.
+| Indicator | File Type |
+|:---:| --- |
+| `/` | Directory |
+| `*` | Executable |
+| <code>&#124;</code> | Fifo |
+| `=` | Socket |
+| `@` | Symbolic Link |
+| `b` | Block Device |
+| `c` | Character Device |
+| `?` | Unknown |
