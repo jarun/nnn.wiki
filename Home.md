@@ -21,20 +21,16 @@ On context creation, the state of the previous context is copied. Each context r
 
 Each context can have its own directory color specified in `NNN_CONTEXT_COLORS`.
 
-colors: 0-black, 1-red, 2-green, 3-yellow, 4-blue (default), 5-magenta, 6-cyan, 7-white
-
 | Code | Color |
 |:---:| --- |
 | `0` | Black |
 | `1` | Red |
 | `2` | Green |
 | `3` | Yellow |
-| `4` | Blue |
+| `4` | Blue (default) |
 | `5` | Magenta |
 | `6` | Cyan |
 | `7` | White |
-
-`4` (Blue) is the default.
 
 #### Dual pane
 
