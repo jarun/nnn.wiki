@@ -1,7 +1,7 @@
+# Getting started
+
 ![](https://i.imgur.com/4XqgxxW.png)
 ---
-
-# Getting started
 
 We understand you are checking out a new terminal utility and getting accustomed can be tricky. `nnn` does have its share of building blocks and workflows. However, it's written in a way to unfold only when the user is ready. E.g., the interface of `nnn` is intentionally kept minimal so a new user can start with the bare minimum and play around with just 7 familiar keys. (S)he will press <kbd>d</kbd> and eventually add an alias with the `-d` program option only when (s)he wants to dive deeper.
 
