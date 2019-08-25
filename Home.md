@@ -38,7 +38,7 @@ Any number of `nnn` instances can be opened simultaneously using a terminal mult
 
     dvtm -m '\\' n n
 
-Note that the `dvtm` MOD key is redefined to <kbd>\\</kbd> as the default one (<kbd>^G</kbd>) is also an `nnn` shortcut.
+**Note:** The `dvtm` MOD key is redefined to <kbd>\\</kbd> as the default one (<kbd>^G</kbd>) is also an `nnn` shortcut.
 
 ## Selection
 
@@ -51,7 +51,7 @@ To select multiple files:
   - navigate to another file in the same directory to select a range of files
 - press <kbd>^Y</kbd> again to save the selection and exit selection mode.
 
-_NOTE:_ If you are on BSD/macOS, please check the [BSD terminal issue](https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue) with <kbd>^Y</kbd> for workaround.
+**Note:** If you are on BSD/macOS, please check the [BSD terminal issue](https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue) with <kbd>^Y</kbd> for workaround.
 
 Selected files are visually indicated by a `+` before the entries.
 
@@ -79,6 +79,8 @@ In this mode directories are opened in filter mode, allowing continuous navigati
 When there's a unique match and it's a directory, `nnn` auto selects the directory and enters it in this mode. Use the relevant program option to disable this behaviour.
 
 This mode takes navigation to the next level when short, unique keypress sequences are possible. For example, to reach `nnn` development directory (located at `~/GitHub/nnn`) from my `$HOME` (which is the default directory the terminal starts in), I use the sequence <kbd>g</kbd><kbd>n</kbd>.
+
+**Note:** <kbd>/</kbd> acts as an additional Leader key when filter is on.
 
 ## File indicators
 
