@@ -92,7 +92,7 @@ The following indicators are used in the detail view:
 | `*` | Executable |
 | <code>&#124;</code> | Fifo |
 | `=` | Socket |
-| `@` | Symbolic Link |
-| `b` | Block Device |
-| `c` | Character Device |
+| `@` | Symbolic link |
+| `b` | Block device |
+| `c` | Character device |
 | `?` | Unknown |
