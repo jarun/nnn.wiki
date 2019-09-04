@@ -70,7 +70,7 @@ Set `$VISUAL` (or `$EDITOR` if you don't have `$VISUAL) to `ewrap`:
 
 **Known issue:** Bulk rename wouldn't work because the control returns to `nnn` after the terminal emulator is spawned.
 
-Perhaps a better approach is to open `nnn` in a multiplexer like `dvtm`.
+An alternative approach is to combine and use `nnn` with a multiplexer like `dvtm`:
 
 ![](https://i.imgur.com/gLCuaqX.png)
 
