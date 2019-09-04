@@ -70,6 +70,10 @@ Set `$VISUAL` (or `$EDITOR` if you don't have `$VISUAL) to `ewrap`:
 
 **Known issue:** Bulk rename wouldn't work because the control returns to `nnn` after the terminal emulator is spawned.
 
+Perhaps a better approach is to open `nnn` in a multiplexer like `dvtm`.
+
+![](https://i.imgur.com/gLCuaqX.png)
+
 ## Launch applications
 
 GUI applications can be launched using a drop-down menu if you have [`nlaunch`](https://github.com/jarun/nnn/tree/master/misc/nlaunch) in your `$PATH`.
