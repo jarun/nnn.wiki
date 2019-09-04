@@ -1,4 +1,4 @@
-# Compile for Pi
+## Compile for Pi
 
 `nnn` v2.2-1 package has been tested in **native armhf device - Cortex A15 (kernel 4.14.44)** and **qemu armhf environment (kernel 4.18.6).**
 
@@ -76,7 +76,7 @@ License: BSD 2-Clause
 Webpage: https://github.com/jarun/nnn
 ```
 
-# Compile on Cygwin
+## Compile on Cygwin
 
 #### Installation
 
@@ -96,7 +96,7 @@ Webpage: https://github.com/jarun/nnn
 
       export NNN_COPIER="/path/to/copier"
 
-# Compile statically
+## Compile statically
 
 The following procedure is tested on Ubuntu 16.04 amd64 for the **`norl`** target.
 
@@ -116,7 +116,7 @@ The following procedure is tested on Ubuntu 16.04 amd64 for the **`norl`** targe
        file nnn
        nnn: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), statically linked, for GNU/Linux 2.6.32, BuildID[sha1]=1be54d27687f83cf42393dd59dba2723798956de, stripped
 
-# Debugging nnn
+## Debugging nnn
 
 To debug `nnn` compile the program in debug mode:
 
