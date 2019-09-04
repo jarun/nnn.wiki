@@ -1,5 +1,3 @@
-## Optimization
-
 `nnn` uses highly optimized algorithms for performance. Some of the significant factors are listed below:
 
 - quicksort with pre-filters to sort files based on filename, modification time, size etc.
