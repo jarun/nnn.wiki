@@ -10,6 +10,7 @@ Concepts:
 - [[Filters|https://github.com/jarun/nnn/wiki#filters]]
 - [[Navigate-as-you-type|https://github.com/jarun/nnn/wiki#navigate-as-you-type]]
 - [[File indicators|https://github.com/jarun/nnn/wiki#file-indicators]]
+- [[Status bar symbols|https://github.com/jarun/nnn/wiki#status-bar-symbols]]
 
 How to:
 - [[Quickstart|https://github.com/jarun/nnn/wiki/Basic-use-cases#quickstart]]
