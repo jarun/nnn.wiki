@@ -99,3 +99,17 @@ The following indicators are used in the detail view:
 | `b` | Block device |
 | `c` | Character device |
 | `?` | Unknown |
+
+## Status bar symbols
+
+| Symbol | Meaning |
+|:---:| --- |
+| `x/y` | current file number / total files |
+| `(n)` | number of selected files |
+| `Y` | selection mode |
+| `T` | modification time sorted |
+| `A` | access time sorted |
+| `S` | size sorted |
+| `E` | file extension sorted |
+| `du` | disk usage |
+| `au` | apparent disk usage |
