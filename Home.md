@@ -61,6 +61,8 @@ To select multiple files:
   - navigate to another file in the same directory to select a range of files
 - press <kbd>^Y</kbd> again to save the selection and exit selection mode.
 
+Press <kbd>^Y</kbd> twice to clear selection.
+
 **Note:** If you are on BSD/macOS, please check the [BSD terminal issue](https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue) with <kbd>^Y</kbd> for workaround.
 
 Selected files are visually indicated by a `+` before the entries.
