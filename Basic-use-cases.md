@@ -223,6 +223,16 @@ To get the list in a file:
 
     ncp > out.txt
 
+## Duplicate file
+
+To duplicate the current entry:
+
+- press <kbd>^R</kbd>
+- keep the name unchanged in the prompt and press <kbd>Enter</kbd>
+- in the next prompt ("copy name"), provide the preferred name for the duplicate and press <kbd>Enter</kbd>
+
+NOTE: To cancel the rename or duplicate operations, press <kdb>Enter</kbd> in both prompts without changing the file name.
+
 ## Creating batch links
 
 To create symbolic or hard links in batch:
