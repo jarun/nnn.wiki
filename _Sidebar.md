@@ -6,9 +6,9 @@ Concepts:
 - [[Contexts|https://github.com/jarun/nnn/wiki#contexts]]
   - [[Context-specific color|https://github.com/jarun/nnn/wiki#context-specific-color]]
   - [[Dual pane|https://github.com/jarun/nnn/wiki#dual-pane]]
-- [[Selection|https://github.com/jarun/nnn/wiki#selection]]
 - [[Filters|https://github.com/jarun/nnn/wiki#filters]]
 - [[Navigate-as-you-type|https://github.com/jarun/nnn/wiki#navigate-as-you-type]]
+- [[Selection|https://github.com/jarun/nnn/wiki#selection]]
 - [[File indicators|https://github.com/jarun/nnn/wiki#file-indicators]]
 - [[Status bar symbols|https://github.com/jarun/nnn/wiki#status-bar-symbols]]
 
