@@ -233,7 +233,7 @@ To duplicate the current entry:
 
 NOTE: To cancel the rename or duplicate operations, press <kdb>Enter</kbd> in both prompts without changing the file name.
 
-## Creating batch links
+## Create batch links
 
 To create symbolic or hard links in batch:
 
