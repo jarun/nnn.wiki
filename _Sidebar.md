@@ -28,7 +28,8 @@ How to:
 - [[Shell depth indicator|https://github.com/jarun/nnn/wiki/Basic-use-cases#shell-depth-indicator]]
 - [[Prompt shortcuts|https://github.com/jarun/nnn/wiki/Basic-use-cases#prompt-shortcuts]]
 - [[Copy file paths|https://github.com/jarun/nnn/wiki/Basic-use-cases#copy-file-paths]]
-- [[Creating batch links|https://github.com/jarun/nnn/wiki/Basic-use-cases#creating-batch-links]]
+- [[Duplicate file|https://github.com/jarun/nnn/wiki/Basic-use-cases#duplicate-file]]
+- [[Create batch links|https://github.com/jarun/nnn/wiki/Basic-use-cases#create-batch-links]]
 - [[Hidden files on top|https://github.com/jarun/nnn/wiki/Basic-use-cases#hidden-files-on-top]]
 - [[Disable bold fonts|https://github.com/jarun/nnn/wiki/Basic-use-cases#disable-bold-fonts]]
 
