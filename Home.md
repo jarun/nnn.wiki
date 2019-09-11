@@ -84,6 +84,8 @@ Common use cases:
 
 There is a program option to filter entries by substring match instead of regex.
 
+There is a program option to execute the current filter as a command when <kbd>^P</kbd> is pressed.
+
 ## Navigate-as-you-type
 
 In this mode directories are opened in filter mode, allowing continuous navigation. Works best with the **arrow keys**.
