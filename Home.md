@@ -47,31 +47,8 @@ Sample Bash function with arguments:
 
     n2()
     {
-        dvtm -m '\\' "nnn -irs $@" "nnn -irs $@"
+        dvtm -m '\\' "nnn -firs $@" "nnn -firs $@"
     }
-
-## Selection
-
-Use <kbd>^K</kbd> to select the file under the cursor.
-
-To select multiple files:
-
-- press <kbd>^Y</kbd> to enter selection mode. In this mode it's possible to
-  - cherry-pick individual files one by one by pressing <kbd>^K</kbd> on each entry (works across directories and contexts); or,
-  - navigate to another file in the same directory to select a range of files
-- press <kbd>^Y</kbd> again to save the selection and exit selection mode.
-
-Press <kbd>^Y</kbd> twice to clear selection.
-
-**Note:** If you are on BSD/macOS, please check the [BSD terminal issue](https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue) with <kbd>^Y</kbd> for workaround.
-
-Selected files are visually indicated by a `+` before the entries.
-
-The selection can now be listed, copied, moved, removed, archived or linked.
-
-Navigate to a target directory then use <kbd>P</kbd> (cp) or <kbd>V</kbd> (mv) to copy or move the selected files.
-
-Absolute paths of the selected files are copied to the temporary file `.selection` in the config directory. The path is shown in the help and configuration screen. If `$NNN_COPIER` is set the file paths are also copied to the system clipboard.
 
 ## Filters
 
@@ -95,6 +72,29 @@ When there's a unique match and it's a directory, `nnn` auto selects the directo
 This mode takes navigation to the next level when short, unique keypress sequences are possible. For example, to reach `nnn` development directory (located at `~/GitHub/nnn`) from my `$HOME` (which is the default directory the terminal starts in), I use the sequence <kbd>g</kbd><kbd>n</kbd>.
 
 **Note:** <kbd>/</kbd> acts as an additional Leader key when filter is on.
+
+## Selection
+
+Use <kbd>^K</kbd> to select the file under the cursor.
+
+To select multiple files:
+
+- press <kbd>^Y</kbd> to enter selection mode. In this mode it's possible to
+  - cherry-pick individual files one by one by pressing <kbd>^K</kbd> on each entry (works across directories and contexts); or,
+  - navigate to another file in the same directory to select a range of files
+- press <kbd>^Y</kbd> again to save the selection and exit selection mode.
+
+Press <kbd>^Y</kbd> twice to clear selection.
+
+**Note:** If you are on BSD/macOS, please check the [BSD terminal issue](https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue) with <kbd>^Y</kbd> for workaround.
+
+Selected files are visually indicated by a `+` before the entries.
+
+The selection can now be listed, copied, moved, removed, archived or linked.
+
+Navigate to a target directory then use <kbd>P</kbd> (cp) or <kbd>V</kbd> (mv) to copy or move the selected files.
+
+Absolute paths of the selected files are copied to the temporary file `.selection` in the config directory. The path is shown in the help and configuration screen. If `$NNN_COPIER` is set the file paths are also copied to the system clipboard.
 
 ## File indicators
 
