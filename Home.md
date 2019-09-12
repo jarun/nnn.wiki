@@ -37,18 +37,19 @@ Each context can have its own directory color specified in `NNN_CONTEXT_COLORS`.
 Any number of `nnn` instances can be opened simultaneously using a terminal multiplexter. For example, to open 2 instances or a dual pane mode in `dvtm`, run:
 
     dvtm -m '\\' n n
-or, have an alias:
+
+You can also have an alias:
 
     alias n2="dvtm -m '\\\' n n"
 
-**Note:** The `dvtm` MOD key is redefined to <kbd>\\</kbd> as the default one (<kbd>^G</kbd>) is also an `nnn` shortcut.
-
-Sample Bash function with arguments:
+or a Bash function to handle arguments:
 
     n2()
     {
         dvtm -m '\\' "nnn -firs $@" "nnn -firs $@"
     }
+
+**Note:** The `dvtm` MOD key is redefined to <kbd>\\</kbd> as the default one (<kbd>^G</kbd>) is also an `nnn` shortcut.
 
 ## Filters
 
