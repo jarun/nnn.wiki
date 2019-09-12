@@ -1,1 +1,2 @@
-[[Wiki Home 🏠|https://github.com/jarun/nnn/wiki]] [Page top](#)
+[Top](#)
+[[Wiki Home 🏠|https://github.com/jarun/nnn/wiki]]
