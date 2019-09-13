@@ -1,5 +1,5 @@
 <p align="center">
-<a><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Noto_Emoji_Oreo_1f42c.svg/128px-    Noto_Emoji_Oreo_1f42c.svg.png" /></a>
+<a><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Noto_Emoji_Oreo_1f42c.svg/96px-    Noto_Emoji_Oreo_1f42c.svg.png" /></a>
 </p>
 
 Concepts:
