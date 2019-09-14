@@ -34,6 +34,8 @@ For auto-mounting external storage drives use udev rules or udisks wrappers.
 
 ## Preview image, video
 
+![](https://i.imgur.com/14iPDIq.png)
+
 There are several plugins to preview images and videos in the terminal:
 
 - `thumb` - show image thumbnails in the terminal
