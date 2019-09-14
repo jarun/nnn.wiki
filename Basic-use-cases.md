@@ -183,7 +183,7 @@ To exit the command prompt (uses libreadline), clear the input and press <kbd>En
 
 #### to clipboard
 
-Along with default copy, `nnn` can pipe the absolute path of the current file or multiple files to a copier script. For example, you can use `xsel` on Linux or `pbcopy` on macOS. There's a sample [copier script](https://github.com/jarun/nnn/blob/master/misc/clipboard-copier/copier) you can edit for your OS.
+Along with default copy, `nnn` can pipe the absolute path of the current file or multiple files to a copier script. For example, you can use `xsel` on Linux or `pbcopy` on macOS. There's a sample [`copier`](https://github.com/jarun/nnn/blob/master/misc/clipboard-copier/copier) you can edit for your OS.
 
 To inform `nnn` of the executable copier script location:
 
