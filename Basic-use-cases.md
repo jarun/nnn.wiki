@@ -94,7 +94,7 @@ You can also have a short and sweet (but powerful) alias (which also works at th
 
 ## File picker
 
-To use `nnn` as a file picker and redirect the output to other programs, use [picker](https://github.com/jarun/nnn/blob/master/plugins/picker).
+To use `nnn` as a file picker and redirect the output to other programs, use [`picker`](https://github.com/jarun/nnn/blob/master/plugins/picker).
 
 Ways to pick files:
 
