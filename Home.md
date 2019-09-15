@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/4XqgxxW.png)
 ---
 
-<p align="center"><i>File type indicators and multi-selection in dual-pane (using dvtm)</i></p>
+<p align="center"><i>file type indicators and multi-selection in dual-pane (using dvtm)</i></p>
 
 We understand you are checking out a new terminal utility and getting accustomed can be tricky. However, `nnn` is designed to unfold only when the user is ready. E.g., the interface of `nnn` is intentionally kept minimal so a new user can start with the bare minimum and play around with just 7 familiar keys. (S)he will press <kbd>d</kbd> and eventually add an alias with the `-d` program option only when (s)he wants to dive deeper.
 
