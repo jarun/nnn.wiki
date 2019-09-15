@@ -1,6 +1,6 @@
-## Memory usage
+## Resource usage
 
-Memory usage of 3 instances of `nnn` under general usage.
+Stats of 3 instances of `nnn` under general usage.
 
 <pre>
 $ top -bn 1 -p (pidof nnn | tr ' ' ',') | grep "^ "
