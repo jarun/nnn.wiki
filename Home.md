@@ -99,7 +99,7 @@ Absolute paths of the selected files are copied to the temporary file `.selectio
 
 To work with a selection, the paths of the selected files are read from the `.selection` file. So the file can be edited to remove any entries. However, this is not recommended.
 
-The `.selection` file is shared between multiple instances of `nnn`. The most recent instance writing to the file overwrites the entries from other instances.
+The `.selection` file is shared between multiple instances of `nnn`. The most recent instance writing to the file overwrites the entries from earlier writes.
 
 ## File indicators
 
