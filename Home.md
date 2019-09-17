@@ -97,7 +97,9 @@ Navigate to a target directory then use <kbd>P</kbd> (cp) or <kbd>V</kbd> (mv) t
 
 Absolute paths of the selected files are copied to the temporary file `.selection` in the config directory. The path is shown in the help and configuration screen. If `$NNN_COPIER` is set the file paths are also copied to the system clipboard.
 
-Paths of selected files are read from the `.selection` file. So the file can be edited to remove any entries. However, this is not recommended.
+To work with a selection, the paths of the selected files are read from the `.selection` file. So the file can be edited to remove any entries. However, this is not recommended.
+
+The `.selection` file is shared between multiple instances of `nnn`. The most recent instance writing to the file overwrites the entries from other instances.
 
 ## File indicators
 
