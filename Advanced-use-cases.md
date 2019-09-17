@@ -51,7 +51,7 @@ MimeType=inode/directory;
 
 Now got to the preferred applications menu from Settings (or run `exo-preferred-applications -c`) and select `nnnfm` as your default file manager.
 
-#### GNOME specific nnn.desktop file
+#### GNOME-specific nnn.desktop file
 
 GNOME users can launch `nnn` using `gnome-terminal`. Sample `nnn.desktop` file:
 
