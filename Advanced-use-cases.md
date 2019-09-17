@@ -53,9 +53,10 @@ Now got to the preferred applications menu from Settings (or run `exo-preferred-
 
 #### GNOME specific nnn.desktop file
 
-GNOME users can launch `nnn` using `gnome-terminal`. Create the `nnn.desktop` file in your `$HOME/.local/share/applications` with the following details:
+GNOME users can launch `nnn` using `gnome-terminal`. Sample `nnn.desktop` file:
 
 ```
+$ cat /usr/share/applications/nnn.desktop
 [Desktop Entry]
 Name=NNN for gnome
 GenericName=NNN
