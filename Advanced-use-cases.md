@@ -51,6 +51,27 @@ MimeType=inode/directory;
 
 Now got to the preferred applications menu from Settings (or run `exo-preferred-applications -c`) and select `nnnfm` as your default file manager.
 
+For GNOME users it can be useful to launch `nnn` using `gnome-terminal` - just create `nnn.desktop` file in your `$HOME/.local/share/applications` like this:
+```
+[Desktop Entry]
+Name=NNN for gnome
+GenericName=NNN
+Comment=Supercute cli
+Keywords=shell;prompt;command;commandline;cmd;nnn;
+Exec=gnome-terminal --class "NNN" -- bash -ilc nnn
+Icon=org.gnome.Terminal
+Type=Application
+Categories=GNOME;GTK;System;TerminalEmulator;
+StartupNotify=true
+X-GNOME-SingleWindow=false
+OnlyShowIn=GNOME;Unity;
+StartupWMClass=NNN
+```
+Where:
+1. `--class "NNN"` used to group all nnn instances together and `StartupWMClass=NNN` to tell launcher which windows should be associated with this icon
+2. `bash -ilc nnn` used to force bash to read `~/.profile`, `~/.bashrc` and so on, so all your env vars and functions work in nnn too. Same applies to xfce variant - just use `Exec=xfce4-terminal -e 'bash -ilc nnn'`
+3. placing `nnn.desktop` in `$HOME/.local/share/applications` allows you to create launcher icon in case you haven't access to sudo (and let it survive during system reinstall)
+
 #### On a Tiling Window Manager
 
 If you are using a Tiling Window Manager like `i3wm`, `bspwm` or `awesomewm` you can launch `nnn` with a keyboard shortcut.
