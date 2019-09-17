@@ -51,7 +51,8 @@ MimeType=inode/directory;
 
 Now got to the preferred applications menu from Settings (or run `exo-preferred-applications -c`) and select `nnnfm` as your default file manager.
 
-For GNOME users it can be useful to launch `nnn` using `gnome-terminal` - just create `nnn.desktop` file in your `$HOME/.local/share/applications` like this:
+GNOME users can launch `nnn` using `gnome-terminal`. Create the `nnn.desktop` file in your `$HOME/.local/share/applications` with the following details:
+
 ```
 [Desktop Entry]
 Name=NNN for gnome
@@ -67,7 +68,8 @@ X-GNOME-SingleWindow=false
 OnlyShowIn=GNOME;Unity;
 StartupWMClass=NNN
 ```
-Where:
+
+Details:
 1. `--class "NNN"` used to group all nnn instances together and `StartupWMClass=NNN` to tell launcher which windows should be associated with this icon
 2. `bash -ilc nnn` used to force bash to read `~/.profile`, `~/.bashrc` and so on, so all your env vars and functions work in nnn too. Same applies to xfce variant - just use `Exec=xfce4-terminal -e 'bash -ilc nnn'`
 3. placing `nnn.desktop` in `$HOME/.local/share/applications` allows you to create launcher icon in case you haven't access to sudo (and let it survive during system reinstall)
