@@ -32,7 +32,7 @@ Each context can have its own directory color specified in `NNN_CONTEXT_COLORS`.
 | `6` | Cyan |
 | `7` | White |
 
-#### Dual/multi pane
+#### Dual pane
 
 Any number of `nnn` instances can be opened simultaneously using a terminal multiplexter. For example, to open 2 instances or a dual pane mode in `dvtm`, run:
 
