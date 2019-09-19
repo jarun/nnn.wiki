@@ -5,9 +5,9 @@
 
 We understand you are checking out a new terminal utility and getting accustomed can be tricky. However, `nnn` is designed to unfold only when the user is ready. E.g., the interface of `nnn` is intentionally kept minimal so a new user can start with the bare minimum and play around with just 7 familiar keys. (S)he will press <kbd>d</kbd> and eventually add an alias with the `-d` program option only when (s)he wants to dive deeper.
 
-The intention of this wiki is to make the transition simpler and keep the learning curve low. It's editable by anyone. If you find something interesting please share with others.
+The intention of this wiki is to make the transition simpler and keep the learning curve low. It's editable by anyone. If you find something interesting please share with others. Please visit the [project home](https://github.com/jarun/nnn) for a list of features, installation instructions and general usage.
 
-Please visit the [project home](https://github.com/jarun/nnn) for a list of features, installation instructions and general usage.
+The name `nnn` is a recursive acronym from _Nnn's Not Noice!_, suggested by a longtime friend.
 
 ## Contexts
 
