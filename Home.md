@@ -7,6 +7,8 @@ We understand you are checking out a new terminal utility and getting accustomed
 
 The intention of this wiki is to make the transition simpler and keep the learning curve low. It's editable by anyone. If you find something interesting please share with others.
 
+Please visit the README for a list of features, installation instructions and general usage.
+
 ## Contexts
 
 Contexts serve the purpose of exploring multiple directories simultaneously. 4 contexts are available. The status of the contexts are shown in the top left corner:
