@@ -5,7 +5,9 @@
 
 Welcome to the `nnn` wiki! We hope you find it useful.
 
-The intention of this wiki is to make the transition to a new utility simpler and keep the learning curve low. It's editable. Feel free to add to the knowledge base. Please visit the [project home](https://github.com/jarun/nnn) for a list of features, installation instructions and general usage.
+The intention of this wiki is to make the transition to a new utility simpler and keep the learning curve low. It's editable. Feel free to add to the knowledge base.
+
+Please visit the [project home](https://github.com/jarun/nnn) for a list of features, installation instructions and general usage.
 
 The name `nnn` is a recursive acronym from _Nnn's Not Noice!_, suggested by a longtime friend.
 
