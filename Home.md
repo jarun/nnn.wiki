@@ -7,7 +7,7 @@ We understand you are checking out a new terminal utility and getting accustomed
 
 The intention of this wiki is to make the transition simpler and keep the learning curve low. It's editable by anyone. If you find something interesting please share with others.
 
-Please visit the README for a list of features, installation instructions and general usage.
+Please visit the [project home](https://github.com/jarun/nnn) for a list of features, installation instructions and general usage.
 
 ## Contexts
 
