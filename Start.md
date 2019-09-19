@@ -8,7 +8,7 @@
 
 | Dependency | Installation | Operation |
 | --- | --- | --- |
-| xdg-open (Linux), open(1) (macOS), cygstart (Cygwin) | base | desktop opener |
+| xdg-open (Linux), open(1) (macOS),<br>cygstart (Cygwin) | base | desktop opener |
 | file, coreutils (cp, mv, rm), findutils (xargs) | base | file type, copy, move and remove |
 | tar, (un)zip [atool/bsdtar for more formats] | base | create, list, extract tar, gzip, bzip2, zip |
 | sshfs, fusermount(3) | if needed | mount, unmount over SSHFS |
