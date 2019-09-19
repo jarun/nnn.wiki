@@ -1,13 +1,13 @@
-![](https://i.imgur.com/4XqgxxW.png)
----
-
-<p align="center"><i>file type indicators, contexts, multi-selection, numeric sort in dual-pane (using dvtm)</i></p>
-
 Welcome to the `nnn` wiki! We hope you find it useful.
 
 The intention of this wiki is to make the transition to a new utility simpler and keep the learning curve low. It's editable by anyone. If you find something interesting please share with others. Please visit the [project home](https://github.com/jarun/nnn) for a list of features, installation instructions and general usage.
 
 The name `nnn` is a recursive acronym from _Nnn's Not Noice!_, suggested by a longtime friend.
+
+![](https://i.imgur.com/4XqgxxW.png)
+---
+
+<p align="center"><i>file type indicators, contexts, multi-selection, numeric sort in dual-pane (using dvtm)</i></p>
 
 ## Contexts
 
