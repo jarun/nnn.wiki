@@ -13,7 +13,6 @@ Concepts:
 - [[Status bar symbols|https://github.com/jarun/nnn/wiki#status-bar-symbols]]
 
 How to:
-- [[Quickstart|https://github.com/jarun/nnn/wiki/Basic-use-cases#quickstart]]
 - [[Add bookmarks|https://github.com/jarun/nnn/wiki/Basic-use-cases#add-bookmarks]]
 - [[Configure cd on quit|https://github.com/jarun/nnn/wiki/Basic-use-cases#configure-cd-on-quit]]
 - [[Hot-plugged drives|https://github.com/jarun/nnn/wiki/Basic-use-cases#hot-plugged-drives]]
