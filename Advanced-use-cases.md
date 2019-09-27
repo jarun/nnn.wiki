@@ -15,7 +15,10 @@ export NNN_BMS="D:~/Downloads;v:~/Videos"
 export NNN_CONTEXT_COLORS="5236"
 alias ncp="cat ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection | tr '\0' '\n'"
 
-## Start nnn with your preferred options
+# Unmask ^Q (if required, see `stty -a`) to Quit nnn
+stty start undef
+
+# Start nnn with your preferred options
 nnn -is "$@"
 ```
 
