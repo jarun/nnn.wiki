@@ -32,7 +32,7 @@ There are several plugins to preview images and videos in the terminal:
 - `vidthumb` - show video thumbnails in the terminal
 - `viuimg` - browse images in the terminal
 
-In addition, the plugin `sxiv` (opens its own window) is particularly useful to browse images in a directory, set the wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts))
+In addition, the plugin `sxiv` (opens its own window) is particularly useful to browse images in a directory, set the wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts)).
 
 ## Read pdf as text
 
