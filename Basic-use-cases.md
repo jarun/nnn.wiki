@@ -161,7 +161,7 @@ To your shells rc. This will have your prompt indicate that you are within a she
 
 This together with [cd on quit](#cd-on-quit) becomes a powerful combination.
 
-## Copy file paths
+## Copy paths in selection
 
 #### to clipboard
 
