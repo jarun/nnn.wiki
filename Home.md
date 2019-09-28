@@ -9,7 +9,7 @@ The intention of this wiki is to make the transition to a new utility simpler an
 
 Please visit the [project home](https://github.com/jarun/nnn) for the list of features, installation instructions and general usage.
 
-The name `nnn` is a recursive acronym from _Nnn's Not Noice!_, suggested by a longtime friend.
+The name `nnn` is a recursive acronym from _Nnn's Not Noice!_.
 
 ## Contexts
 
