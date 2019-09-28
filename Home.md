@@ -115,7 +115,7 @@ To exit the command prompt, clear the input and press <kbd>Enter</kbd>. When com
 
 The command prompt understands environment variables (like `$PWD`) and aliases (you can set one for the [selection list](https://github.com/jarun/nnn/wiki/Basic-use-cases#grab-selection-manually)).
 
-The special variable `$NCUR` denotes the current entry. It is accessible from the command prompt or a spawned shell.
+The special variable `$NN` denotes the current entry. It is accessible from the command prompt or a spawned shell.
 
 ## File indicators
 
