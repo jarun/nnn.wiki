@@ -161,16 +161,6 @@ To your shells rc. This will have your prompt indicate that you are within a she
 
 This together with [cd on quit](#cd-on-quit) becomes a powerful combination.
 
-## Prompt shortcuts
-
-The prompts (except the filter prompt) support some bash-like command-line shortcuts - <kbd>^A</kbd> (or <kbd>Home</kbd>), <kbd>^E</kbd> (or <kbd>End</kbd>), <kbd>^U</kbd>.
-
-Key <kbd>^L</kbd> clears and <kbd>Esc</kbd> exits all prompts (except the command prompt).
-
-To exit the command prompt, clear the input and press <kbd>Enter</kbd>. When compiled with libreadline, <kbd>^D</kbd> works too.
-
-The command prompt also understands environment variables (like `$PWD`) and aliases.
-
 ## Copy file paths
 
 #### to clipboard
