@@ -60,7 +60,7 @@ Set `$VISUAL` (or `$EDITOR` if you don't have `$VISUAL) to `ewrap`:
 
 **Note:** If you are using a tiling window manager, the new terminal window with the editor would open beside your current window. In case of traditional window managers, the new window will be placed as per the window manager's placement configuration e.g. smart or centered on XFCE4.
 
-**Known issue:** Bulk rename wouldn't work because the control returns to `nnn` after the terminal emulator is spawned.
+**Known issue:** Batch rename wouldn't work because the control returns to `nnn` after the terminal emulator is spawned.
 
 An alternative approach is to combine and use `nnn` with a multiplexer like `dvtm`:
 
