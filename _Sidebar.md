@@ -26,7 +26,7 @@ How to:
 - [[SSHFS mounts|https://github.com/jarun/nnn/wiki/Basic-use-cases#sshfs-mounts]]
 - [[Take quick notes|https://github.com/jarun/nnn/wiki/Basic-use-cases#take-quick-notes]]
 - [[Shell depth indicator|https://github.com/jarun/nnn/wiki/Basic-use-cases#shell-depth-indicator]]
-- [[Copy file paths|https://github.com/jarun/nnn/wiki/Basic-use-cases#copy-file-paths]]
+- [[Copy paths in selection|https://github.com/jarun/nnn/wiki/Basic-use-cases#copy-paths-in-selection]]
 - [[Duplicate file|https://github.com/jarun/nnn/wiki/Basic-use-cases#duplicate-file]]
 - [[Create batch links|https://github.com/jarun/nnn/wiki/Basic-use-cases#create-batch-links]]
 - [[Hidden files on top|https://github.com/jarun/nnn/wiki/Basic-use-cases#hidden-files-on-top]]
