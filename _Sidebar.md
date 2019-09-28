@@ -11,6 +11,7 @@ Concepts:
 - [[Selection|https://github.com/jarun/nnn/wiki#selection]]
 - [[File indicators|https://github.com/jarun/nnn/wiki#file-indicators]]
 - [[Status bar symbols|https://github.com/jarun/nnn/wiki#status-bar-symbols]]
+- [[Prompts|https://github.com/jarun/nnn/wiki#prompts]]
 
 How to:
 - [[Add bookmarks|https://github.com/jarun/nnn/wiki/Basic-use-cases#add-bookmarks]]
