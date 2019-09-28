@@ -113,7 +113,9 @@ Key <kbd>^L</kbd> clears and <kbd>Esc</kbd> exits all prompts (except the comman
 
 To exit the command prompt, clear the input and press <kbd>Enter</kbd>. When compiled with libreadline, <kbd>^D</kbd> works too.
 
-The command prompt understands environment variables (like `$PWD`) and aliases (you can set one for the [selection list](https://github.com/jarun/nnn/wiki/Basic-use-cases#grab-selection-manually)). The special variable `$NCUR` denotes the current entry.
+The command prompt understands environment variables (like `$PWD`) and aliases (you can set one for the [selection list](https://github.com/jarun/nnn/wiki/Basic-use-cases#grab-selection-manually)).
+
+The special variable `$NCUR` denotes the current entry. It is accessible from the command prompt or a spawned shell.
 
 ## File indicators
 
