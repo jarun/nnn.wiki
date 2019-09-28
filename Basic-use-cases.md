@@ -190,22 +190,22 @@ To get a newline-separated list of the file paths in selection:
 
 An alias may be handy, e.g. when you want to copy selection at the _run a command_ prompt:
 
-    alias ncp="cat ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection | tr '\0' '\n'"
+    alias nsel="cat ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection | tr '\0' '\n'"
 
 so you can easily handle files together (**even at the `nnn` command prompt!**):
 
     # bash/zsh
-    ls -ltr `ncp`
-    ls -ltr $(ncp)
-    vimdiff $(ncp) // compare 2 selected files
+    ls -ltr `nsel`
+    ls -ltr $(nsel)
+    vimdiff $(nsel) // compare 2 selected files
 
     # fish
-    ls -ltr (ncp)
-    vimdiff (ncp) // compare 2 selected files
+    ls -ltr (nsel)
+    vimdiff (nsel) // compare 2 selected files
 
 To get the list in a file:
 
-    ncp > out.txt
+    nsel > out.txt
 
 ## Duplicate file
 
