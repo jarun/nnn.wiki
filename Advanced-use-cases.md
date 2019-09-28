@@ -13,7 +13,7 @@ $ cat /usr/local/bin/nwrap
 
 export NNN_BMS="D:~/Downloads;v:~/Videos"
 export NNN_CONTEXT_COLORS="5236"
-alias ncp="cat ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection | tr '\0' '\n'"
+alias nsel="cat ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection | tr '\0' '\n'"
 
 # Unmask ^Q (if required, see `stty -a`) to Quit nnn
 stty start undef
