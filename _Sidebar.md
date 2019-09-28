@@ -9,9 +9,9 @@ Concepts:
 - [[Filters|https://github.com/jarun/nnn/wiki#filters]]
 - [[Navigate-as-you-type|https://github.com/jarun/nnn/wiki#navigate-as-you-type]]
 - [[Selection|https://github.com/jarun/nnn/wiki#selection]]
+- [[Prompts|https://github.com/jarun/nnn/wiki#prompts]]
 - [[File indicators|https://github.com/jarun/nnn/wiki#file-indicators]]
 - [[Status bar symbols|https://github.com/jarun/nnn/wiki#status-bar-symbols]]
-- [[Prompts|https://github.com/jarun/nnn/wiki#prompts]]
 
 How to:
 - [[Add bookmarks|https://github.com/jarun/nnn/wiki/Basic-use-cases#add-bookmarks]]
