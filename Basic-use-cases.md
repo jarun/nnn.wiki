@@ -167,7 +167,9 @@ The prompts (except the filter prompt) support some bash-like command-line short
 
 Key <kbd>^L</kbd> clears and <kbd>Esc</kbd> exits all prompts (except the command prompt).
 
-To exit the command prompt (uses libreadline), clear the input and press <kbd>Enter</kbd> or <kbd>^D</kbd>.
+To exit the command prompt, clear the input and press <kbd>Enter</kbd>. When compiled with libreadline, <kbd>^D</kbd> works too.
+
+The command prompt also understands environment variables (like `$PWD`) and aliases.
 
 ## Copy file paths
 
