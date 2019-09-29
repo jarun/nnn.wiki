@@ -87,7 +87,7 @@ To select multiple files:
 - press <kbd>^Y</kbd> to enter selection mode. In this mode it's possible to
   - cherry-pick individual files one by one by pressing <kbd>^K</kbd> on each entry (works across directories and contexts); or,
   - navigate to another file in the same directory to select a range of files
-- press <kbd>^Y</kbd> again to save the selection and exit selection mode.
+- running any operation that uses the selection OR pressing <kbd>^Y</kbd> again will save the selection and exit the selection mode
 
 Press <kbd>^Y</kbd> twice to clear selection.
 
