@@ -141,7 +141,7 @@ The following indicators are used in the detail view:
 | `Y` | selection mode |
 | `T` | modification time sorted |
 | `A` | access time sorted |
-| `S` | size sorted |
+| `Z` | size sorted |
 | `E` | file extension sorted |
 | `du` | disk usage |
 | `au` | apparent disk usage |
