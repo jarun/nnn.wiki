@@ -7,7 +7,7 @@
 
 The intention of this wiki is to make the transition to a new utility simpler and keep the learning curve low. It's editable. Feel free to add to the knowledge base.
 
-Please visit the [project home](https://github.com/jarun/nnn) for the list of features, installation instructions and general usage.
+Visit the [project home](https://github.com/jarun/nnn) for the list of features, installation instructions and general usage.
 
 The name `nnn` is a recursive acronym from _Nnn's Not Noice!_.
 
@@ -91,7 +91,10 @@ To select multiple files:
 
 Press <kbd>^Y</kbd> twice to clear selection.
 
-**Note:** If you are on BSD/macOS, please check the [BSD terminal issue](https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue) with <kbd>^Y</kbd> for workaround.
+**Notes:**
+
+1. If you are on BSD/macOS, check the [BSD terminal issue](https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue) with <kbd>^Y</kbd> for workaround.
+2. Select all (<kbd>Y</kbd>) discards any earlier selection and selects all files in the directory.
 
 Selected files are visually indicated by a `+` before the entries.
 
