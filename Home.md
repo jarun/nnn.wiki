@@ -84,7 +84,7 @@ Use <kbd>^K</kbd> to select the file under the cursor.
 
 To select multiple files:
 
-- press <kbd>^Y</kbd> to enter selection mode. In this mode it's possible to
+- press <kbd>^Y</kbd> and enter selection mode. In this mode it's possible to
   - cherry-pick individual files one by one by pressing <kbd>^K</kbd> on each entry (works across directories and contexts); or,
   - navigate to another file in the same directory to select a range of files
 - running any operation that uses the selection OR pressing <kbd>^Y</kbd> again will save the selection and exit the selection mode
