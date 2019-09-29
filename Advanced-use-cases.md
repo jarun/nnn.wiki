@@ -17,6 +17,7 @@ alias nsel="cat ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection | tr '\0' '\n'"
 
 # Unmask ^Q (if required, see `stty -a`) to Quit nnn
 stty start undef
+stty stop undef
 
 # Start nnn with your preferred options
 nnn -is "$@"
