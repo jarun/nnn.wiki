@@ -96,6 +96,10 @@ Webpage: https://github.com/jarun/nnn
 
       export NNN_COPIER="/path/to/copier"
 
+## Compile out locale
+
+Makefile target `nolocale` drops locale support. Saves memory. Use it if your environment is locale independent.
+
 ## Compile statically
 
 The following procedure is tested on Ubuntu 16.04 amd64 for the **`norl`** target.
