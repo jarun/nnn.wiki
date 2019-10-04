@@ -51,6 +51,7 @@ Stats, info:
 Developer:
 - [[Compile for Pi|https://github.com/jarun/nnn/wiki/Developer-guides#compile-for-pi]]
 - [[Compile on Cygwin|https://github.com/jarun/nnn/wiki/Developer-guides#compile-on-cygwin]]
+- [[Compile out locale|https://github.com/jarun/nnn/wiki/Developer-guides#compile-out-locale]]
 - [[Compile statically|https://github.com/jarun/nnn/wiki/Developer-guides#compile-statically]]
 - [[Debugging nnn|https://github.com/jarun/nnn/wiki/Developer-guides#debugging-nnn]]
 - [[Release checklist|Release checklist]]
