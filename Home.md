@@ -86,13 +86,9 @@ There are 3 groups of shortcuts to add files to selection:
 - add a range of files to selection
 - add all files in the current directory to selection
 
-Repeat range selection on the same entry to clear selection.
+Repeat range selection on the same entry to clear selection. Selected files are visually indicated by a `+` before the entries.
 
-Selected files are visually indicated by a `+` before the entries.
-
-The selection can now be listed, copied, moved, removed, archived or linked.
-
-Example workflow to copy or move some files:
+The selection can now be listed, copied, moved, removed, archived or linked. Example workflow to copy or move some files:
 
 - add files from source dirs (you can select files from multiple dirs in `nnn`) to selection
 - navigate to a target directory
