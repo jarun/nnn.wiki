@@ -94,7 +94,7 @@ The selection can now be listed, copied, moved, removed, archived or linked.
 
 Example workflow to copy or move some files:
 
-- visit the source dirs (you can select files from multiple dirs in `nnn`) and add files to selection
+- add files from source dirs (you can select files from multiple dirs in `nnn`) to selection
 - navigate to a target directory
 - use <kbd>P</kbd> (cp) or <kbd>V</kbd> (mv) to copy or move the selected files
 
