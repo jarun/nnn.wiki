@@ -80,27 +80,17 @@ This mode takes navigation to the next level when short, unique keypress sequenc
 
 ## Selection
 
-Use <kbd>^K</kbd> to select the file under the cursor.
+There are 3 groups of shortcuts to add files to selection:
 
-To select multiple files:
+- add an individual file to selection
+- add a range of files to selection
+- add all files in the current directory to selection
 
-- press <kbd>^Y</kbd> and enter selection mode. In this mode it's possible to
-  - cherry-pick individual files one by one by pressing <kbd>^K</kbd> on each entry (works across directories and contexts); or,
-  - navigate to another file in the same directory to select a range of files
-- running any operation that uses the selection OR pressing <kbd>^Y</kbd> again will save the selection and exit the selection mode
-
-Press <kbd>^Y</kbd> twice to clear selection.
-
-**Notes:**
-
-1. If you are on BSD/macOS, check the [BSD terminal issue](https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue) with <kbd>^Y</kbd> for workaround.
-2. Select all (<kbd>Y</kbd>) discards any earlier selection and selects all files in the directory.
+Repeat range selection on the same entry to clear selection.
 
 Selected files are visually indicated by a `+` before the entries.
 
-The selection can now be listed, copied, moved, removed, archived or linked.
-
-Navigate to a target directory then use <kbd>P</kbd> (cp) or <kbd>V</kbd> (mv) to copy or move the selected files.
+The selection can now be listed, copied, moved, removed, archived or linked. For example, navigate to a target directory. Then use <kbd>P</kbd> (cp) or <kbd>V</kbd> (mv) to copy or move the selected files.
 
 Absolute paths of the selected files are copied to the temporary file `.selection` in the config directory. The path is shown in the help and configuration screen. If `$NNN_COPIER` is set the file paths are also copied to the system clipboard.
 
