@@ -90,7 +90,13 @@ Repeat range selection on the same entry to clear selection.
 
 Selected files are visually indicated by a `+` before the entries.
 
-The selection can now be listed, copied, moved, removed, archived or linked. For example, navigate to a target directory. Then use <kbd>P</kbd> (cp) or <kbd>V</kbd> (mv) to copy or move the selected files.
+The selection can now be listed, copied, moved, removed, archived or linked.
+
+Example workflow to copy or move some files:
+
+- visit the source dirs (you can select files from different dirs in `nnn`) and add files to selection
+- navigate to a target directory
+- use <kbd>P</kbd> (cp) or <kbd>V</kbd> (mv) to copy or move the selected files
 
 Absolute paths of the selected files are copied to the temporary file `.selection` in the config directory. The path is shown in the help and configuration screen. If `$NNN_COPIER` is set the file paths are also copied to the system clipboard.
 
