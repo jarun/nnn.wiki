@@ -1,5 +1,16 @@
 ### Completed features and tasks
 
+- [x] plugins for image preview, image and video thumbnails
+- [x] redesigned selection workflow
+- [x] drop path prefix for files in current dir for selection based archives
+- [x] custom direct keybinds for plugins
+- [x] libreadline `.history` file moved to `nnn` config directory
+- [x] export current entry as `$NN` at command prompt
+- [x] more informative status bar in light/detail modes
+= [x] auto-proceed on selecting a file
+- [x] path clipping for long paths
+- [x] completely revamped wiki
+- [x] support use of file access time
 - [x] better experience on Termux (and touch based devices)
 - [x] sort files by extension
 - [x] visual improvements in light mode (made default now)
