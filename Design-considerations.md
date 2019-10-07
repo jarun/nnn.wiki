@@ -15,7 +15,6 @@ Here's a list of the design decisions driving the core `nnn` program:
 - Case-insensitive alphabetic content listing instead of all uppercase first
 - Directories first in all modes (even in disk usage analyzer mode)
 - Case-insensitive version sort as default
-- File size in binary format (base 2 IEC standard)
 - No navigation restriction with relative paths (let permissions handle it)
 - Directory updates are disabled in the following modes:
   - disk usage: re-scans are issued on every change in dir
