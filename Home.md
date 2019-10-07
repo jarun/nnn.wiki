@@ -126,7 +126,7 @@ The special variable `$NN` denotes the current entry. It is accessible from the 
 | `c` | Character device |
 | `?` | Unknown |
 
-File sizes are shown in binary format (base 2 IEC standard) throughout the program.
+File size prefixes are shown in [JEDEC standard](https://en.wikipedia.org/wiki/JEDEC_memory_standards#JEDEC_Standard_100B.01). So the values are equal to binary format (base 2 IEC standard).
 
 ## Status bar symbols
 
