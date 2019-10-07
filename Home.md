@@ -115,8 +115,6 @@ The special variable `$NN` denotes the current entry. It is accessible from the 
 
 ## File indicators
 
-The following indicators are used in the detail view:
-
 | Indicator | File type |
 |:---:| --- |
 | `/` | Directory |
@@ -127,6 +125,8 @@ The following indicators are used in the detail view:
 | `b` | Block device |
 | `c` | Character device |
 | `?` | Unknown |
+
+File sizes are shown in binary format (base 2 IEC standard) throughout the program.
 
 ## Status bar symbols
 
