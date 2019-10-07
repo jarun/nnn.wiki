@@ -111,11 +111,11 @@ To exit the command prompt, clear the input and press <kbd>Enter</kbd>. When com
 
 The command prompt understands environment variables (like `$PWD`) and aliases (you can set one for the [selection list](https://github.com/jarun/nnn/wiki/Basic-use-cases#grab-selection-manually)).
 
-The special variable `$NN` denotes the current entry. It is accessible from the command prompt or a spawned shell.
+The special variable `$NNN` denotes the current entry. It is accessible from the command prompt or a spawned shell.
 
 ## File size
 
-File size prefixes are in [JEDEC standard](https://en.wikipedia.org/wiki/JEDEC_memory_standards#JEDEC_Standard_100B.01) which is a binary prefix. The values are the same as in base 2 IEC standard.
+The minimum file size unit is byte (B). The rest are K, M, G, T, P, E, Z, Y (powers of 1024).
 
 ## File indicators
 
