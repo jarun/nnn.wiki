@@ -10,6 +10,7 @@ Concepts:
 - [[Navigate-as-you-type|https://github.com/jarun/nnn/wiki#navigate-as-you-type]]
 - [[Selection|https://github.com/jarun/nnn/wiki#selection]]
 - [[Prompts|https://github.com/jarun/nnn/wiki#prompts]]
+- [[File size|https://github.com/jarun/nnn/wiki#file-size]]
 - [[File indicators|https://github.com/jarun/nnn/wiki#file-indicators]]
 - [[Status bar symbols|https://github.com/jarun/nnn/wiki#status-bar-symbols]]
 
