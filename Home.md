@@ -60,7 +60,7 @@ or a Bash function to handle arguments:
 Filters support regexes (default) to instantly (search-as-you-type) list the matching entries in the current directory.
 
 Common use cases:
-- to list all matches starting with the filter expression, start the expression with a `^` (caret) symbol
+- to list all matches starting with the filter expression, start with a `^` (caret)
 - type `\.mkv` to list all MKV files
 - use `.*` to match any character (_sort of_ fuzzy search)
 
