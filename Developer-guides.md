@@ -114,7 +114,7 @@ The following procedure is tested on Ubuntu 16.04 amd64 for the **`norl`** targe
        $(CC) -DNORL $(CPPFLAGS) $(CFLAGS) $(LDFLAGS) -o $(BIN) -static $^ $(LDLIBS) -lgpm
 3. Compile the package.
 
-       make norl strip
+       make O_NORL=1 strip
 4. Verify the binary.
 
        file nnn
@@ -124,7 +124,7 @@ The following procedure is tested on Ubuntu 16.04 amd64 for the **`norl`** targe
 
 To debug `nnn` compile the program in debug mode:
 
-    make debug
+    make O_DEBUG=1
 
 The run the generated binary:
 
