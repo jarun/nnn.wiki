@@ -86,7 +86,7 @@ There are 3 groups of shortcuts to add files to selection:
 - add a range of files to selection
 - add all files in the current directory to selection
 
-Repeat range selection on the same entry to clear selection. Selected files are visually indicated by a `+` before the entries.
+Selected files are visually indicated by a `+` before the entries.
 
 The selection can now be listed, copied, moved, removed, archived or linked. Example workflow to copy or move some files:
 
@@ -95,6 +95,8 @@ The selection can now be listed, copied, moved, removed, archived or linked. Exa
 - use <kbd>P</kbd> (cp) or <kbd>V</kbd> (mv) to copy or move the selected files
 
 Absolute paths of the selected files are copied to the temporary file `.selection` in the config directory. The path is shown in the help and configuration screen. If `$NNN_COPIER` is set the file paths are also copied to the system clipboard.
+
+Repeat range selection on the same entry to clear selection. Deselecting a single file is not implemented because substantial string processing it would be required if thousands of files are selected. It would have been trivial if the selection was limited to a single directory (use a flag for each file and select the files with the flag set). However, `nnn` allows selection across directories making it non-trivial to do that. Also, the buffer used to select is a compact one (no byte wasted) so `memmove()` would be required to deselect each intermediate file. Considering these, we kept the solution simpler.
 
 **Notes:**
 
