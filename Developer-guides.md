@@ -98,7 +98,7 @@ Webpage: https://github.com/jarun/nnn
 
 ## Compile out locale
 
-Makefile target `noloc` drops locale support. Saves memory. Use it only if locale support is not required. Note that this target drops readline dep too.
+Makefile variable `O_NOLOC=1` drops locale support. Saves memory. Use it only if locale support is not required.
 
 ## Compile statically
 
