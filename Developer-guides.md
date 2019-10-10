@@ -98,7 +98,12 @@ Webpage: https://github.com/jarun/nnn
 
 ## Compile out locale
 
-Makefile variable `O_NOLOC=1` drops locale support. Saves memory. Use it only if locale support is not required.
+Makefile variable `O_NOLOC=1` drops locale support. Use it only if locale support is not required. The binary delivers the most optimal resource usage with `nnn`:
+
+```
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU %MEM     TIME+ COMMAND                                
+ 6954 user      20   0   11904   2856   2044 S   0.0  0.0   0:00.03 nnn -firs
+```
 
 ## Compile statically
 
