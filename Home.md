@@ -98,7 +98,7 @@ Absolute paths of the selected files are copied to the temporary file `.selectio
 
 Repeat range selection on the same entry to clear selection. It's also possible to edit the current selection.
 
-Deselecting a single file is not implemented because substantial string processing would be required if thousands of files are selected. It would have been trivial if the selection was limited to a single directory (use a flag for each file and select the files with the flag set). However, `nnn` allows selection across directories making it non-trivial to do that. Also, the buffer used to select is a compact one (no byte wasted) so `memmove()` would be required to deselect each intermediate file. Considering these, alternative approaches were taken.
+Deselecting a single file is not implemented because substantial string processing would be required if thousands of files are selected. It would have been trivial if the selection was limited to a single directory (use a flag for each file and select the files with the flag set). However, `nnn` allows selection across directories making it non-trivial to do that. Also, the buffer used to select is a compact one (no byte wasted) so `memmove()` would be required to deselect each intermediate file. Considering these, the alternatives were chosen.
 
 **Notes:**
 
