@@ -76,7 +76,7 @@ When there's a unique match and it's a directory, `nnn` auto selects the directo
 
 This mode takes navigation to the next level when short, unique keypress sequences are possible. For example, to reach `nnn` development directory (located at `~/GitHub/nnn`) from my `$HOME` (which is the default directory the terminal starts in), I use the sequence <kbd>g</kbd><kbd>n</kbd>.
 
-**Note:** <kbd>/</kbd> acts as an additional Leader key when filter is on.
+**Note:** <kbd>/</kbd> acts as an additional Lead key when filter is on.
 
 ## Selection
 
