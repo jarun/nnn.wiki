@@ -81,7 +81,7 @@ This mode takes navigation to the next level when short, unique keypress sequenc
 ## Selection
 
 There are 3 groups of shortcuts to add files to selection:
-
+Whats is the actual key  to add to selection ???
 - add an individual file to selection
 - add a range of files to selection
 - add all files in the current directory to selection
