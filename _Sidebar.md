@@ -34,6 +34,7 @@ How to:
 - [[Disable bold fonts|https://github.com/jarun/nnn/wiki/Basic-use-cases#disable-bold-fonts]]
 
 Advanced:
+- [[Customize keybinds|https://github.com/jarun/nnn/wiki/Advanced-use-cases#customize-keybinds]]
 - [[Configure as default FM|https://github.com/jarun/nnn/wiki/Advanced-use-cases#configure-as-default-fm]]
 - [[Show cp mv progress|https://github.com/jarun/nnn/wiki/Advanced-use-cases#show-cp-mv-progress]]
 - [[Copy to Termux clipboard|https://github.com/jarun/nnn/wiki/Advanced-use-cases#copy-to-termux-clipboard]]
