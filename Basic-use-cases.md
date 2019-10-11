@@ -8,11 +8,13 @@ Set environment variable `NNN_BMS` as a string of `key_char:location` pairs (max
 
 ## Configure cd on quit
 
-Pick the appropriate file for your shell from [`misc/quitcd`](https://github.com/jarun/nnn/tree/master/misc/quitcd) and add the contents to your shell's rc file. You'll need to spawn a new shell for the change to take effect. You should start `nnn` as `n` (or modify the function name to something else). To change directory on quit press `^G` while exiting.
+Pick the appropriate file for your shell from [`misc/quitcd`](https://github.com/jarun/nnn/tree/master/misc/quitcd) and add the contents to your shell's rc file. You'll need to spawn a new shell for the change to take effect. You should start `nnn` as `n` (or your preferred function name/alias).
 
 If opted, `nnn` writes the last working directory to
 
     ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.lastd
+
+Post v2.7, by default `nnn` will cd on quit if `NNN_TMPFILE` is set. To change directory on quit only when <kbd>^G</kbd> is pressed, move the `NNN_TMPFILE` export below the call to `nnn` in the function/alias.
 
 **Note:** The extra key to _cd on quit_ is to avoid writing to a file every time `nnn` quits. This also gives the user the flexibility to choose which directory (s)he wants to land into after starting `nnn` rather than having it decided beforehand.
 
