@@ -1,3 +1,11 @@
+## Customize keybinds
+
+The keybinds are defined in the `bindings` structure in `nnn.h`. Users can modify these to set their preferred shortcuts. After modifying, `nnn` needs to be compiled.
+
+While it's easy to compile because of few library dependencies, customizing shortcuts can be tricky because of the number of features. To make the process simpler, `nnn` has an option to detect key collisions. After changing the keys, compile `nnn` and run:
+
+    nnn -K
+
 ## Configure as default FM
 
 It's possible to configure `nnn` as your default file manager and set a keybind to launch it. The procedure is tested on the XFCE4 desktop.
