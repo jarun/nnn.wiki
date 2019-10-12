@@ -147,11 +147,13 @@ The options must be preceded by `sshfs` and comma-separated without any space be
 
 ## Take quick notes
 
-Set the **_absolute_** path of a file to take quick notes and reminders anytime:
-
-    export NNN_NOTE='/home/user/.mynotes'
+Add the path to your note file OR directory (if your editor support opening a dir like `vim`) to the plugin `notes`.
 
 Tip: To keep the file synced across systems you may want to specify a file synced by a cloud storage service or stored in a network share.
+
+## Drag and drop files
+
+Use the plugins `drag-file` and `drop-file`.
 
 ## Shell depth indicator
 
@@ -226,8 +228,8 @@ To create symbolic or hard links in batch:
 - select the file(s) you want to link
 - go to the target directory
 - press <kbd>n</kbd>
-- enter the link suffix (or `@` for no suffix)
 - press `s` for symbolic link or `h` for hard link
+- enter the link suffix (or `@` for no suffix)
 
 ## Hidden files on top
 
