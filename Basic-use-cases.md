@@ -147,7 +147,7 @@ The options must be preceded by `sshfs` and comma-separated without any space be
 
 ## Take quick notes
 
-Add the path to your note file OR directory (if your editor support opening a dir like `vim`) to the plugin `notes`.
+Add the path to your note file OR directory (if your editor supports opening a dir like `vim`) to the plugin `notes`.
 
 Tip: To keep the file synced across systems you may want to specify a file synced by a cloud storage service or stored in a network share.
 
