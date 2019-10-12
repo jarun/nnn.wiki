@@ -125,10 +125,16 @@ To connect to and mount remote shares using SSHFS, `nnn` requires the ssh config
 Example host entry for a Termux environment on Android device:
 
 ```
-Host phone
-    HostName 192.168.0.102
+Host *
+    ServerAliveInterval 300
+    ServerAliveCountMax 2
+
+Host mobile
+    HostName 192.168.43.1
     User u0_a117
     Port 8022
+    Compression no
+    Ciphers chacha20-poly1305@openssh.com
 ```
 
 The above host `phone` will be mounted at `${XDG_CONFIG_HOME:-$HOME/.config}/nnn/phone`. `nnn` creates the directory `phone` if it doesn't exist.
@@ -138,6 +144,11 @@ If you need to pass options to the `sshfs` command, you can do so:
     export NNN_SSHFS_OPTS='sshfs -o reconnect,idmap=user,cache_timeout=3600'
 
 The options must be preceded by `sshfs` and comma-separated without any space between them.
+
+The unmount option (which also unmounts mounted archives) works in 2 ways:
+
+1. with the mount point dir as the current entry, press the key to unmount (this works for both remotes and archives)
+2. if the current entry is not a mount point, it prompts for the remote host name
 
 **Notes:**
 
