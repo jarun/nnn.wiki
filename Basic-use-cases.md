@@ -151,7 +151,7 @@ Add the path to your note file OR directory (if your editor support opening a di
 
 Tip: To keep the file synced across systems you may want to specify a file synced by a cloud storage service or stored in a network share.
 
-## Drag and drop files
+## Drag and drop
 
 Use the plugins `drag-file` and `drop-file`.
 
