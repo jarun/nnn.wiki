@@ -26,6 +26,7 @@ How to:
 - [[File picker|https://github.com/jarun/nnn/wiki/Basic-use-cases#file-picker]]
 - [[SSHFS mounts|https://github.com/jarun/nnn/wiki/Basic-use-cases#sshfs-mounts]]
 - [[Take quick notes|https://github.com/jarun/nnn/wiki/Basic-use-cases#take-quick-notes]]
+- [[Drag and drop|https://github.com/jarun/nnn/wiki/Basic-use-cases#drag-and-drop]]
 - [[Shell depth indicator|https://github.com/jarun/nnn/wiki/Basic-use-cases#shell-depth-indicator]]
 - [[Copy paths in selection|https://github.com/jarun/nnn/wiki/Basic-use-cases#copy-paths-in-selection]]
 - [[Duplicate file|https://github.com/jarun/nnn/wiki/Basic-use-cases#duplicate-file]]
