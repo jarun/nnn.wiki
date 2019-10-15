@@ -125,6 +125,56 @@ The following procedure is tested on Ubuntu 16.04 amd64 for the **`norl`** targe
        file nnn
        nnn: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), statically linked, for GNU/Linux 2.6.32, BuildID[sha1]=1be54d27687f83cf42393dd59dba2723798956de, stripped
 
+## Cross-Compile on Linux for Android
+
+We'll explore how to cross-compile nnn.
+
+I'm assuming you're using android on arm64 and an xterm-256color terminal.
+
+We are going to link statically against libreadline and libncursesw so we won't need to install them separately on the phone.
+
+If you are using something else, please adjust accordingly. 
+
+#### Preparations
+- Download [ncurses](https://www.gnu.org/software/ncurses/ncurses.html)
+- Download [readline](https://tiswww.case.edu/php/chet/readline/rltop.html)
+- Extract ncurses and readline
+- Setup Android's [standalone toolchain](https://developer.android.com/ndk/guides/standalone_toolchain)
+- `export ANDROID_ENV` to be the location where we install our cross-compiled dependencies
+
+#### Cross-Compile ncurses
+- `cd` into ncurses' directory
+- configure
+
+      ./configure --enable-widec --enable-termcap --with-fallback=xterm-256color --disable-stripping --host=aarch64 --prefix=$ANDROID_ENV
+
+- make and install
+
+      make && make install
+
+#### Cross-Compile readline
+- `cd` into readline's directory
+- configure
+
+      ./configure --enable-multibyte --with-curses --host=aarch64 --prefix=$ANDROID_ENV
+- make and install
+
+      make && make install
+
+#### Cross-Compile nnn
+- `cd` into nnn's directory
+- `export CFLAGS="$CFLAGS -I$ANDROID_ENV/include/ncursesw -I$ANDROID_ENV/include"`
+- `export LDFLAGS="$LDFLAGS -L$ANDROID_ENV/lib"`
+- run `make`
+
+#### Validate
+`file nnn` should yield something like: 
+
+      nnn: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /system/bin/linker64, not stripped
+
+#### Get nnning
+Move the binary to your phone and run with your favourite terminal emulator!
+
 ## Debugging nnn
 
 To debug `nnn` compile the program in debug mode:
