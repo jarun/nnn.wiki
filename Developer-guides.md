@@ -156,7 +156,7 @@ If you are using something else, please adjust accordingly.
 - `cd` into readline's directory
 - configure
 
-      ./configure --enable-multibyte --with-curses --host=aarch64-linux-android --prefix=$ANDROID_ENV
+      ./configure --enable-multibyte --with-curses --disable-shared --host=aarch64-linux-android --prefix=$ANDROID_ENV
 - make and install
 
       make && make install
