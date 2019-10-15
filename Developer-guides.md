@@ -139,14 +139,14 @@ If you are using something else, please adjust accordingly.
 - Download [ncurses](https://www.gnu.org/software/ncurses/ncurses.html)
 - Download [readline](https://tiswww.case.edu/php/chet/readline/rltop.html)
 - Extract ncurses and readline
-- Setup Android's [standalone toolchain](https://developer.android.com/ndk/guides/standalone_toolchain)
+- Setup Android's [NDK](https://developer.android.com/ndk/guides/other_build_systems) and make sure you `export` all the necessary variables for Autoconf.
 - `export ANDROID_ENV` to be the location where we install our cross-compiled dependencies
 
 #### Cross-Compile ncurses
 - `cd` into ncurses' directory
 - configure
 
-      ./configure --enable-widec --enable-termcap --with-fallback=xterm-256color --disable-stripping --host=aarch64 --prefix=$ANDROID_ENV
+      ./configure --enable-widec --enable-termcap --with-fallback=xterm-256color --disable-stripping --host=aarch64-linux-android --prefix=$ANDROID_ENV
 
 - make and install
 
@@ -156,7 +156,7 @@ If you are using something else, please adjust accordingly.
 - `cd` into readline's directory
 - configure
 
-      ./configure --enable-multibyte --with-curses --host=aarch64 --prefix=$ANDROID_ENV
+      ./configure --enable-multibyte --with-curses --host=aarch64-linux-android --prefix=$ANDROID_ENV
 - make and install
 
       make && make install
