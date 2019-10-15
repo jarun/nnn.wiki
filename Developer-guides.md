@@ -146,7 +146,7 @@ If you are using something else, please adjust accordingly.
 - `cd` into ncurses' directory
 - configure
 
-      ./configure --enable-widec --enable-termcap --with-fallback=xterm-256color --disable-stripping --host=aarch64-linux-android --prefix=$ANDROID_ENV
+      ./configure --enable-widec --enable-termcap --with-fallbacks=xterm-256color --disable-stripping --host=aarch64-linux-android --prefix=$ANDROID_ENV
 
 - make and install
 
