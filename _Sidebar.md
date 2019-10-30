@@ -57,6 +57,6 @@ Developer:
 - [[Compile on Cygwin|https://github.com/jarun/nnn/wiki/Developer-guides#compile-on-cygwin]]
 - [[Compile out locale|https://github.com/jarun/nnn/wiki/Developer-guides#compile-out-locale]]
 - [[Compile statically|https://github.com/jarun/nnn/wiki/Developer-guides#compile-statically]]
-- [[Cross-Compile on Linux for Android|https://github.com/jarun/nnn/wiki/Developer-guides#cross-compile-on-linux-for-android]]
+- [[Cross-compile on Linux for Android|https://github.com/jarun/nnn/wiki/Developer-guides#cross-compile-on-linux-for-android]]
 - [[Debugging nnn|https://github.com/jarun/nnn/wiki/Developer-guides#debugging-nnn]]
 - [[Release checklist|Release checklist]]
