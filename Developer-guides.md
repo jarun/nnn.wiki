@@ -125,34 +125,35 @@ The following procedure is tested on Ubuntu 16.04 amd64 for the **`norl`** targe
        file nnn
        nnn: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), statically linked, for GNU/Linux 2.6.32, BuildID[sha1]=1be54d27687f83cf42393dd59dba2723798956de, stripped
 
-## Cross-Compile on Linux for Android
+## Cross-compile on Linux for Android
 
-We'll explore how to cross-compile nnn.
-
-I'm assuming you're using android on arm64 and an xterm-256color terminal.
+This section assumes Android on arm64 target and an xterm-256color terminal.
 
 We are going to link statically against libreadline and libncursesw so we won't need to install them separately on the phone.
 
-If you are using something else, please adjust accordingly. 
+For anything else, please adjust accordingly. 
 
-#### Preparations
+#### Preparation
+
 - Download [ncurses](https://www.gnu.org/software/ncurses/ncurses.html)
 - Download [readline](https://tiswww.case.edu/php/chet/readline/rltop.html)
 - Extract ncurses and readline
-- Setup Android's [NDK](https://developer.android.com/ndk/guides/other_build_systems) and make sure you `export` all the necessary variables for Autoconf.
+- Setup Android's [NDK](https://developer.android.com/ndk/guides/other_build_systems) and make sure you `export` all the necessary variables for GNU Autoconf.
 - `export ANDROID_ENV` to be the location where we install our cross-compiled dependencies
 
-#### Cross-Compile ncurses
+#### Cross-compile ncurses
+
 - `cd` into ncurses' directory
 - configure
 
-      ./configure --enable-widec --enable-termcap --with-fallbacks=xterm-256color --disable-stripping --host=aarch64-linux-android --prefix=$ANDROID_ENV
+    ./configure --enable-widec --enable-termcap --with-fallbacks=xterm-256color --disable-stripping --host=aarch64-linux-android --prefix=$ANDROID_ENV
 
 - make and install
 
-      make && make install
+    make && make install
 
-#### Cross-Compile readline
+#### Cross-compile readline
+
 - `cd` into readline's directory
 - configure
 
@@ -161,18 +162,21 @@ If you are using something else, please adjust accordingly.
 
       make && make install
 
-#### Cross-Compile nnn
+#### Cross-compile nnn
+
 - `cd` into nnn's directory
 - `export CFLAGS="$CFLAGS -I$ANDROID_ENV/include/ncursesw -I$ANDROID_ENV/include"`
 - `export LDFLAGS="$LDFLAGS -L$ANDROID_ENV/lib"`
 - run `make`
 
 #### Validate
+
 `file nnn` should yield something like: 
 
-      nnn: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /system/bin/linker64, not stripped
+    nnn: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /system/bin/linker64, not stripped
 
-#### Get nnning
+#### Get nnn-ing
+
 Move the binary to your phone and run with your favourite terminal emulator!
 
 ## Debugging nnn
