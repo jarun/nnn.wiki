@@ -146,11 +146,11 @@ For anything else, please adjust accordingly.
 - `cd` into ncurses' directory
 - configure
 
-    ./configure --enable-widec --enable-termcap --with-fallbacks=xterm-256color --disable-stripping --host=aarch64-linux-android --prefix=$ANDROID_ENV
+      ./configure --enable-widec --enable-termcap --with-fallbacks=xterm-256color --disable-stripping --host=aarch64-linux-android --prefix=$ANDROID_ENV
 
 - make and install
 
-    make && make install
+      make && make install
 
 #### Cross-compile readline
 
