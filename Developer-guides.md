@@ -125,9 +125,9 @@ The following procedure is tested on Ubuntu 16.04 amd64 for the **`norl`** targe
        file nnn
        nnn: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), statically linked, for GNU/Linux 2.6.32, BuildID[sha1]=1be54d27687f83cf42393dd59dba2723798956de, stripped
 
-## Cross-compile on Linux for Android
+## Cross-compile for Android
 
-This section assumes Android on arm64 target and an xterm-256color terminal.
+This section applies to Linux as host, Android on arm64 target and an xterm-256color terminal.
 
 We are going to link statically against libreadline and libncursesw so we won't need to install them separately on the phone.
 
