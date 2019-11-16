@@ -75,7 +75,7 @@ There are several ways to run commands from `nnn`:
 1. Launch a shell within the current directory. This is your regular shell.
 2. Use the prompt key to show the prompt and enter your command. The commands are invoked using the `$SHELL` so use can use commands, aliases, environment variables and so on.
 3. If you use the _navigate-as-you-type_ mode, you can type a command at the filter prompt (ensure auto-cd doesn't happen due to a matching filter) and press the prompt key to invoke the command using the `$SHELL`. You have to use the relevant program option to be able to do that.
-4. You can also assign keys to arbitrary non-background cli commands (non-shell-interpreted) and invoke like plugins. ([instructions](https://github.com/jarun/nnn/tree/master/plugins#running-commands-as-plugin)).
+4. You can also assign keys to arbitrary non-background cli commands (non-shell-interpreted) you use frequently and invoke like plugins. ([instructions](https://github.com/jarun/nnn/tree/master/plugins#running-commands-as-plugin)).
 
 ## Launch applications
 
