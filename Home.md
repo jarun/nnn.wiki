@@ -98,23 +98,23 @@ There are 3 groups of shortcuts to add files to selection:
 
 Selected files are visually indicated by a `+` before the entries.
 
-The selection can now be listed, copied, moved, removed, archived or linked. Example workflow to copy or move some files:
+The selection can now be listed, edited, copied, moved, removed, archived or linked. Example workflow to copy or move some files:
 
 - add files from source dirs (you can select files from multiple dirs in `nnn`) to selection
 - navigate to a target directory
 - use <kbd>P</kbd> (cp) or <kbd>V</kbd> (mv) to copy or move the selected files
 
-Absolute paths of the selected files are copied to the temporary file `.selection` in the config directory when an operation is run on the current selection. The path is shown in the help and configuration screen. If `$NNN_COPIER` is set the file paths are also copied to the system clipboard.
+Absolute paths of the selected files are copied to `.selection` in the config directory when an operation is run on the current selection. The path is shown in the help and configuration screen. If `$NNN_COPIER` is set the file paths are also copied to the system clipboard.
 
-To flush the selection without running any operation use the _edit, flush selection_ key. The selection is flushed even if the selection is not changed.
+To flush the selection without running any operation use the _edit, flush selection_ key. The list is flushed even if unchanged.
 
 Repeat range selection on the same entry to clear selection.
 
-Deselecting a single file is not implemented because substantial string processing would be required if thousands of files are selected. It would have been trivial if the selection was limited to a single directory (use a flag for each file and select the files with the flag set). However, `nnn` allows selection across directories making it non-trivial to do that. Also, the buffer used to select is a compact one (no byte wasted) so `memmove()` would be required to deselect each intermediate file. Considering these, the alternatives were chosen.
+Deselecting a single file is not implemented because substantial string processing would be required if thousands of files are selected. It would have been trivial if the selection was limited to a single directory (use a flag for each file and select the files with the flag set). However, `nnn` allows selection across directories making it non-trivial to do that. Also, the buffer used to select is a compact one (no byte wasted) so `memmove()` would be required to deselect each intermediate file. Considering these, the alternative to edit selection manually was chosen.
 
 **Notes:**
 
-1. To work with a selection, the paths of the selected files are read from the `.selection` file. So the file can be directly edited to remove any entries. However, this is not recommended.
+1. To work with a selection, the paths of the selected files are read from the `.selection` file. The file can be directly edited to remove any entries but it's not recommended.
 2. The `.selection` file is shared between multiple instances of `nnn`. The most recent instance writing to the file overwrites the entries from earlier writes.
 
 ## Prompts
