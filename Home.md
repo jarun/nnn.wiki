@@ -151,7 +151,7 @@ The minimum file size unit is byte (B). The rest are K, M, G, T, P, E, Z, Y (pow
 | Symbol | Meaning |
 |:---:| --- |
 | `x/y` | current file num / total |
-| `(n)` | number of selected files |
+| `[n]` | number of selected files |
 | `Y` | selection mode |
 | `T` | modification time sorted |
 | `A` | access time sorted |
