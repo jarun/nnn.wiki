@@ -38,7 +38,7 @@ In addition, the plugin `sxiv` (opens its own window) is particularly useful to 
 
 ## Browse, rename images
 
-The following procedure uses `sxiv` plugin and `zenity` (`dmenu` can replace `zenity`).
+The following procedure uses `sxiv` plugin and `dmenu` (`zenity` can replace `dmenu`).
 
 Add the `sxiv` key-handler with the following content script at `~/.config/sxiv/exec/key-handler`:
 
