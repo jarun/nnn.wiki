@@ -36,6 +36,36 @@ There are several plugins to preview images and videos in the terminal:
 
 In addition, the plugin `sxiv` (opens its own window) is particularly useful to browse images in a directory, set the wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts)).
 
+## Browse and rename images
+
+The following procedure uses `sxiv` and `zenity` (`dmenu` can replace `zenity`).
+
+Add a `sxiv` key-handler script at `~/.config/sxiv/exec/key-handler`:
+
+```
+#!/usr/bin/env sh
+
+while read file
+do
+    case "$1" in
+        "C-r")
+                name="$(zenity --entry --display=:0.0 --text "Rename "$file" to")" 2> /dev/null
+                if ! [ -z "$name" ]; then
+                    mv "$file" "$name"
+                fi
+                ;;
+        "C-c")
+                echo -n "$file" | xclip -selection clipboard ;;
+        *)
+                echo "Sorry, I don't understand" ;;
+    esac
+done
+```
+
+Now open an image or directory with the `sxiv` plugin. Browse images and press `^X` followed by `R` to rename an image.
+
+Note that pressing `^X` followed by `^C` will copy the image path to X clipboard (needs `xclip`. 
+
 ## Read pdf as text
 
 The plugin `pdfview` can convert and render PDF files as text in the terminal.
