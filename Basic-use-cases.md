@@ -45,6 +45,9 @@ Add a `sxiv` key-handler script at `~/.config/sxiv/exec/key-handler`:
 ```
 #!/usr/bin/env sh
 
+# ^X-^R: prompt for new image name (needs `zenity`) and `mv`
+# ^X-^C: copy the image path to X clipboard (needs `xclip`)
+
 while read file
 do
     case "$1" in
@@ -62,9 +65,7 @@ do
 done
 ```
 
-Now open an image or directory with the `sxiv` plugin. Browse images and press `^X` followed by `R` to rename an image.
-
-Note that pressing `^X` followed by `^C` will copy the image path to X clipboard (needs `xclip`. 
+Now hover on an image or directory and open it with the `sxiv` plugin. Browse images and press `^X` followed by `R` to rename an image.
 
 ## Read pdf as text
 
