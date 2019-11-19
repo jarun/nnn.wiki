@@ -45,14 +45,17 @@ Add the `sxiv` key-handler with the following content script at `~/.config/sxiv/
 ```
 #!/usr/bin/env sh
 
-# ^X-^R: prompt for new image name (needs `zenity`) and `mv`
+# ^X-^R: prompt for new image name (needs `dmenu`) and `mv`
 # ^X-^C: copy the image path to X clipboard (needs `xclip`)
+
+# Example zenity prompt:
+#   name="$(zenity --entry --display=:0.0 --text "Rename "$file" to")" 2> /dev/null
 
 while read file
 do
     case "$1" in
         "C-r")
-                name="$(zenity --entry --display=:0.0 --text "Rename "$file" to")" 2> /dev/null
+                name="$(dmenu -p "rename "$file" to: ")" 2> /dev/null
                 if ! [ -z "$name" ]; then
                     mv "$file" "$name"
                 fi
@@ -65,7 +68,7 @@ do
 done
 ```
 
-Now hover on an image or directory and open it with the `sxiv` plugin. Browse images and press `^X` followed by `R` to rename an image.
+Now hover on an image or directory and open it with the `sxiv` plugin. Browse images and press `^X` followed by `^R` to rename an image.
 
 For file operations visit [sxiv issue #228](https://github.com/muennich/sxiv/issues/228#issuecomment-260261751).
 
