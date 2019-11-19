@@ -20,6 +20,7 @@ How to:
 - [[Configure cd on quit|https://github.com/jarun/nnn/wiki/Basic-use-cases#configure-cd-on-quit]]
 - [[Hot-plugged drives|https://github.com/jarun/nnn/wiki/Basic-use-cases#hot-plugged-drives]]
 - [[Preview image, video|https://github.com/jarun/nnn/wiki/Basic-use-cases#preview-image-video]]
+- [[Browse, rename images|https://github.com/jarun/nnn/wiki/Basic-use-cases#browse-rename-images]]
 - [[Read pdf as text|https://github.com/jarun/nnn/wiki/Basic-use-cases#read-pdf-as-text]]
 - [[Text files in new window|https://github.com/jarun/nnn/wiki/Basic-use-cases#text-files-in-new-window]]
 - [[Run commands|https://github.com/jarun/nnn/wiki/Basic-use-cases#run-commands]]
