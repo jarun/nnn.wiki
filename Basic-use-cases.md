@@ -67,6 +67,8 @@ done
 
 Now hover on an image or directory and open it with the `sxiv` plugin. Browse images and press `^X` followed by `R` to rename an image.
 
+For more functionality visit: https://github.com/muennich/sxiv/issues/228#issuecomment-260261751
+
 ## Read pdf as text
 
 The plugin `pdfview` can convert and render PDF files as text in the terminal.
