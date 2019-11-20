@@ -165,6 +165,8 @@ $ mocp -a $(nnn -p -)
 
 ## SSHFS mounts
 
+Example primary setup: [connect to Termux from Ubuntu](https://gist.github.com/jarun/660fd1d5e79e1a4038de8ba5f2e1a513).
+
 To connect to and mount remote shares using SSHFS, `nnn` requires the ssh configuration file `~/.ssh/config` to have the host entries. sshfs reads this file.
 
 Example host entry for a Termux environment on Android device:
