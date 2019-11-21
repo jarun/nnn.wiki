@@ -125,7 +125,7 @@ The prompts (except the filter prompt) support some bash-like command-line short
 
 Key <kbd>^L</kbd> clears and <kbd>Esc</kbd> exits all prompts (except the command prompt).
 
-To exit the command prompt, clear the input and press <kbd>Enter</kbd>. When compiled with libreadline, <kbd>^D</kbd> works too.
+To exit the command prompt, clear the input and press <kbd>Enter</kbd>. When compiled with libreadline, <kbd>^D</kbd> works too. To fuzzy-select commands from your shell history at the command prompt and issue them after editing (or without modification), copy the plugin `fzhist` in your `$PATH`.
 
 The command prompt understands environment variables (like `$PWD`) and aliases (you can set one for the [selection list](https://github.com/jarun/nnn/wiki/Basic-use-cases#grab-selection-manually)).
 
