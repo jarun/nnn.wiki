@@ -243,20 +243,20 @@ The file paths are `NUL`-terminated, so additional processing is required to mak
 
 To get a space-separated list of the file paths in selection:
 
-    cat ~/.config/nnn/.selection | xargs -0 echo
+    xargs -0 echo < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection"
 
 To get a newline-separated list of the file paths in selection:
 
     # bash/zsh
-    ls -ltr `cat ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection | tr '\0' '\n'`
-    ls -ltr $(cat ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection | tr '\0' '\n')
+    ls -ltr `tr '\0' '\n' < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection"`
+    ls -ltr $(tr '\0' '\n' < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection")
 
     # fish
-    ls -ltr (cat ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection | tr '\0' '\n')
+    ls -ltr (tr '\0' '\n' < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection")
 
 An alias may be handy, e.g. when you want to copy selection at the _run a command_ prompt:
 
-    alias nsel="cat ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection | tr '\0' '\n'"
+    alias nsel="tr '\0' '\n' < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection""
 
 so you can easily handle files together (**even at the `nnn` command prompt!**):
 
