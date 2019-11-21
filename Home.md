@@ -131,6 +131,8 @@ The command prompt understands environment variables (like `$PWD`) and aliases (
 
 The special variable `$NNN` denotes the current entry. It is accessible from the command prompt or a spawned shell.
 
+All binary questions are confirmed by <kbd>y</kbd> or <kbd>Y</kbd>.
+
 ## File size
 
 The minimum file size unit is byte (B). The rest are K, M, G, T, P, E, Z, Y (powers of 1024), same as the default units in `ls`.
