@@ -41,7 +41,7 @@ Make the script executable with `chmod +x nwrap` and drop `nwrap` in your `PATH`
 $ cat /usr/local/bin/nnnfm
 #!/bin/sh
 
-xfce4-terminal -e "nwrap $@"
+xfce4-terminal -e "nwrap $*"
 ```
 
 Make the script executable and drop `nnnfm` in your `PATH`.
@@ -102,7 +102,7 @@ If you are using a Tiling Window Manager like `i3wm`, `bspwm` or `awesomewm` you
 ```
 ## File Manager
 super + n
-       xfce4-terminal -e "nwrap $@"
+       xfce4-terminal -e "nwrap $*"
 ```
 
 ## Show cp mv progress
@@ -141,7 +141,7 @@ It would be convenient to have your pager choose how to view non-text files.
 
 You could make your own customized pager handler or you could start by downloading: 
 
-`$ wget https://github.com/0xACE/lesspipe/raw/personal/lesspipe.sh`
+`$ curl -O https://github.com/0xACE/lesspipe/raw/personal/lesspipe.sh`
 
 or `git clone https://github.com/0xACE/lesspipe` and then make sure you switch to the `personal` branch where some updates has been made.
 
