@@ -49,21 +49,23 @@ Add the `sxiv` key-handler with the following content script at `~/.config/sxiv/
 # ^X-^C: copy the image path to X clipboard (needs `xclip`)
 
 # Example zenity prompt:
-#   name="$(zenity --entry --display=:0.0 --text "Rename "$file" to")" 2> /dev/null
+#   name="$(zenity --entry --display=:0.0 --text "rename $file to")" 2> /dev/null
 
-while read file
+while read -r file
 do
     case "$1" in
         "C-r")
-                name="$(dmenu -p "rename "$file" to: ")" 2> /dev/null
+                name="$(dmenu -p "rename $file to: ")" 2> /dev/null
                 if ! [ -z "$name" ]; then
                     mv "$file" "$name"
                 fi
                 ;;
         "C-c")
-                echo -n "$file" | xclip -selection clipboard ;;
+                printf "%s" "$file" | xclip -selection clipboard ;;
         *)
-                echo "Sorry, I don't understand" ;;
+                printf "Sorry, I don't understand"
+                exit 1
+                ;;
     esac
 done
 ```
@@ -87,7 +89,7 @@ Set up a script (say `ewrap`) to open the editor in a new terminal window (you m
 ```
 #!/usr/bin/env sh
 
-xfce4-terminal -e "vim $@"
+xfce4-terminal -e "vim $*"
 ```
 
 Make `ewrap` executable and drop it somewhere in your `$PATH`.
@@ -248,8 +250,7 @@ To get a space-separated list of the file paths in selection:
 To get a newline-separated list of the file paths in selection:
 
     # bash/zsh
-    ls -ltr `tr '\0' '\n' < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection"`
-    ls -ltr $(tr '\0' '\n' < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection")
+    ls -ltr "$(tr '\0' '\n' < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection")"
 
     # fish
     ls -ltr (tr '\0' '\n' < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection")
