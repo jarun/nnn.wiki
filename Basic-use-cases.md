@@ -262,7 +262,6 @@ An alias may be handy, e.g. when you want to copy selection at the _run a comman
 so you can easily handle files together (**even at the `nnn` command prompt!**):
 
     # bash/zsh
-    ls -ltr `nsel`
     ls -ltr $(nsel)
     vimdiff $(nsel) // compare 2 selected files
 
