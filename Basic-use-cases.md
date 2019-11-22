@@ -20,7 +20,7 @@ Post v2.7, by default `nnn` will cd on quit if `NNN_TMPFILE` is set. To cd on qu
 
 ## Hot-plugged drives
 
-External storage devices can be (un)mounted using the plugin [`nmount`](https://github.com/jarun/nnn/blob/master/plugins/nmount).
+Mount status external storage devices can be toggled in a REPL using the plugin [`nmount`](https://github.com/jarun/nnn/blob/master/plugins/nmount).
 
 For auto-mounting external storage drives use udev rules or udisks wrappers.
 
@@ -30,15 +30,15 @@ For auto-mounting external storage drives use udev rules or udisks wrappers.
 
 There are several plugins to preview images and videos in the terminal:
 
-- `thumb` - show image thumbnails in the terminal
+- `imgthumb` - show image thumbnails in the terminal
 - `vidthumb` - show video thumbnails in the terminal
-- `viuimg` - browse images in the terminal
+- `imgviu` - browse images in the terminal
 
-In addition, the plugin `sxiv` (opens its own window) is particularly useful to browse images in a directory, set the wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts)).
+In addition, the plugin `imgsxiv` (opens its own window) is particularly useful to browse images in a directory, set the wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts)).
 
 ## Browse, rename images
 
-The following procedure uses `sxiv` plugin and `dmenu` (`zenity` can replace `dmenu`).
+The following procedure uses `imgsxiv` plugin and `dmenu` (`zenity` can replace `dmenu`).
 
 Add the `sxiv` key-handler with the following content script at `~/.config/sxiv/exec/key-handler`:
 
@@ -70,7 +70,7 @@ do
 done
 ```
 
-Now hover on an image or directory and open it with the `sxiv` plugin. Browse images and press `^X` followed by `^R` to rename an image.
+Now hover on an image or directory and open it with the `imgsxiv` plugin. Browse images and press `^X` followed by `^R` to rename an image.
 
 For file operations visit [sxiv issue #228](https://github.com/muennich/sxiv/issues/228#issuecomment-260261751).
 
@@ -217,7 +217,7 @@ Tip: To keep the file synced across systems you may want to specify a file synce
 
 ## Drag and drop
 
-Use the plugins `drag-file` and `drop-file`.
+Use the plugin `dragdrop`.
 
 ## Shell depth indicator
 
