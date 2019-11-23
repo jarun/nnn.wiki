@@ -42,7 +42,7 @@ Advanced:
 - [[Customize keybinds|https://github.com/jarun/nnn/wiki/Advanced-use-cases#customize-keybinds]]
 - [[Configure as default FM|https://github.com/jarun/nnn/wiki/Advanced-use-cases#configure-as-default-fm]]
 - [[Show cp mv progress|https://github.com/jarun/nnn/wiki/Advanced-use-cases#show-cp-mv-progress]]
-- [[Control `nnn`'s active dir|https://github.com/jarun/nnn/wiki/Advanced-use-cases#control-nnns-active-dir]]
+- [[Control nnn's active dir|https://github.com/jarun/nnn/wiki/Advanced-use-cases#control-nnns-active-dir]]
 - [[Copy to Termux clipboard|https://github.com/jarun/nnn/wiki/Advanced-use-cases#copy-to-termux-clipboard]]
 - [[Pager improvements|https://github.com/jarun/nnn/wiki/Advanced-use-cases#pager-improvements]]
 - [[Remote transfers with lftp|https://github.com/jarun/nnn/wiki/Advanced-use-cases#remote-transfers-with-lftp]]
