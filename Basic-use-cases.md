@@ -202,7 +202,7 @@ The remote needs to be [configured and authenticated](https://rclone.org/docs/) 
 
 Like SSHFS, if you need to pass options, use the dedicated environment variable:
 
-export NNN_RCLONE_OPTS='rclone mount --read-only --no-checksum'
+    export NNN_RCLONE_OPTS='rclone mount --read-only --no-checksum'
 
 A maximum of 5 flags can be passed.
 
