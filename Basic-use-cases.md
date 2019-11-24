@@ -165,7 +165,9 @@ $ neomutt -a $(nnn -p -) ...
 $ mocp -a $(nnn -p -)
 ```
 
-## SSHFS mounts
+## Remote mounts
+
+#### SSHFS
 
 Example primary setup: [connect to Termux from Ubuntu](https://gist.github.com/jarun/660fd1d5e79e1a4038de8ba5f2e1a513).
 
@@ -194,9 +196,21 @@ If you need to pass options to the `sshfs` command, you can do so:
 
 The options must be preceded by `sshfs` and comma-separated without any space between them.
 
-The unmount option (which also unmounts mounted archives) works in 2 ways:
+#### rclone
 
-1. with the mount point dir as the current entry, press the key to unmount (this works for both remotes and archives)
+The remote needs to be [configured and authenticated](https://rclone.org/docs/) beforehand. The name used to configure is all `nnn` needs to connect and mount (as well as unmount) the remote service locally.
+
+Like SSHFS, if you need to pass options, use the dedicated environment variable:
+
+export NNN_RCLONE_OPTS='rclone mount --read-only --no-checksum'
+
+A maximum of 5 flags can be passed.
+
+#### Unmount remotes
+
+The unmount option (which also unmounts mounted archives BTW) works in 2 ways:
+
+1. hover on the mountpoint, press the key to unmount (this works for both remotes and archives)
 2. if the current entry is not a mount point, it prompts for the remote host name
 
 **Notes:**
