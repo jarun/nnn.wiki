@@ -1,3 +1,7 @@
+![](https://i.imgur.com/yaQyXZs.jpg)
+
+<p align="center"><i>Rick uses a 400TB for multiverse data, and uses `nnn` to manage it</i></p>
+
 ## Comparison
 
 Stripped binary (or script) size and memory usage of `nnn` and some other popular FMs (which existed before `nnn`) while viewing a directory with 13.5K files (0 directories), sorted by size/du:
