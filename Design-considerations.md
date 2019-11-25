@@ -25,7 +25,7 @@ Here's a list of the design decisions driving the core `nnn` program:
   - no child directory panes as at one point only one pane is actively used (parent or child)
   - select child directory when parent dir is visited from child dir
 - No file previews (in core `nnn`)
-  - Mostly boils down to image previews, `sxiv` integrates very well with `nnn`. Please refer to the section [assigning keyboard shortcuts](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts) in the `sxiv` ArchWiki page to copy the current images' names to the clipboard or to set it as the desktop wallpaper.
+  - Mostly boils down to image browsing and previews. The `sxiv` plugin integrates very well with `nnn` and can be used to browse images, set wallpaper, copy path, browse and rename etc.
   - 2 additional plugins to view images and image thumbnails in the terminal.
   - Text preview of PDF files is supported through plugin.
   - Previewing large files on selection is a wastage of processing power and time. A slow/faulty disk or over the network access makes the experience very painful.
