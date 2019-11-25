@@ -7,6 +7,7 @@
 - increased number of open file descriptors
 - all the large buffers are aligned
 - frequently used structures optimized to facilitate SSE quad-instruction support
+- readahead request (to kernels supporting the feature)
 - fast routines to calculate and render file size
 - shifts instead of divisions and multiplications (probably done by most modern compilers already)
 - optimized memory usage everywhere, buffer re-use, restricted dynamic memory (de)allocation
