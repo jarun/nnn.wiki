@@ -4,7 +4,7 @@
 
 ## Comparison
 
-Stripped binary (or script) size and memory usage of `nnn` and some other popular FMs (which existed before `nnn`) while viewing a directory with 13.5K files (0 directories), sorted by size/du:
+Stripped binary (or script) size & memory usage of `nnn` and some other popular FMs (which existed before `nnn`) while viewing a directory with 13.5K files (0 directories), sorted by size/du:
 
 <pre>
 <b> BINSZ</b>    VIRT  <b>  RES</b>    SHR S  %MEM   COMMAND
