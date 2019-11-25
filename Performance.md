@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/yaQyXZs.jpg)
 
-<p align="center"><i>Rick uses a 400TB for multiverse data, uses nnn to manage it</i></p>
+<p align="center"><i>Rick uses a 400TB for multiverse data, and nnn to manage it</i></p>
 
 ## Comparison
 
