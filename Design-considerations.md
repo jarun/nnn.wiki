@@ -25,12 +25,12 @@ Here's a list of the design decisions driving the core `nnn` program:
   - no child directory panes as at one point only one pane is actively used (parent or child)
   - select child directory when parent dir is visited from child dir
 - No file previews (in core `nnn`)
-  - Mostly boils down to image browsing and previews. The `sxiv` plugin integrates very well with `nnn` and can be used to browse images, set wallpaper, copy path, browse and rename etc.
-  - 2 additional plugins to view images and image thumbnails in the terminal.
-  - Text preview of PDF files is supported through plugin.
-  - Previewing large files on selection is a wastage of processing power and time. A slow/faulty disk or over the network access makes the experience very painful.
-  - It's also a risk to privacy and confidentiality. Users should see only what they *explicitly* want to see.
-  - It's not a image viewer or pager or editor. There are excellent utilities which specialize in those areas and can be integrated easily.
+  - mostly boils down to image browsing and previews; the `sxiv` plugin integrates very well with `nnn` and can be used to browse images, set wallpaper, copy path, browse and rename etc.
+  - 2 additional plugins to view images and image thumbnails in the terminal
+  - text preview of PDF files is supported through plugin
+  - previewing large files on selection is a wastage of processing power and time. A slow/faulty disk or over the network access makes the experience very painful.
+  - it's also a risk to privacy and confidentiality (users should see only what they *explicitly* want to see)
+  - `nnn` is not a image viewer or pager or editor, there are excellent utilities which specialize in those areas and can be integrated easily
 - Only directories in color, no icons
 - Scan each directory on visit (even in disk usage analyzer mode) rather than storing all the information from the first scan. This keeps the information up to date. To compensate, use fast re-scan with highly optimized algorithms.
 - No feature bloat
