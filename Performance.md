@@ -36,7 +36,7 @@ $ time ls -l /usr/bin
 `nnn` roughly makes one-third the system calls made by `ls`.
 
 ```
-$ time strace -c /usr/local/bin/nnn /usr/bin | wc -l
+$ time strace -c nnn -d /usr/bin | wc -l
 % time     seconds  usecs/call     calls    errors syscall
 ------ ----------- ----------- --------- --------- ----------------
  92.56    0.014030           7      1989           newfstatat
