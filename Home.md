@@ -129,6 +129,19 @@ The special variable `$nnn` denotes the current entry. It is accessible from the
 
 All binary questions are confirmed by <kbd>y</kbd> or <kbd>Y</kbd>.
 
+The filter prompt interprets the following keys specially:
+
+| Key | Function |
+|:---:| --- |
+| <kbd>/</kbd> | Additional Lead key |
+| <kbd>^P</kbd> | Run filter as command (if the relevant program option is used)<br>otherwise, shows the built-in prompt |
+| <kbd>^key</kbd> | Usual keybind functionality |
+| <kbd>Esc</kbd> | Exit filter prompt, but don't redraw |
+| <kbd>?</kbd> | Show help and config screen _(if filter is empty)_ |
+| <kbd>]</kbd> | Show built-in prompt _(if filter is empty)_ |
+| <kbd>:</kbd> <kbd>;</kbd> | Run a plugin by its key _(if filter is empty)_ |
+| <kbd>]</kbd> | Show built-in prompt _(if filter is empty)_ |
+
 ## File size
 
 The minimum file size unit is byte (B). The rest are K, M, G, T, P, E, Z, Y (powers of 1024), same as the default units in `ls`.
