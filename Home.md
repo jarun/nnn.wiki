@@ -135,7 +135,7 @@ The filter prompt interprets the following keys specially:
 |:---:| --- |
 | <kbd>/</kbd> | Additional Lead key |
 | <kbd>^P</kbd> | Run filter as command (if the relevant program option is used)<br>otherwise, shows the built-in prompt |
-| <kbd>^key</kbd> | Usual keybind functionality |
+| <kbd>^char</kbd> | Usual keybind functionality |
 | <kbd>Esc</kbd> | Exit filter prompt, but don't redraw |
 | <kbd>?</kbd> | Show help and config screen _(if filter is empty)_ |
 | <kbd>]</kbd> | Show built-in prompt _(if filter is empty)_ |
