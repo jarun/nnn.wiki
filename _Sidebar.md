@@ -49,7 +49,11 @@ Advanced:
 - [[Copy to Termux clipboard|https://github.com/jarun/nnn/wiki/Advanced-use-cases#copy-to-termux-clipboard]]
 - [[Pager improvements|https://github.com/jarun/nnn/wiki/Advanced-use-cases#pager-improvements]]
 - [[Remote transfers with lftp|https://github.com/jarun/nnn/wiki/Advanced-use-cases#remote-transfers-with-lftp]]
-- [[Troubleshooting|Troubleshooting]]
+
+Troubleshooting:
+- [[Tmux configuration|https://github.com/jarun/nnn/wiki/Troubleshooting#tmux-configuration]]
+- [[Broken control keybind|https://github.com/jarun/nnn/wiki/Troubleshooting#broken-control-keybind]]
+- [[BSD terminal issue|https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue]]
 
 Stats, info:
 
