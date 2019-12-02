@@ -54,7 +54,6 @@ Advanced:
 Stats, info:
 
 - [[Performance|Performance]]
-- [[Optimization techniques|Optimization techniques]]
 - [[Design considerations|Design considerations]]
 - [[Feature history|Feature history]]
 - [[From noice to nnn|From noice to nnn]]
