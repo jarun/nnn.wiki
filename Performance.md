@@ -4,7 +4,7 @@
 
 ## Optimization techniques
 
-`nnn` uses highly optimized algorithms for performance. Some of the significant factors are:
+`nnn` uses highly optimized algorithms for performance. The significant factors are:
 
 - quicksort with pre-filters to sort files based on filename, modification time, size etc.
 - 0 fragmentation - no byte loss while saving file name of directory entries
