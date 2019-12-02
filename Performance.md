@@ -6,10 +6,10 @@
 
 `nnn` uses highly optimized algorithms for performance. The significant factors are:
 
-- quicksort with pre-filters to sort files based on filename, modification time, size etc.
+- quicksort with pre-filters to sort files based on filename, time, size etc.
 - 0 fragmentation - no byte loss while saving file name of directory entries
 - no copying of filename strings while sorting/filtering
-- non-matching entries moved to the lowest slots and ignored in later comparisons
+- entries not matching a filter are moved to the lowest slots to ignore later
 - increased number of open file descriptors
 - all the large buffers are aligned
 - frequently used structures optimized to facilitate SSE quad-instruction support
