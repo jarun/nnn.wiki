@@ -4,10 +4,6 @@ The batch-renamer implemented in `nnn` is a very simplified one. It's single-pas
 
 If you need a more powerful batch-renamer, please add `vidir` (from `moreutils`) or `qmv` (from `renameutils`) as a plugin. There's [`vim-renamer`](https://github.com/qpkorr/vim-renamer) too!
 
-## Tmux configuration
-
-`nnn` may not handle keypresses correctly when used with tmux (see issue #104 for more details). Set `TERM=xterm-256color` to address it.
-
 ## Broken control keybind
 
 Some control keybinds may not work if they are mapped by `stty`. To confirm, run `stty -a` and look for keybind conflicts. Some common ones are: `^Q` (start), `^S` (stop), `^V` (lnext).
@@ -19,6 +15,10 @@ stty start undef
 stty stop undef
 stty lnext undef
 ```
+
+## Tmux configuration
+
+`nnn` may not handle keypresses correctly when used with tmux (see issue #104 for more details). Set `TERM=xterm-256color` to address it.
 
 ## BSD terminal issue
 
