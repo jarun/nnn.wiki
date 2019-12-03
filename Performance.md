@@ -35,8 +35,6 @@ Stripped binary (or script) size & memory usage of `nnn` and some other popular 
 <b>   62K</b>   15740  <b> 4348</b>   2460 S   0.1   nnn -S
 </pre>
 
-More details on [optimization techniques](https://github.com/jarun/nnn/wiki/Optimization-techniques) used.
-
 ## nnn vs. ls
 
 The stripped binary size of `ls` is 130.7K.
