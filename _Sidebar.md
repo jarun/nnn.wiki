@@ -60,7 +60,6 @@ Stats, info:
 
 - [[Performance|Performance]]
 - [[Design considerations|Design considerations]]
-- [[Feature history|Feature history]]
 - [[From noice to nnn|From noice to nnn]]
 
 Developer:
