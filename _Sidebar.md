@@ -59,10 +59,10 @@ Troubleshooting:
 Stats, info:
 
 - [[Performance|Performance]]
-- [[Design considerations|Design considerations]]
 - [[From noice to nnn|From noice to nnn]]
 
 Developer:
+- [[Design considerations|Design considerations]]
 - [[Compile for Pi|https://github.com/jarun/nnn/wiki/Developer-guides#compile-for-pi]]
 - [[Compile on Cygwin|https://github.com/jarun/nnn/wiki/Developer-guides#compile-on-cygwin]]
 - [[Compile out locale|https://github.com/jarun/nnn/wiki/Developer-guides#compile-out-locale]]
