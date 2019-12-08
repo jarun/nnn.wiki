@@ -138,6 +138,7 @@ The filter prompt interprets the following keys specially:
 | <kbd>^char</kbd> | Usual keybind functionality |
 | <kbd>Esc</kbd> | Exit filter prompt, but don't redraw |
 | <kbd>?</kbd> | Show help and config screen _(if filter is empty)_ |
+| <kbd>=</kbd> | Launch an application |
 | <kbd>]</kbd> | Show built-in prompt _(if filter is empty)_ |
 | <kbd>:</kbd> <kbd>;</kbd> | Run a plugin by its key _(if filter is empty)_ |
 
