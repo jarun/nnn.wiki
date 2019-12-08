@@ -43,6 +43,7 @@ How to:
 
 Advanced:
 - [[Customize keybinds|https://github.com/jarun/nnn/wiki/Advanced-use-cases#customize-keybinds]]
+- [[CLI-only opener|https://github.com/jarun/nnn/wiki/Advanced-use-cases#cli-only-opener]]
 - [[Configure as default FM|https://github.com/jarun/nnn/wiki/Advanced-use-cases#configure-as-default-fm]]
 - [[Show cp mv progress|https://github.com/jarun/nnn/wiki/Advanced-use-cases#show-cp-mv-progress]]
 - [[Control nnn's active dir|https://github.com/jarun/nnn/wiki/Advanced-use-cases#control-nnns-active-dir]]
