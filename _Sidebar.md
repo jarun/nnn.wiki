@@ -48,7 +48,7 @@ Advanced:
 - [[Show cp mv progress|https://github.com/jarun/nnn/wiki/Advanced-use-cases#show-cp-mv-progress]]
 - [[Control nnn's active dir|https://github.com/jarun/nnn/wiki/Advanced-use-cases#control-nnns-active-dir]]
 - [[Copy to Termux clipboard|https://github.com/jarun/nnn/wiki/Advanced-use-cases#copy-to-termux-clipboard]]
-- [[Pager improvements|https://github.com/jarun/nnn/wiki/Advanced-use-cases#pager-as-opener]]
+- [[Pager as opener|https://github.com/jarun/nnn/wiki/Advanced-use-cases#pager-as-opener]]
 - [[Remote transfers with lftp|https://github.com/jarun/nnn/wiki/Advanced-use-cases#remote-transfers-with-lftp]]
 
 Troubleshooting:
