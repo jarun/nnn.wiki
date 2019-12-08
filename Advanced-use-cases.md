@@ -146,7 +146,7 @@ You can control `nnn`'s active directory from a plugin. Find the instructions [h
 
       export NNN_COPIER="/path/to/copier"
 
-## Pager as launcher
+## Pager as opener
 
 **Note: This is severe abuse of your pager, but it makes your life richer.**
 
