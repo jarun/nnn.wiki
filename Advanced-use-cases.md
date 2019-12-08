@@ -13,6 +13,8 @@ While it's easy to compile because of few library dependencies, customizing shor
 If you have a custom opener (like [`nplay`](https://github.com/jarun/nnn/blob/master/plugins/nplay)) that invokes only CLI utilities, you can indicate the same to `nnn`:
 
     export NNN_OPENER=/absolute/path/to/opener
+    # Otherwise, if opener is in $PATH
+    # export NNN_OPENER=nplay
     nnn -c
 
 ## Configure as default FM
