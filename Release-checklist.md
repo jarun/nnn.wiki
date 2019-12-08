@@ -7,4 +7,4 @@
 7. Review list of auto-generated packages
 8. Update `CHANGELOG`
 9. Create signed tag and push to GitHub
-10. Create a GitHub release and populate the release notes section with what went into `CHANGELOG` earlier
+10. Create a GitHub release and populate the release notes from `CHANGELOG`
