@@ -8,6 +8,13 @@ While it's easy to compile because of few library dependencies, customizing shor
 
 **Note:** There's one alternative keybind with the CONTROL (`^`) modifier for many operations. Those are for users who prefer to run `nnn` in the _navigate-as-you-type_ mode.
 
+## CLI-only opener
+
+If you have a custom opener (like [`nplay`](https://github.com/jarun/nnn/tree/master/misc/nplay)) that invokes only CLI utilities, you can indicate the same to `nnn`:
+
+    export NNN_OPENER=/pat/to/opener
+    nnn -c
+
 ## Configure as default FM
 
 It's possible to configure `nnn` as your default file manager and set a keybind to launch it. The procedure is tested on the XFCE4 desktop.
