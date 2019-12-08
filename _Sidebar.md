@@ -22,7 +22,7 @@ How to:
 - [[Preview image, video|https://github.com/jarun/nnn/wiki/Basic-use-cases#preview-image-video]]
 - [[Browse, rename images|https://github.com/jarun/nnn/wiki/Basic-use-cases#browse-rename-images]]
 - [[Read pdf as text|https://github.com/jarun/nnn/wiki/Basic-use-cases#read-pdf-as-text]]
-- [[Text files in new window|https://github.com/jarun/nnn/wiki/Basic-use-cases#text-files-in-new-window]]
+- [[Text files in new tab/window|https://github.com/jarun/nnn/wiki/Basic-use-cases#text-file-in-new-tabwindow]]
 - [[Run commands|https://github.com/jarun/nnn/wiki/Basic-use-cases#run-commands]]
 - [[Launch applications|https://github.com/jarun/nnn/wiki/Basic-use-cases#launch-applications]]
 - [[Open as root|https://github.com/jarun/nnn/wiki/Basic-use-cases#open-as-root]]
