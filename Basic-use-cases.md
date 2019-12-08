@@ -118,9 +118,13 @@ There are several ways to run commands from `nnn`:
 
 ## Launch applications
 
-GUI applications can be launched using a drop-down menu if you have [`nlaunch`](https://github.com/jarun/nnn/tree/master/misc/nlaunch) in your `$PATH`.
+GUI applications can be launched using a drop-down menu using plugin `launch`. `nnn` picks it up from the plugin location. If `launch` is not found, `nnn` shows a regular prompt for the application executable name.
 
-If you are not using `nlaunch`, applications can be launched from the prompt. Use `&` to launch GUI applications in the background so you can continue using `nnn`.
+To configure `launch` as an independent app launcher add a keybind to open launch in a terminal e.g.,
+
+    xfce4-terminal -e "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/plugins/launch
+
+GUI applications can also be launched from the prompt. Use `&` to launch in background so `nnn` isn't blocked.
 
 **Note:** You can also launch an instance of your favorite terminal in the current directory (_**open terminal here...**_) this way.
 
