@@ -10,11 +10,11 @@ While it's easy to compile because of few library dependencies, customizing shor
 
 ## CLI-only opener
 
-If you have a custom opener (like [`nplay`](https://github.com/jarun/nnn/blob/master/plugins/nplay)) that invokes only CLI utilities, you can indicate the same to `nnn`:
+If you have a custom opener (like [`nuke`](https://github.com/jarun/nnn/blob/master/plugins/nuke)) that invokes only CLI utilities, you can indicate the same to `nnn`:
 
-    export NNN_OPENER=/absolute/path/to/opener
-    # Otherwise, if opener is in $PATH
-    # export NNN_OPENER=nplay
+    export NNN_OPENER=/absolute/path/to/nuke
+    # Otherwise, if nuke is in $PATH
+    # export NNN_OPENER=nuke
     nnn -c
 
 ## Configure as default FM
