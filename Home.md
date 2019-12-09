@@ -71,7 +71,7 @@ Filters support regexes (default) to instantly (search-as-you-type) list the mat
 
 Common use cases:
 - to list all matches starting with the filter expression, start with a `^` (caret)
-- type `\.mkv` to list all MKV files
+- type `^.*\.mkv` to list all MKV files
 - use `.*` to match any character (_sort of_ fuzzy search)
 
 There is a program option to filter entries by substring match instead of regex.
