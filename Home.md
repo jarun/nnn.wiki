@@ -140,7 +140,7 @@ The filter prompt interprets the following keys specially:
 | <kbd>?</kbd> | Show help and config screen _(if filter is empty)_ |
 | <kbd>=</kbd> | Launch an application _(if filter is empty)_ |
 | <kbd>\\</kbd> | Command prompt _(if filter is empty)_ |
-| <kbd>:</kbd> <kbd>;</kbd> | Run a plugin by its key _(if filter is empty)_ |
+| <kbd>;</kbd> | Run a plugin by its key _(if filter is empty)_ |
 
 ## File size
 
