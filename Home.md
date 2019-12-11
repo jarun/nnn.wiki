@@ -139,7 +139,6 @@ The filter prompt interprets the following keys specially:
 | <kbd>Esc</kbd> | Exit filter prompt, but don't redraw |
 | <kbd>?</kbd> | Show help and config screen _(if filter is empty)_ |
 | <kbd>=</kbd> | Launch an application _(if filter is empty)_ |
-| <kbd>\\</kbd> | Command prompt _(if filter is empty)_ |
 | <kbd>;</kbd> | Run a plugin by its key _(if filter is empty)_ |
 
 ## File size
