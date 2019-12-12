@@ -252,11 +252,7 @@ This together with [cd on quit](#configure-cd-on-quit) becomes a powerful combin
 
 #### to clipboard
 
-Along with default copy, `nnn` can pipe the absolute path of the current file or multiple files to a copier script. For example, you can use `xsel` on Linux or `pbcopy` on macOS. There's a sample [`copier`](https://github.com/jarun/nnn/blob/master/misc/clipboard-copier/copier) you can edit for your OS.
-
-To inform `nnn` of the executable copier script location:
-
-    export NNN_COPIER="/absolute/path/to/copier"
+Use the relevant program option to copy selection to the system clipboard.
 
 #### grab selection manually
 
