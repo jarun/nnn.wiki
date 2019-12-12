@@ -104,7 +104,7 @@ The selection can now be listed, edited, copied, moved, removed, archived or lin
 - navigate to a target directory
 - use <kbd>P</kbd> (cp) or <kbd>V</kbd> (mv) to copy or move the selected files
 
-Absolute paths of the selected files are copied to `.selection` in the config directory when an operation is run on the current selection. The path is shown in the help and configuration screen. If `$NNN_COPIER` is set the file paths are also copied to the system clipboard.
+Absolute paths of the selected files are copied to `.selection` in the config directory when an operation is run on the current selection. The path is shown in the help and configuration screen.
 
 To flush the selection without running any operation use the _edit, flush selection_ key. The list is flushed even if unchanged. Use this key to remove a file from selection after you navigate away from its directory. Flushing doesn't end the selection mode. You can add more files to the selection and edit/flush the list again.
 
