@@ -92,10 +92,10 @@ To start in _nav-as-you-type_ mode, run `nnn -i` or start `nnn` and press any of
 
 ## Selection
 
-There are 3 groups of shortcuts to add files to selection:
+There are 3 groups of keybinds to add files to selection:
 
 - hovered file selection toggle (deselects if `+` is visible before the entry, else adds to selection)
-- add a range of files to selection
+- add a range of files to selection (repeat the range key on the same entry twice to clear selection completely) 
 - add all files in the current directory to selection
 
 The selection can now be listed, edited, copied, moved, removed, archived or linked. Example workflow to copy or move some files:
@@ -104,11 +104,9 @@ The selection can now be listed, edited, copied, moved, removed, archived or lin
 - navigate to a target directory
 - use <kbd>P</kbd> (cp) or <kbd>V</kbd> (mv) to copy or move the selected files
 
-Absolute paths of the selected files are copied to `.selection` in the config directory when an operation is run on the current selection. The path is shown in the help and configuration screen.
+Absolute paths of the selected files are copied to `.selection` file in `nnn` the config directory.
 
-To flush the selection without running any operation use the _edit, flush selection_ key. The list is flushed even if unchanged. Use this key to remove a file from selection after you navigate away from its directory. Flushing doesn't end the selection mode. You can add more files to the selection and edit/flush the list again.
-
-Repeat range selection on the same entry twice to clear selection completely.
+To edit the selection use the _edit selection_ key. Use this key to remove a file from selection after you navigate away from its directory. Editing doesn't end the selection mode. You can add more files to the selection and edit the list again.
 
 **Notes:**
 
