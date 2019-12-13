@@ -98,13 +98,13 @@ There are 3 groups of keybinds to add files to selection:
 - add a range of files to selection (repeat the range key on the same entry twice to clear selection completely) 
 - add all files in the current directory to selection
 
-The selection can now be listed, edited, copied, moved, removed, archived or linked. Example workflow to copy or move some files:
+A selection can be listed, edited, copied, moved, removed, archived or linked. Example workflow to copy or move some files:
 
 - add files from source dirs (you can select files from multiple dirs in `nnn`) to selection
 - navigate to a target directory
 - use <kbd>P</kbd> (cp) or <kbd>V</kbd> (mv) to copy or move the selected files
 
-Absolute paths of the selected files are copied to `.selection` file in `nnn` the config directory.
+Absolute paths of the selected files are copied to `.selection` file in the config directory.
 
 To edit the selection use the _edit selection_ key. Use this key to remove a file from selection after you navigate away from its directory. Editing doesn't end the selection mode. You can add more files to the selection and edit the list again.
 
