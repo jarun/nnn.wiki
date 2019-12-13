@@ -95,7 +95,7 @@ xfce4-terminal --tab -e "vim '$*'"
 
 Make `ewrap` executable and drop it somewhere in your `$PATH`.
 
-Set `$VISUAL` (or `$EDITOR` if you don't have `$VISUAL) to `ewrap`:
+Set `$VISUAL` (or `$EDITOR` if you don't have `$VISUAL`) to `ewrap`:
 
     export VISUAL=ewrap
 
