@@ -250,9 +250,9 @@ This together with [cd on quit](#configure-cd-on-quit) becomes a powerful combin
 
 ## Copy paths in selection
 
-#### to clipboard
+#### to system clipboard
 
-Use the relevant program option to copy selection to the system clipboard.
+Use the program option `-x` to copy selection to the system clipboard. You must have plugins installed.
 
 #### grab selection manually
 
