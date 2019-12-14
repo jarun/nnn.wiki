@@ -15,7 +15,7 @@ There is no config file. Associated files are stored under
 | `NNN_CONTEXT_COLORS='1234'` | context colors [default: '4444' (blue)] |
 | `NNN_SSHFS_OPTS='sshfs -o reconnect,idmap=user'` | custom SSHFS cmd |
 | `NNN_RCLONE_OPTS='rclone mount --read-only'` | custom rclone cmd |
-| `NNN_IDLE_TIMEOUT=300` | idle secs to lock terminal [default: off] |
+| `NNN_IDLE_TIMEOUT=300` | idle secs to lock term [default: off] |
 | `NNN_TRASH=1` | use desktop Trash [default: delete] |
 
 #### Cmdline options
