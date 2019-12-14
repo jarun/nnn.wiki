@@ -8,7 +8,7 @@ There is no config file. Associated files are stored under
 
 | Example `export` | Description |
 | --- | --- |
-| `NNN_OPENER=nuke` | custom file opener (see plugin `nuke`) |
+| `NNN_OPENER=nuke` | custom opener (see plugin `nuke`) |
 | `NNN_BMS='d:~/Documents;D:~/Docs archive/'` | key-bookmark pairs [max 10] |
 | `NNN_PLUG='o:fzopen;m:nmount;x:_chmod +x $nnn'` | key-plugin (or cmd) pairs [max 15] |
 | `NNN_USE_EDITOR=1` | text in `$VISUAL` (else `$EDITOR`, vi) |
