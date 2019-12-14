@@ -67,14 +67,12 @@ All the session files are located in the `${XDG_CONFIG_HOME:-$HOME/.config}/nnn/
 
 ## Filters
 
-Filters support regexes (default) to instantly (search-as-you-type) list the matching entries in the current directory.
+Filters are substrings to find matching entries in the current directory instantly (search-as-you-type). There is a program option to use regex filters.
 
-Common use cases:
+Common regex use cases:
 - to list all matches starting with the filter expression, start with a `^` (caret)
 - type `\.mkv` to list all MKV files
 - use `.*` to match any character (_sort of_ fuzzy search)
-
-There is a program option to filter entries by substring match instead of regex.
 
 There is a program option to execute the current filter as a command when <kbd>^P</kbd> is pressed.
 
