@@ -15,6 +15,13 @@ Concepts:
 - [[File indicators|https://github.com/jarun/nnn/wiki#file-indicators]]
 - [[Status bar symbols|https://github.com/jarun/nnn/wiki#status-bar-symbols]]
 
+Usage:
+- [[Configuration|https://github.com/jarun/nnn/wiki/Usage#configuration]]
+- [[Command-line options|https://github.com/jarun/nnn/wiki/Usage#command-line-options]]
+- [[Keyboard and mouse|https://github.com/jarun/nnn/wiki/Usage#keyboard-and-mouse]]
+- [[Lead key|https://github.com/jarun/nnn/wiki/Usage#lead-key]]
+- [[Help|https://github.com/jarun/nnn/wiki/Usage#help]]
+
 How to:
 - [[Add bookmarks|https://github.com/jarun/nnn/wiki/Basic-use-cases#add-bookmarks]]
 - [[Configure cd on quit|https://github.com/jarun/nnn/wiki/Basic-use-cases#configure-cd-on-quit]]
