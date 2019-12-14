@@ -74,8 +74,6 @@ Common regex use cases:
 - type `\.mkv` to list all MKV files
 - use `.*` to match any character (_sort of_ fuzzy search)
 
-There is a program option to execute the current filter as a command when <kbd>^P</kbd> is pressed.
-
 ## Navigate-as-you-type
 
 In this mode directories are opened in filter mode, allowing continuous navigation. Works best with the **arrow keys**.
@@ -85,8 +83,6 @@ When there's a unique match and it's a directory, `nnn` auto selects the directo
 This mode takes navigation to the next level when short, unique keypress sequences are possible. For example, to reach `nnn` development directory (located at `~/GitHub/nnn`) from my `$HOME` (which is the default directory the terminal starts in), I use the sequence <kbd>g</kbd><kbd>n</kbd>.
 
 To start in _nav-as-you-type_ mode, run `nnn -i` or start `nnn` and press any of the _nav-as-you-type_ toggle keys. Use one of the same keys once again to disable this mode.
-
-**Note:** <kbd>/</kbd> acts as an additional Lead key when filter is on.
 
 ## Selection
 
@@ -129,7 +125,6 @@ The filter prompt interprets the following keys specially:
 
 | Key | Function |
 |:---:| --- |
-| <kbd>^P</kbd> | Run filter as command (if the relevant program option is used)<br>otherwise, shows the built-in prompt |
 | <kbd>^char</kbd> | Usual keybind functionality |
 | <kbd>Esc</kbd> | Exit filter prompt, but don't redraw |
 | <kbd>?</kbd> | Show help and config screen _(if filter is empty)_ |
