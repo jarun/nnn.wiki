@@ -42,6 +42,7 @@ optional args:
  -n      version sort
  -o      open files on Enter
  -p file selection file [stdout if '-']
+ -Q      no quit confirmation
  -r      use advcpmv patched cp, mv
  -R      disable rollover at edges
  -S      du mode
