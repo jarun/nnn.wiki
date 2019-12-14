@@ -129,7 +129,6 @@ The filter prompt interprets the following keys specially:
 
 | Key | Function |
 |:---:| --- |
-| <kbd>/</kbd> | Additional Lead key |
 | <kbd>^P</kbd> | Run filter as command (if the relevant program option is used)<br>otherwise, shows the built-in prompt |
 | <kbd>^char</kbd> | Usual keybind functionality |
 | <kbd>Esc</kbd> | Exit filter prompt, but don't redraw |
