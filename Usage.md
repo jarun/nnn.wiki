@@ -1,6 +1,8 @@
 #### Configuration
 
-There is no config file. Associated files are stored under `${XDG_CONFIG_HOME:-$HOME/.config}/nnn/`.
+There is no config file. Associated files are stored under
+
+`${XDG_CONFIG_HOME:-$HOME/.config}/nnn/`.
 
 `nnn` supports a few optional (set if you need) environment variables.
 
@@ -9,7 +11,7 @@ There is no config file. Associated files are stored under `${XDG_CONFIG_HOME:-$
 | `NNN_OPENER=nuke` | custom file opener (see plugin `nuke`) |
 | `NNN_BMS='d:~/Documents;D:~/Docs archive/'` | key-bookmark pairs [max 10] |
 | `NNN_PLUG='o:fzopen;m:nmount;x:_chmod +x $nnn'` | key-plugin (or cmd) pairs [max 15] |
-| `NNN_USE_EDITOR=1` | text in `$VISUAL` (else `$EDITOR`, fallback vi) |
+| `NNN_USE_EDITOR=1` | text in `$VISUAL` (fallback: `$EDITOR`, vi) |
 | `NNN_CONTEXT_COLORS='1234'` | per-context color [default: '4444' (all blue)] |
 | `NNN_SSHFS_OPTS='sshfs -o reconnect,idmap=user'` | custom SSHFS cmd |
 | `NNN_RCLONE_OPTS='rclone mount --read-only'` | custom rclone cmd |
