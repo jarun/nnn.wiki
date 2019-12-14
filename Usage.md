@@ -18,7 +18,7 @@ There is no config file. Associated files are stored under
 | `NNN_IDLE_TIMEOUT=300` | idle secs to lock term [default: off] |
 | `NNN_TRASH=1` | use desktop Trash [default: delete] |
 
-## Cmdline options
+## Command-line options
 
 ```
 usage: nnn [OPTIONS] [PATH]
