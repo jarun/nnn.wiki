@@ -1,4 +1,4 @@
-#### Configuration
+## Configuration
 
 There is no config file. Associated files are stored under
 
@@ -18,7 +18,7 @@ There is no config file. Associated files are stored under
 | `NNN_IDLE_TIMEOUT=300` | idle secs to lock term [default: off] |
 | `NNN_TRASH=1` | use desktop Trash [default: delete] |
 
-#### Cmdline options
+## Cmdline options
 
 ```
 usage: nnn [OPTIONS] [PATH]
@@ -52,7 +52,7 @@ optional args:
  -h      show help
 ```
 
-#### Keyboard and mouse
+## Keyboard and mouse
 
 The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see the keybinds in your installed version.
 
@@ -104,7 +104,7 @@ Notes:
 | Left single | Select context or entry |
 | Left double | Select context or open entry |
 
-#### Lead key
+## Lead key
 
 The Lead/Leader key provides a powerful multi-functional navigation mechanism. It is case-sensitive and understands contexts, bookmarks and location shortcuts.
 
@@ -116,8 +116,7 @@ The Lead/Leader key provides a powerful multi-functional navigation mechanism. I
 | <kbd>.</kbd> | Toggle show hidden files |
 
 When the filter is on, <kbd>/</kbd> works as an additional Lead key.
-
-#### Help
+## Help
 
     $ nnn -h
     $ man nnn
