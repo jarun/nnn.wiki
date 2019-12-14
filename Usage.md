@@ -35,7 +35,6 @@ optional args:
  -d      detail mode
  -e name load session by name
  -E      use EDITOR for undetached edits
- -f      run filter as cmd on prompt key
  -g      regex filters [default: string]
  -H      show hidden files
  -i      nav-as-you-type mode
@@ -88,7 +87,7 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
             C  Execute file   i ^V  Pick plugin
             s  Manage session    =  Launch app
             c  Connect remote    u  Unmount
-         ] ^P  Prompt/run cmd    L  Lock
+         ] ^P  Prompt            L  Lock
 ```
 
 Notes:
