@@ -2,7 +2,7 @@
 
 There is no config file. Associated files are stored under
 
-`${XDG_CONFIG_HOME:-$HOME/.config}/nnn/`.
+    ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/
 
 `nnn` supports a few optional (set if you need) environment variables.
 
