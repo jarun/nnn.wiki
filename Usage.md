@@ -44,9 +44,9 @@ optional args:
  -p file selection file [stdout if '-']
  -Q      no quit confirmation
  -r      use advcpmv patched cp, mv
- -R      disable rollover at edges
+ -R      no rollover at edges
  -S      du mode
- -t      disable dir auto-select
+ -t      no dir auto-select
  -v      show version
  -x      notis, sel to system clipboard
  -h      show help
