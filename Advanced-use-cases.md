@@ -39,7 +39,7 @@ stty start undef
 stty stop undef
 
 # Start nnn with your preferred options
-nnn -is "$@"
+nnn -i "$@"
 ```
 
 Make the script executable with `chmod +x nwrap` and drop `nwrap` in your `PATH`.
