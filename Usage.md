@@ -64,11 +64,11 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
          g ^A  Top           Ret Right l  Open
          G ^E  Bottom                  '  First file
             b  Pin CWD                ^B  Go to pinned dir
-        c, ^/  Lead key          N LeadN  Context N
+         , ^/  Lead key          N LeadN  Context N
       (Sh)Tab  Cycle context           d  Detail view toggle
             /  Filter             Ins ^N  Nav-as-you-type toggle
           Esc  Exit prompt         ^L F5  Redraw/clear prompt
-            .  Show/hide dots          ?  Help, conf
+            .  Hidden toggle           ?  Help, conf
          Q ^Q  Quit                    q  Quit context
            ^G  QuitCD 
  FILES
