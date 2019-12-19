@@ -68,7 +68,7 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
       (Sh)Tab  Cycle context           d  Detail view toggle
             /  Filter             Ins ^N  Nav-as-you-type toggle
           Esc  Exit prompt         ^L F5  Redraw/clear prompt
-            .  Hidden toggle           ?  Help, conf
+            .  Toggle hidden           ?  Help, conf
          Q ^Q  Quit                    q  Quit context
            ^G  QuitCD 
  FILES
