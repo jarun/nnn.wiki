@@ -90,7 +90,7 @@ Set up a script (say `ewrap`) to open the editor in a new `xfce4-terminal` tab (
 #!/usr/bin/env sh
 
 # Remove option --tab for new window
-xfce4-terminal --tab -e "vim '$*'"
+xfce4-terminal --tab -e "vim \"$*\""
 ```
 
 Make `ewrap` executable and drop it somewhere in your `$PATH`.
