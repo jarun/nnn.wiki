@@ -33,7 +33,6 @@ optional args:
  -b key  open bookmark key
  -c      cli-only opener
  -d      detail mode
- -e name load session by name
  -E      use EDITOR for undetached edits
  -g      regex filters [default: string]
  -H      show hidden files
@@ -45,6 +44,7 @@ optional args:
  -Q      no quit confirmation
  -r      use advcpmv patched cp, mv
  -R      no rollover at edges
+ -s name load session by name
  -S      du mode
  -t      no dir auto-select
  -v      show version
