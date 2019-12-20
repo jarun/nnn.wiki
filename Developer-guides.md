@@ -112,11 +112,11 @@ The following procedure is tested on Ubuntu 16.04 amd64 for the **`norl`** targe
 1. Install the GPM development library.
 
        sudo apt install libgpm-dev
-2. Change the Makefile target `norl` to enable static compilation.
+2. Change the Makefile target `$(BIN)` to enable static compilation.
 
-       $(CC) -DNORL $(CPPFLAGS) $(CFLAGS) $(LDFLAGS) -o $(BIN) $^ $(LDLIBS)
+       $(CC) $(CPPFLAGS) $(CFLAGS) $(LDFLAGS) -o $@ $< $(LDLIBS)
        to
-       $(CC) -DNORL $(CPPFLAGS) $(CFLAGS) $(LDFLAGS) -o $(BIN) -static $^ $(LDLIBS) -lgpm
+       $(CC) -DNORL $(CPPFLAGS) $(CFLAGS) $(LDFLAGS) -o $@ -static $< $(LDLIBS) -lgpm
 3. Compile the package.
 
        make O_NORL=1 strip
