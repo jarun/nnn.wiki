@@ -71,6 +71,7 @@ Stats, info:
 
 Developer:
 - [[Design considerations|Design considerations]]
+- [[Verify sources|https://github.com/jarun/nnn/wiki/Developer-guides#verify-sources]]
 - [[Compile for Pi|https://github.com/jarun/nnn/wiki/Developer-guides#compile-for-pi]]
 - [[Compile on Cygwin|https://github.com/jarun/nnn/wiki/Developer-guides#compile-on-cygwin]]
 - [[Compile out locale|https://github.com/jarun/nnn/wiki/Developer-guides#compile-out-locale]]
