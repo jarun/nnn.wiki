@@ -14,7 +14,7 @@ If opted, `nnn` writes the last working directory to
 
     ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.lastd
 
-Post v2.7, by default `nnn` will cd on quit if the environment variable `NNN_TMPFILE` is set. To cd on quit only when <kbd>^G</kbd> is pressed (and return to start directory using other quit options), do not export `NNN_TMPFILE` in the rc file, just set it.
+Post v2.7, by default `nnn` will cd on quit if the environment variable `NNN_TMPFILE` is set. To cd on quit only when <kbd>^G</kbd> is pressed (and return to start directory using other quit options), do not export `NNN_TMPFILE` in the rc file, use it as a local variable.
 
 **Note:** The extra key <kbd>^G</kbd> to _cd on quit_ is to avoid writing to a file every time `nnn` quits. This also gives the user the flexibility to choose which directory (s)he wants to land into after starting `nnn` rather than having it decided beforehand.
 
