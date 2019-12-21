@@ -1,3 +1,15 @@
+## Verify sources
+
+The sources tarball is signed with PGP key, which you can verify as following:
+
+```
+$ gpg --verify nnn-<VERSION>.tar.gz.sig nnn-<VERSION>.tar.gz
+gpg: Signature made ...
+gpg:                using RSA key BBAD0B2F3093A7C3377A8F6BA75979F35C080412
+gpg: Good signature from "Arun Prakash Jana <...>"
+Primary key fingerprint: BBAD 0B2F 3093 A7C3 377A  8F6B A759 79F3 5C08 0412
+```
+
 ## Compile for Pi
 
 `nnn` v2.2-1 package has been tested in **native armhf device - Cortex A15 (kernel 4.14.44)** and **qemu armhf environment (kernel 4.18.6).**
