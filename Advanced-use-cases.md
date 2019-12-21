@@ -34,6 +34,9 @@ export NNN_BMS="D:~/Downloads;v:~/Videos"
 export NNN_CONTEXT_COLORS="5236"
 alias nsel="cat ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection | tr '\0' '\n'"
 
+# To use a CLI opener, specify the `-c` option to `nnn`
+# export NNN_OPENER="${XDG_CONFIG_HOME:-$HOME/.config}/nnn/plugins/nuke"
+
 # Unmask ^Q (if required, see `stty -a`) to Quit nnn
 stty start undef
 stty stop undef
