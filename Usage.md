@@ -1,3 +1,7 @@
+    user1: How it compares to Midnight Commander ?
+    user2: It works in daylight too.
+             - from a reddit conversation
+
 ## Configuration
 
 There is no config file. Associated files are stored under
