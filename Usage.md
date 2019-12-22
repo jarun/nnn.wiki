@@ -1,7 +1,3 @@
-    user1: How it compares to Midnight Commander ?
-    user2: It works in daylight too.
-             - from a reddit conversation
-
 ## Configuration
 
 There is no config file. Associated files are stored under
@@ -126,3 +122,7 @@ The Lead/Leader key provides a powerful multi-functional navigation mechanism. I
     $ nnn -h
     $ man nnn
 To lookup keyboard shortcuts at runtime, press <kbd>?</kbd>.
+
+    user1: How it compares to Midnight Commander ?
+    user2: It works in daylight too.
+             - from a reddit conversation
