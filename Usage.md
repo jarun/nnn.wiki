@@ -106,17 +106,6 @@ Notes:
 | Left single | Select context or entry |
 | Left double | Select context or open entry |
 
-## Lead key
-
-The Lead/Leader key provides a powerful multi-functional navigation mechanism. It is case-sensitive and understands contexts, bookmarks and location shortcuts.
-
-| Follower key | Function |
-|:---:| --- |
-| <kbd>1-4</kbd> | Go to/create selected context |
-| key | Go to bookmarked location |
-| <kbd>~</kbd> <kbd>`</kbd> <kbd>@</kbd> <kbd>-</kbd> | Visit HOME, `/`, start, last visited dir |
-| <kbd>.</kbd> | Toggle show hidden files |
-
 ## Help
 
     $ nnn -h
