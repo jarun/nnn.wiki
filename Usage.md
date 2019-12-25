@@ -86,7 +86,7 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
             z  Size                    t  Time
             E  Extension 
  MISC
-         ! ^]  Shell                 ; x  Plugin key
+         ! ^]  Shell                 ; x  Run plugin
             C  Execute file         i ^V  Pick plugin
             s  Manage session          =  Launch app
             c  Connect remote          u  Unmount
