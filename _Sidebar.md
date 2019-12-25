@@ -19,6 +19,7 @@ Usage:
 - [[Configuration|https://github.com/jarun/nnn/wiki/Usage#configuration]]
 - [[Command-line options|https://github.com/jarun/nnn/wiki/Usage#command-line-options]]
 - [[Keyboard and mouse|https://github.com/jarun/nnn/wiki/Usage#keyboard-and-mouse]]
+- [[Lead key|https://github.com/jarun/nnn/wiki/Usage#lead-key]]
 - [[Help|https://github.com/jarun/nnn/wiki/Usage#help]]
 
 How to:
