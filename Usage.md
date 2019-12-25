@@ -62,14 +62,15 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
        Down j  Down              PgDn ^D  Scroll down
        Left h  Parent            ~ ` @ -  HOME, /, start, last
          g ^A  Top           Ret Right l  Open
-         G ^E  End                     '  First file
-            ,  Pin CWD                 .  Toggle hidden
-         b ^B  Go to bookmark          d  Detail view toggle
-      (Sh)Tab  Cycle context           N  Context N
-            /  Filter              ^/ ^N  Nav-as-you-type toggle
+         G ^E  Bottom                  '  First file
+            b  Pin CWD                ^B  Go to pinned dir
+         , ^/  Lead key          N LeadN  Context N
+      (Sh)Tab  Cycle context           d  Detail view toggle
+            /  Filter             Ins ^N  Nav-as-you-type toggle
           Esc  Exit prompt         ^L F5  Redraw/clear prompt
-           ^G  QuitCD                  ?  Help, conf
+            .  Toggle hidden           ?  Help, conf
          Q ^Q  Quit                    q  Quit context
+           ^G  QuitCD 
  FILES
            ^O  Open with...            n  Create new/link
             D  File details        ^R F2  Rename/duplicate
@@ -85,7 +86,7 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
             z  Size                    t  Time
             E  Extension 
  MISC
-         ! ^]  Shell                 ; x  Run plugin
+         ! ^]  Shell                 ; x  Plugin key
             C  Execute file         i ^V  Pick plugin
             s  Manage session          =  Launch app
             c  Connect remote          u  Unmount
