@@ -40,7 +40,7 @@ In addition, the plugin `imgsxiv` (opens its own window) is particularly useful 
 
 The following procedure uses `imgsxiv` plugin and `dmenu` (`zenity` can replace `dmenu`).
 
-Add the `sxiv` key-handler with the following content script at `~/.config/sxiv/exec/key-handler`:
+Save `sxiv` key-handler `~/.config/sxiv/exec/key-handler` with the following content:
 
 ```
 #!/usr/bin/env sh
