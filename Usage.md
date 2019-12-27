@@ -116,6 +116,7 @@ The Lead/Leader key provides a powerful multi-functional navigation mechanism. I
 | key | Go to bookmarked location |
 | <kbd>~</kbd> <kbd>`</kbd> <kbd>@</kbd> <kbd>-</kbd> | Visit HOME, `/`, start, last visited dir |
 | <kbd>.</kbd> | Toggle show hidden files |
+| <kbd>'</kbd> | Jump to first file in dir |
 
 ## Help
 
