@@ -158,5 +158,6 @@ The minimum file size unit is byte (B). The rest are K, M, G, T, P, E, Z, Y (pow
 | `A` | access time sorted |
 | `Z` | size sorted |
 | `E` | file extension sorted |
+| `V` | version sorted |
 | `du` | disk usage |
 | `au` | apparent disk usage |
