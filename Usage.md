@@ -82,9 +82,9 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
             f  Archive              o ^F  Archive ops
             e  Edit in EDITOR          p  Open in PAGER
  ORDER TOGGLES
-            A  Apparent du             S  Disk usage
+            S  Disk usage              A  Apparent du
             z  Size                    t  Time
-            E  Extension               v  Version
+            v  version                 E  Extension
  MISC
          ! ^]  Shell                 ; x  Plugin key
             C  Execute file         i ^V  Pick plugin
