@@ -46,8 +46,8 @@ optional args:
  -s name load session by name
  -S      du mode
  -t      no dir auto-select
- -v      show version
- -V      version sort
+ -v      version sort
+ -V      show version
  -x      notis, sel to system clipboard
  -h      show help
 ```
@@ -73,8 +73,8 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
  FILES
            ^O  Open with...            n  Create new/link
             D  File details            d  Detail view toggle
-            a  Sel all             ^R F2  Rename/duplicate
-     Space ^J  Sel toggle              r  Batch rename
+            r  Batch rename        ^R F2  Rename/duplicate
+     Space ^J  Sel toggle              a  Sel all
          m ^K  Sel range, clear        M  List sel
             P  Copy sel here           K  Edit sel
             V  Move sel here           w  Copy/move sel as
@@ -82,9 +82,9 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
             f  Archive              o ^F  Archive ops
             e  Edit in EDITOR          p  Open in PAGER
  ORDER TOGGLES
-            A  Apparent du             S  du
+            A  Apparent du             S  Disk usage
             z  Size                    t  Time
-            E  Extension 
+            E  Extension               v  Version
  MISC
          ! ^]  Shell                 ; x  Plugin key
             C  Execute file         i ^V  Pick plugin
