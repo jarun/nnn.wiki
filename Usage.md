@@ -59,22 +59,22 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
 ```
  NAVIGATION
          Up k  Up                PgUp ^U  Scroll up
-       Down j  Down              PgDn ^D  Scroll down
-       Left h  Parent            ~ ` @ -  HOME, /, start, last
-         g ^A  Top           Ret Right l  Open
-         G ^E  End                     .  Toggle hidden
-            b  Pin CWD                ^B  Go to pinned dir
-         , ^/  Lead key                d  Detail view toggle
+         Dn j  Down              PgDn ^D  Scroll down
+         <- h  Parent            ~ ` @ -  HOME, /, start, last
+     Ret -> l  Open                    '  First file
+         g ^A  Top                     .  Toggle hidden
+         G ^E  End                     b  Pin CWD
+         , ^/  Lead key               ^B  Visit pinned
       N LeadN  Context N         (Sh)Tab  Cycle context
             /  Filter             Ins ^N  Nav-as-you-type toggle
           Esc  Exit prompt         ^L F5  Redraw/clear prompt
-            ?  Help, conf              '  First file
+            ?  Help, conf             ^G  QuitCD
          Q ^Q  Quit                    q  Quit context
-           ^G  QuitCD 
  FILES
            ^O  Open with...            n  Create new/link
-            D  File details        ^R F2  Rename/duplicate
-   Space ^J/a  Sel toggle/all          r  Batch rename
+            D  File details            d  Detail view toggle
+            a  Sel all             ^R F2  Rename/duplicate
+     Space ^J  Sel toggle              r  Batch rename
          m ^K  Sel range, clear        M  List sel
             P  Copy sel here           K  Edit sel
             V  Move sel here           w  Copy/move sel as
