@@ -66,7 +66,7 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
          g ^A  Top                     .  Toggle hidden
          G ^E  End                     L  Lock terminal
          b ^/  Bookmark key            ,  Pin CWD
-            N  Context N         (Sh)Tab  Cycle context
+          1-4  Context 1-4       (Sh)Tab  Cycle context
             /  Filter                 ^N  Nav-as-you-type toggle
           Esc  Exit prompt         F5 ^L  Redraw/clear prompt
             ?  Help, conf             ^G  QuitCD
@@ -88,7 +88,7 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
             v  version                 E  Extension
  MISC
          ! ^]  Shell                 ; x  Execute plugin
-         ] ^T  Cmd prompt             ^P  Pick plugin
+            ]  Cmd prompt             ^P  Pick plugin
             s  Manage session          =  Launch app
             c  Connect remote          u  Unmount
 ```
