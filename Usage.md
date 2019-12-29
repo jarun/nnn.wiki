@@ -60,20 +60,20 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
  NAVIGATION
          Up k  Up                PgUp ^U  Scroll up
          Dn j  Down              PgDn ^D  Scroll down
-         <- h  Parent            ~ ` @ -  HOME, /, start, last
-     Ret -> l  Open                    '  First file
+         Lt h  Parent            ~ ` @ -  HOME, /, start, last
+     Ret Rt l  Open                    '  First file
          g ^A  Top                     .  Toggle hidden
-         G ^E  End                     b  Pin CWD
-         , ^/  Lead key               ^B  Visit pinned
-      N LeadN  Context N         (Sh)Tab  Cycle context
-            /  Filter             Ins ^N  Nav-as-you-type toggle
-          Esc  Exit prompt         ^L F5  Redraw/clear prompt
+         G ^E  End                     +  Pin CWD
+         b ^B  Bookmark key            ,  Visit pinned
+            N  Context N         (Sh)Tab  Cycle context
+            /  Filter             Ins ^/  Filter mode toggle
+          Esc  Exit prompt         F5 ^L  Redraw/clear prompt
             ?  Help, conf             ^G  QuitCD
          Q ^Q  Quit                    q  Quit context
  FILES
            ^O  Open with...            n  Create new/link
             D  File details            d  Detail view toggle
-            r  Batch rename        ^R F2  Rename/duplicate
+            r  Batch rename        F2 ^R  Rename/duplicate
      Space ^J  Sel toggle              a  Sel all
          m ^K  Sel range, clear        M  List sel
             P  Copy sel here           K  Edit sel
