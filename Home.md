@@ -84,7 +84,7 @@ To start in _nav-as-you-type_ mode, run `nnn -i` or start `nnn` and press any of
 
 ## Selection
 
-There are 3 groups of keybinds to add files to selection:
+There are 3 groups of keybinds ([listing](https://github.com/jarun/nnn/wiki/Usage#keyboard-and-mouse)) to add files to selection:
 
 - hovered file selection toggle (deselects if `+` is visible before the entry, else adds to selection)
 - add a range of files to selection (repeat the range key on the same entry twice to clear selection completely) 
