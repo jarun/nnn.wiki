@@ -115,7 +115,7 @@ To exit the command prompt, clear the input and press <kbd>Enter</kbd>. When com
 
 The command prompt understands environment variables (like `$PWD`) and aliases (if your shell supports) (how to set one for the [selection list](https://github.com/jarun/nnn/wiki/Basic-use-cases#grab-selection-manually)). To fuzzy-select commands from your shell history at the command prompt and issue them after editing (like [fc](http://manpages.ubuntu.com/manpages/bionic/man1/fc.1posix.html)), copy the plugin `fzhist` (as `h` maybe?) in your `$PATH`.
 
-The special variable `$nnn` denotes the current entry. It is accessible from the command prompt or a spawned shell.
+The special variable `$nnn` denotes the hovered file name. It is accessible from the command prompt or a spawned shell.
 
 All binary questions are confirmed by <kbd>y</kbd> or <kbd>Y</kbd>.
 
