@@ -4,7 +4,7 @@ Set environment variable `NNN_BMS` as a string of `key_char:location` pairs (max
 
     export NNN_BMS='d:~/Documents;u:/home/user/Cam Uploads;D:~/Downloads/'
 
-**Note:** To jump back and forth a specific directory during a session, you can pin the directory and visit it as you need.
+**Note:** To jump back and forth a specific directory during a session, you can pin the directory (key <kbd>,</kbd>). Visit it anytime using the Bookmark key followed by <kbd>,</kbd>. If a directory is pinned, the Bookmark key list `,` as well.
 
 ## Configure cd on quit
 
