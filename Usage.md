@@ -13,7 +13,7 @@ There is no config file. Associated files are stored under
 | `NNN_PLUG='o:fzopen;m:nmount;x:_chmod +x $nnn'` | key-plugin (or cmd) pairs [max 15] |
 | `NNN_USE_EDITOR=1` | text in `$VISUAL` (else `$EDITOR`, vi) |
 | `NNN_CONTEXT_COLORS='1234'` | context colors [default: '4444' (blue)] |
-| `NNN_ARCHIVE="\\.(7z\|bz2\|gz\|tar\|tgz\|zip)$"` | archive regex [default: bzip2, (g)zip, tar]
+| `NNN_ARCHIVE="\\.(7z\|bz2\|gz\|tar\|tgz\|zip)$"` | archive regex [bzip2, (g)zip, tar]
 | `NNN_SSHFS_OPTS='sshfs -o reconnect,idmap=user'` | custom SSHFS cmd |
 | `NNN_RCLONE_OPTS='rclone mount --read-only'` | custom rclone cmd |
 | `NNN_IDLE_TIMEOUT=300` | idle secs to lock term [default: off] |
