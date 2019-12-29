@@ -79,8 +79,8 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
             P  Copy sel here          ^Y  Edit sel
             V  Move sel here          ^V  Copy/move sel as
             X  Delete sel             ^X  Delete entry
-            f  Archive                ^F  Archive ops
             e  Edit in EDITOR          p  Open in PAGER
+            i  Archive
  ORDER TOGGLES
             S  Disk usage              A  Apparent du
             z  Size                    t  Time
