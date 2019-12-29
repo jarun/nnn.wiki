@@ -129,6 +129,7 @@ The filter prompt interprets the following keys specially:
 | <kbd>]</kbd> | Show command prompt _(if filter is empty)_ |
 | <kbd>=</kbd> | Launch an application _(if filter is empty)_ |
 | <kbd>;</kbd> | Run a plugin by its key _(if filter is empty)_ |
+| <kbd>,</kbd> | Pin current directory _(if filter is empty)_ |
 
 ## File size
 
