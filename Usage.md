@@ -63,10 +63,10 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
          Lt h  Parent            ~ ` @ -  HOME, /, start, last
      Ret Rt l  Open                    '  First file
          g ^A  Top                     .  Toggle hidden
-         G ^E  End                     +  Pin CWD
-         b ^B  Bookmark key            ,  Visit pinned
+         G ^E  End                     L  Lock terminal
+         b ^/  Bookmark key            ,  Pin CWD
             N  Context N         (Sh)Tab  Cycle context
-            /  Filter             Ins ^/  Filter mode toggle
+            /  Filter                 ^N  Nav-as-you-type toggle
           Esc  Exit prompt         F5 ^L  Redraw/clear prompt
             ?  Help, conf             ^G  QuitCD
          Q ^Q  Quit                    q  Quit context
@@ -74,23 +74,22 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
            ^O  Open with...            n  Create new/link
             D  File details            d  Detail view toggle
             r  Batch rename        F2 ^R  Rename/duplicate
-     Space ^J  Sel toggle              a  Sel all
-         m ^K  Sel range, clear        M  List sel
-            P  Copy sel here           K  Edit sel
-            V  Move sel here           w  Copy/move sel as
+     Space ^J  (Un)select           m ^K  Select range, clear
+            a  Select all              y  List sel
+            P  Copy sel here          ^Y  Edit sel
+            V  Move sel here          ^V  Copy/move sel as
             X  Delete sel             ^X  Delete entry
-            f  Archive              o ^F  Archive ops
+            f  Archive                ^F  Archive ops
             e  Edit in EDITOR          p  Open in PAGER
  ORDER TOGGLES
             S  Disk usage              A  Apparent du
             z  Size                    t  Time
             v  version                 E  Extension
  MISC
-         ! ^]  Shell                 ; x  Plugin key
-            C  Execute file         i ^V  Pick plugin
+         ! ^]  Shell                 ; x  Execute plugin
+         ] ^T  Cmd prompt             ^P  Pick plugin
             s  Manage session          =  Launch app
             c  Connect remote          u  Unmount
-         ] ^P  Prompt                  L  Lock
 ```
 
 Notes:
