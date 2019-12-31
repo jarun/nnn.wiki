@@ -100,6 +100,11 @@ Absolute paths of the selected files are copied to `.selection` file in the conf
 
 To edit the selection use the _edit selection_ key. Use this key to remove a file from selection after you navigate away from its directory. Editing doesn't end the selection mode. You can add more files to the selection and edit the list again.
 
+**Notes:**
+
+1. To work with a selection, the paths of the selected files are read from the `.selection` file. The file can be directly edited to remove any entries but it's not recommended.
+2. The `.selection` file is shared between multiple instances of `nnn`. The most recent instance writing to the file overwrites the entries from earlier writes.
+
 ### Work with selected files
 
 #### file paths to system clipboard
@@ -139,11 +144,6 @@ so you can easily handle files together (**even at the `nnn` command prompt!**):
 To get the list in a file:
 
     nsel > out.txt
-
-**Notes:**
-
-1. To work with a selection, the paths of the selected files are read from the `.selection` file. The file can be directly edited to remove any entries but it's not recommended.
-2. The `.selection` file is shared between multiple instances of `nnn`. The most recent instance writing to the file overwrites the entries from earlier writes.
 
 ## Prompts
 
