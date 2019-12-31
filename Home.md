@@ -21,7 +21,7 @@ Contexts serve the purpose of exploring multiple directories simultaneously. 4 c
 
 On context creation, the state of the previous context is copied. Each context remembers its last visited directory.
 
-#### Context-specific color
+### Context-specific color
 
 Each context can have its own directory color specified in `NNN_CONTEXT_COLORS`.
 
@@ -36,7 +36,7 @@ Each context can have its own directory color specified in `NNN_CONTEXT_COLORS`.
 | `6` | Cyan |
 | `7` | White |
 
-#### Dual pane
+### Dual pane
 
 Any number of `nnn` instances can be opened simultaneously using a terminal multiplexer. For example, to open 2 instances or a dual pane mode in [`dvtm`](https://github.com/martanne/dvtm), run:
 
@@ -99,6 +99,46 @@ A selection can be listed, edited, copied, moved, removed, archived or linked. E
 Absolute paths of the selected files are copied to `.selection` file in the config directory.
 
 To edit the selection use the _edit selection_ key. Use this key to remove a file from selection after you navigate away from its directory. Editing doesn't end the selection mode. You can add more files to the selection and edit the list again.
+
+### Work with selected files
+
+#### file paths to system clipboard
+
+Use the program option `-x` to copy selection to the system clipboard. You must have plugins installed.
+
+#### grab file paths manually
+
+Many plugins use this method. The file paths are `NUL`-terminated, so additional processing is required to make them usable.
+
+To get a space-separated list of the file paths in selection:
+
+    xargs -0 echo < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection"
+
+To get a newline-separated list of the file paths in selection:
+
+    # bash/zsh
+    ls -ltr "$(tr '\0' '\n' < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection")"
+
+    # fish
+    ls -ltr (tr '\0' '\n' < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection")
+
+An alias may be handy, e.g. when you want to copy selection at the _run a command_ prompt:
+
+    alias nsel="tr '\0' '\n' < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection""
+
+so you can easily handle files together (**even at the `nnn` command prompt!**):
+
+    # bash/zsh
+    ls -ltr $(nsel)
+    vimdiff $(nsel) // compare 2 selected files
+
+    # fish
+    ls -ltr (nsel)
+    vimdiff (nsel) // compare 2 selected files
+
+To get the list in a file:
+
+    nsel > out.txt
 
 **Notes:**
 
