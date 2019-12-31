@@ -102,16 +102,16 @@ To edit the selection use the _edit selection_ key. Use this key to remove a fil
 
 **Notes:**
 
-1. To work with a selection, the paths of the selected files are read from the `.selection` file. The file can be directly edited to remove any entries but it's not recommended.
-2. The `.selection` file is shared between multiple instances of `nnn`. The most recent instance writing to the file overwrites the entries from earlier writes.
+1. The selection file can be directly edited to remove any entries but it's not recommended.
+2. The selection file is shared between multiple instances of `nnn`. The most recent instance writing to the file overwrites the entries from earlier writes.
 
 ### Work with selected files
 
-#### file paths to system clipboard
+#### File paths to system clipboard
 
 Use the program option `-x` to copy selection to the system clipboard. You must have plugins installed.
 
-#### grab file paths manually
+#### Grab file paths manually
 
 Many plugins use this method. The file paths are `NUL`-terminated, so additional processing is required to make them usable.
 
