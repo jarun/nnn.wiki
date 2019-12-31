@@ -105,7 +105,7 @@ To edit the selection use the _edit selection_ key. Use this key to remove a fil
 1. The selection file can be directly edited to remove any entries but it's not recommended.
 2. The selection file is shared between multiple instances of `nnn`. The most recent instance writing to the file overwrites the entries from earlier writes.
 
-### Work with selected files
+### Work with selection
 
 #### File paths to system clipboard
 
