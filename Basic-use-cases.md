@@ -248,46 +248,6 @@ To your shells rc. This will have your prompt indicate that you are within a she
 
 This together with [cd on quit](#configure-cd-on-quit) becomes a powerful combination.
 
-## Copy paths in selection
-
-#### to system clipboard
-
-Use the program option `-x` to copy selection to the system clipboard. You must have plugins installed.
-
-#### grab selection manually
-
-The file paths are `NUL`-terminated, so additional processing is required to make them usable.
-
-To get a space-separated list of the file paths in selection:
-
-    xargs -0 echo < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection"
-
-To get a newline-separated list of the file paths in selection:
-
-    # bash/zsh
-    ls -ltr "$(tr '\0' '\n' < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection")"
-
-    # fish
-    ls -ltr (tr '\0' '\n' < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection")
-
-An alias may be handy, e.g. when you want to copy selection at the _run a command_ prompt:
-
-    alias nsel="tr '\0' '\n' < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection""
-
-so you can easily handle files together (**even at the `nnn` command prompt!**):
-
-    # bash/zsh
-    ls -ltr $(nsel)
-    vimdiff $(nsel) // compare 2 selected files
-
-    # fish
-    ls -ltr (nsel)
-    vimdiff (nsel) // compare 2 selected files
-
-To get the list in a file:
-
-    nsel > out.txt
-
 ## Duplicate file
 
 To duplicate the current entry:
