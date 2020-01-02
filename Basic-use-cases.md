@@ -225,8 +225,9 @@ The unmount option (which also unmounts mounted archives BTW) works in 2 ways:
 3. More information on [SSHFS](https://wiki.archlinux.org/index.php/SSHFS).
 
 ## Take quick notes
+Open your note file OR directory (if your editor supports opening a dir like `vim`) in your favourite editor like a plugin (see plugin docs for more info):
 
-Add the path to your note file OR directory (if your editor supports opening a dir like `vim`) to the plugin `notes`.
+    export NNN_PLUG=n:-_vim /home/vaio/Dropbox/Public/Docs/Notes/note*
 
 Tip: To keep the file synced across systems you may want to specify a file synced by a cloud storage service or stored in a network share.
 
