@@ -30,9 +30,9 @@ For auto-mounting external storage drives use udev rules or udisks wrappers.
 
 There are several plugins to preview images and videos in the terminal:
 
-- `imgthumb` - show image thumbnails in the terminal
-- `vidthumb` - show video thumbnails in the terminal
-- `imgviu` - browse images in the terminal
+- `imgthumb` - show image thumbnails in the terminal (single image or dir)
+- `vidthumb` - show video thumbnails in the terminal (videos in dir)
+- `imgviu` - browse images in the terminal (single image or dir)
 
 In addition, the plugin `imgsxiv` (opens its own window) is particularly useful to browse images in a directory, set the wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts)).
 
