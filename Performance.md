@@ -19,7 +19,7 @@
 - optimized memory usage everywhere, buffer re-use
 - no floating point arithmetic
 - static routines
-- controlled binary size (~58KB)
+- controlled binary size
 - `O3` level compiler optimization
 - 0-warning statically-analyzed code (forced `-Wall -Wextra -Werror` in CI)
 
