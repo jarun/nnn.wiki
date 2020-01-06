@@ -100,13 +100,7 @@ Webpage: https://github.com/jarun/nnn
 
 #### Copy to Windows clipboard
 
-- Edit (for Cygwin) and save [copier script](https://github.com/jarun/nnn/blob/master/misc/clipboard-copier/copier).
-- Make the script executable:
-
-      chmod +x /path/to/copier
-- export `NNN_COPIER`:
-
-      export NNN_COPIER="/path/to/copier"
+Use the program option `-x`.
 
 ## Compile out locale
 
