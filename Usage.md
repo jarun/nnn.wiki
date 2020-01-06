@@ -75,13 +75,13 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
            ^O  Open with...            n  Create new/link
             D  File details            d  Detail view toggle
             r  Batch rename        F2 ^R  Rename/duplicate
+            e  Edit in EDITOR          p  Open in PAGER
+            i  Archive entry           *  Toggle exe
      Space ^J  (Un)select           m ^K  Select range, clear
-            a  Select all              y  List sel
-            P  Copy sel here          ^Y  Edit sel
+            P  Copy sel here           a  Select all
             V  Move sel here          ^V  Copy/move sel as
             X  Delete sel             ^X  Delete entry
-            e  Edit in EDITOR          p  Open in PAGER
-            i  Archive                 * Toggle exe
+            y  List sel               ^Y  Edit sel
  ORDER TOGGLES
             S  Disk usage              A  Apparent du
             z  Size                    t  Time
