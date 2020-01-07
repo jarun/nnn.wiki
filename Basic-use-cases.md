@@ -256,7 +256,7 @@ To duplicate the current entry:
 
 - press <kbd>^R</kbd>
 - keep the name unchanged in the prompt and press <kbd>Enter</kbd>
-- in the next prompt ("copy name"), provide the preferred name for the duplicate and press <kbd>Enter</kbd>
+- in the next prompt ("copy name"), provide the preferred name (and optionally the path to the duplicate file) for the duplicate and press <kbd>Enter</kbd>
 
 NOTE: To cancel the rename or duplicate operations, press <kdb>Enter</kbd> in both prompts without changing the file name.
 
