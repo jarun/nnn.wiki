@@ -191,6 +191,7 @@ Host mobile
     Port 8022
     Compression no
     Ciphers chacha20-poly1305@openssh.com
+    ProxyJump jumphost
 ```
 
 The above host `phone` will be mounted at `${XDG_CONFIG_HOME:-$HOME/.config}/nnn/phone`. `nnn` creates the directory `phone` if it doesn't exist.
