@@ -39,7 +39,6 @@ How to:
   - [[rclone|https://github.com/jarun/nnn/wiki/Basic-use-cases#rclone]]
   - [[Unmount remotes|https://github.com/jarun/nnn/wiki/Basic-use-cases#unmount-remotes]]
 - [[Take quick notes|https://github.com/jarun/nnn/wiki/Basic-use-cases#take-quick-notes]]
-- [[Reverse sort|https://github.com/jarun/nnn/wiki/Basic-use-cases#reverse-sort]]
 - [[Drag and drop|https://github.com/jarun/nnn/wiki/Basic-use-cases#drag-and-drop]]
 - [[Shell depth indicator|https://github.com/jarun/nnn/wiki/Basic-use-cases#shell-depth-indicator]]
 - [[Duplicate file|https://github.com/jarun/nnn/wiki/Basic-use-cases#duplicate-file]]
