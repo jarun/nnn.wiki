@@ -31,6 +31,7 @@ positional args:
 
 optional args:
  -a      use access time
+ -A      no dir auto-select
  -b key  open bookmark key
  -c      cli-only opener
  -d      detail mode
@@ -46,7 +47,6 @@ optional args:
  -R      no rollover at edges
  -s name load session by name
  -S      du mode
- -t      no dir auto-select
  -v      version sort
  -V      show version
  -x      notis, sel to system clipboard
