@@ -86,7 +86,7 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
             S  Disk usage              A  Apparent du
             z  Size                    t  Time
             v  Version                 E  Extension
-            R  Reverse
+         R ^T  Reverse
  MISC
          ! ^]  Shell                 ; x  Execute plugin
             ]  Cmd prompt             ^P  Pick plugin
