@@ -232,10 +232,6 @@ Open your note file OR directory (if your editor supports opening a dir like `vi
 
 Tip: To keep the file synced across systems you may want to specify a file synced by a cloud storage service or stored in a network share.
 
-## Reverse sort
-
-`nnn` rolls over at edges, making it very easy to jump to the last file and move up to view the files reverse sorted.
-
 ## Drag and drop
 
 Use the plugin `dragdrop`.
