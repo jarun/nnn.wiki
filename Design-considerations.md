@@ -33,4 +33,5 @@ Here's a list of the design decisions driving the core `nnn` program:
   - `nnn` is not a image viewer or pager or editor, there are excellent utilities which specialize in those areas and can be integrated easily
 - Only directories in color, no icons
 - Scan each directory on visit (even in disk usage analyzer mode) rather than storing all the information from the first scan. This keeps the information up to date. To compensate, use fast re-scan with highly optimized algorithms.
+- No floating point calculations
 - No feature bloat
