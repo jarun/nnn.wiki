@@ -113,8 +113,17 @@ There are several ways to run commands from `nnn`:
 
 1. Launch a shell within the current directory. This is your regular shell.
 2. Use the prompt key to show the prompt and enter your command. The commands are invoked using the `$SHELL` so use can use commands, aliases, environment variables, pipes, redirections.
-3. If you use the _navigate-as-you-type_ mode, you can type a command at the filter prompt (ensure auto-cd doesn't happen due to a matching filter) and press the prompt key to invoke the command using the `$SHELL`. You have to use the relevant program option to be able to do that.
-4. You can also assign keys to arbitrary non-background cli commands (non-shell-interpreted) you use frequently and invoke like plugins. ([instructions](https://github.com/jarun/nnn/tree/master/plugins#running-commands-as-plugin)).
+3. You can also assign keys to arbitrary non-background cli commands (non-shell-interpreted) you use frequently and invoke like plugins. ([instructions](https://github.com/jarun/nnn/tree/master/plugins#running-commands-as-plugin)).
+
+#### Shell depth indicator
+
+If you use `!` to spawn a shell in the current directory, it could be nice to add: 
+
+    [ -n "$NNNLVL" ] && PS1="N$NNNLVL $PS1"
+
+To your shells rc. This will have your prompt indicate that you are within a shell that will return you to nnn when you are done.
+
+This together with [cd on quit](#configure-cd-on-quit) becomes a powerful combination.
 
 ## Launch applications
 
@@ -235,16 +244,6 @@ Tip: To keep the file synced across systems you may want to specify a file synce
 ## Drag and drop
 
 Use the plugin `dragdrop`.
-
-## Shell depth indicator
-
-If you use `!` to spawn a shell in the current directory, it could be nice to add: 
-
-    [ -n "$NNNLVL" ] && PS1="N$NNNLVL $PS1"
-
-To your shells rc. This will have your prompt indicate that you are within a shell that will return you to nnn when you are done.
-
-This together with [cd on quit](#configure-cd-on-quit) becomes a powerful combination.
 
 ## Duplicate file
 
