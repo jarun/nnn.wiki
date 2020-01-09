@@ -3,7 +3,7 @@
 
 <p align="center"><i>contexts, file type indicators, multi-selection, numeric sort in dual-pane (using dvtm)</i></p>
 
-**`nnn` के विकी मैं आपका स्वागत है!**
+**`nnn` के विकी में आपका स्वागत है!**
 
 इस विकी का उद्देश्य परिवर्तन को और सीखने को सरल बनाना है। इसे कोई भी बदल है। यदि आपको कुछ रोचक लगे, तो कृपया दूसरों से भी साझा करें।
 
