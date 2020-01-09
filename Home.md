@@ -98,12 +98,13 @@ A selection can be listed, edited, copied, moved, removed, archived or linked. E
 
 Absolute paths of the selected files are copied to `.selection` file in the config directory.
 
-To edit the selection use the _edit selection_ key. Use this key to remove a file from selection after you navigate away from its directory. Editing doesn't end the selection mode. You can add more files to the selection and edit the list again.
+To edit the selection use the _edit selection_ key. Use this key to remove a file from selection after you navigate away from its directory or remove duplicates. Editing doesn't end the selection mode. You can add more files to the selection and edit the list again.
 
 **Notes:**
 
 1. The selection file can be directly edited to remove any entries but it's not recommended.
 2. The selection file is shared between multiple instances of `nnn`. The most recent instance writing to the file overwrites the entries from earlier writes.
+3. If an already selected file doesn't have the `+` symbol before it (say, on a directory refresh or after navigating away and back to the dir), the selection toggle key will add it again.
 
 ### Work with selection
 
