@@ -157,7 +157,7 @@ _Nav-as-you-type_ मोड में शुरू करने के लिए
 
 कमांड प्रॉम्प्ट से बाहर निकलने के लिए, इनपुट को साफ़ करें और <kbd>Enter</kbd> दबाएं। अगर libreadline से संकलित [_compile_] किया गया है, तो <kbd>^D</kbd> भी काम करता है।
 
-कमांड प्रॉम्प्ट पर्यावरण चर [_variable_] (जैसे `$PWD`) और उपनाम (यदि आपका शैल [_shell_] समर्थन करता है) को समझता है (कैसे एक [चयन सूची] सेट करें, जानने के लिए (https://github.com/jarun/nnn/wiki/Basic-use-cases #grab-selection-manually))। कमांड प्रॉम्प्ट पर अपने शेल इतिहास से आदेशों का चयन करने के लिए और संपादन के बाद उन्हें जारी करें (जैसे [fc]http://manpages.ubuntu.com/manpages/bionic/man1/fc.1posix.html), कॉपी करें प्लग इन `fzhist` (as `h` maybe?) in your `$PATH` .
+कमांड प्रॉम्प्ट पर्यावरण चर [_variable_] (जैसे `$PWD`) और उपनाम (यदि आपका शैल [_shell_] समर्थन करता है) को समझता है (कैसे एक [चयन सूची] सेट करें, जानने के लिए (https://github.com/jarun/nnn/wiki/Basic-use-cases#grab-selection-manually))। कमांड प्रॉम्प्ट पर अपने शेल इतिहास से आदेशों का चयन करने के लिए और संपादन के बाद उन्हें जारी करें (जैसे [fc]http://manpages.ubuntu.com/manpages/bionic/man1/fc.1posix.html), कॉपी करें प्लग इन `fzhist` (as `h` maybe?) in your `$PATH` .
 
 विशेष चर [_variable_] `$nnn` मंडराते [_hovered_] हुए फ़ाइल नाम को दर्शाता है। यह कमांड प्रॉम्प्ट या स्पॉन्ड [_spawned_] शैल से आसान है।
 
