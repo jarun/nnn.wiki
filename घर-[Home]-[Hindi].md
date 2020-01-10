@@ -131,6 +131,51 @@ _Nav-as-you-type_ मोड में शुरू करने के लिए
     # fish
     ls -ltr (tr '\0' '\n' < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection")
 
+एक उपनाम काम में आ सकता है, उदाहरण जब आप _run a command_ प्रॉम्प्ट पर चयन कॉपी करना चाहते हैं:
+
+    alias nsel="tr '\0' '\n' < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection""
+
+ताकि आप आसानी से फाइलों को एक साथ संभाल सकें (** यहां तक कि `nnn` कमांड प्रॉम्प्ट! पर भी **):
+
+    # bash/zsh
+    ls -ltr $(nsel)
+    vimdiff $(nsel) // compare 2 selected files
+
+    # fish
+    ls -ltr (nsel)
+    vimdiff (nsel) // compare 2 selected files
+
+फ़ाइल में सूची प्राप्त करने के लिए:
+
+    nsel > out.txt
+
+## प्रॉम्प्ट  [_Prompts_]
+
+प्रॉम्प्ट (फिल्टर प्रॉम्प्ट को छोड़कर) कुछ बैश-जैसे कमांड-लाइन शॉर्टकट का समर्थन करते हैं - <kbd>^A</kbd> (या <kbd>Home</kbd>), <kbd>^</kbd> (या) <kbd>End</kbd>), <kbd>^U</kbd>।
+
+कुंजी <kbd>^L</kbd> साफ़ करता है और <kbd>Esc</kbd> सभी प्रॉम्प्ट से (कमांड प्रॉम्प्ट को छोड़कर) बाहर निकलता है।
+
+कमांड प्रॉम्प्ट से बाहर निकलने के लिए, इनपुट को साफ़ करें और <kbd>Enter</kbd> दबाएं। अगर libreadline से संकलित [_compile_] किया गया है, तो <kbd>^D</kbd> भी काम करता है।
+
+कमांड प्रॉम्प्ट पर्यावरण चर [_variable_] (जैसे '$PWD`) और उपनाम (यदि आपका शैल [_shell_] समर्थन करता है) को समझता है (कैसे एक [चयन सूची] के लिए सेट करें (https://github.com/jarun/nnn/wiki/Basic-use-cases #grab-selection-manually))। कमांड प्रॉम्प्ट पर अपने शेल इतिहास से आदेशों का चयन करने के लिए और संपादन के बाद उन्हें जारी करें (जैसे [fc]http://manpages.ubuntu.com/manpages/bionic/man1/fc.1posix.html), कॉपी करें प्लग इन `fzhist` (as `h` maybe?) in your `$PATH` .
+
+विशेष चर [_variable_] `$nnn` मंडराते [_hovered_] हुए फ़ाइल नाम को दर्शाता है। यह कमांड प्रॉम्प्ट या स्पॉन्ड [_spawned_] शैल से आसान है।
+
+सभी बाइनरी प्रश्नों की पुष्टि <kbd>y</kbd> या <kbd>Y</kbd> द्वारा की जाती है।
+
+फ़िल्टर प्रॉम्प्ट निम्न कुंजियों की विशेष रूप से व्याख्या करता है:
+
+| कुंजी | फंक्शन |
+|:---:| --- |
+| <kbd>^char</kbd> | सामान्य कीबाइंड कार्यक्षमता |
+| <kbd>Esc</kbd> | फ़िल्टर प्रॉम्प्ट से बाहर निकलें, लेकिन रीड्रा [_redraw_] ना करें |
+| <kbd>?</kbd> | सहायता दिखाएँ और स्क्रीन को कॉन्फ़िगर करें _(यदि फ़िल्टर खाली है)_ |
+| <kbd>]</kbd> | कमांड प्रॉम्प्ट दिखाएँ _(यदि फ़िल्टर खाली है)_ |
+| <kbd>=</kbd> | Launch an application _(if filter is empty)_ |
+| <kbd>;</kbd> | Run a plugin by its key _(if filter is empty)_ |
+| <kbd>,</kbd> | Pin current directory _(if filter is empty)_ |
+
+
 
 
 
