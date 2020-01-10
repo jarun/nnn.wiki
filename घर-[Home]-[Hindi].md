@@ -86,7 +86,7 @@ _Nav-as-you-type_ मोड में शुरू करने के लिए
 
 ## सिलेक्शन [_Selection_]
 
-फ़ाइलें जोड़ने के लिए कीबाइंड के 3 समूह ([लिस्टिंग](https://github.com/jarun/nnn/wiki/Usage#keyboard-and-mouse) हैं:
+फ़ाइलें जोड़ने के लिए कीबाइंड के 3 समूह ([लिस्टिंग](https://github.com/jarun/nnn/wiki/Usage#keyboard-and-mouse)) हैं:
 
 
 
