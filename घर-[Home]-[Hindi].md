@@ -145,7 +145,7 @@ _Nav-as-you-type_ मोड में शुरू करने के लिए
     ls -ltr (nsel)
     vimdiff (nsel) // compare 2 selected files
 
-फ़ाइल में सूची प्राप्त करने के लिए:
+सूची को फ़ाइल में प्राप्त करने के लिए:
 
     nsel > out.txt
 
