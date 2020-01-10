@@ -196,14 +196,14 @@ _Nav-as-you-type_ मोड में शुरू करने के लिए
 
 | चिन्ह | मतलब |
 |:---:| --- |
-| `x/y` | वर्तमान फ़ाइल संख्या / कुल _current file num / total_ |
-| `[0/1:n/*]` | चयन मोड बंद/चालू: चयनित फ़ाइल गणना / सीमा चयन पर _selection mode off/on:selected file count/range selection on_ |
-| `Y` | चयन मोड _selection mode_ |
-| `T` | संशोधन के समय के आधार पर क्रमबद्ध _modification time sorted_ |
-| `A` | खोलने के समय के आधार पर क्रमबद्ध _access time sorted_ |
-| `Z` | आमाप के आधार पर क्रमबद्ध _size sorted_ |
-| `E` | फ़ाइल एक्सटेंशन के आधार पर क्रमबद्ध _file extension sorted_ |
-| `V` | संस्करण के आधार पर क्रमबद्ध _version sorted_ |
-| `R` | उल्टा क्रमबद्ध _reverse sorted_ |
-| `du` | डिस्क का उपयोग के आधार पर क्रमबद्ध _disk usage_ |
-| `au` | प्रतीत डिस्क उपयोग के आधार पर क्रमबद्ध _apparent disk usage_ |
+| `x/y` | वर्तमान फ़ाइल संख्या / कुल [_current file num / total_ |
+| `[0/1:n/*]` | चयन मोड बंद/चालू: चयनित फ़ाइल गणना / सीमा चयन पर [_selection mode off/on:selected file count/range selection on_] |
+| `Y` | चयन मोड [_selection mode_ |
+| `T` | संशोधन के समय के आधार पर क्रमबद्ध [_modification time sorted_] |
+| `A` | खोलने के समय के आधार पर क्रमबद्ध [_access time sorted_] |
+| `Z` | आमाप के आधार पर क्रमबद्ध [_size sorted_] |
+| `E` | फ़ाइल एक्सटेंशन के आधार पर क्रमबद्ध [_file extension sorted_] |
+| `V` | संस्करण के आधार पर क्रमबद्ध [_version sorted_] |
+| `R` | उल्टा क्रमबद्ध [_reverse sorted_] |
+| `du` | डिस्क का उपयोग के आधार पर क्रमबद्ध [_disk usage_] |
+| `au` | प्रतीत डिस्क उपयोग के आधार पर क्रमबद्ध [_apparent disk usage_] |
