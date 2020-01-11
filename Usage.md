@@ -40,7 +40,7 @@ optional args:
  -H      show hidden files
  -K      detect key collision
  -n      nav-as-you-type mode
- -o      open files on Enter
+ -o      open files only on Enter
  -p file selection file [stdout if '-']
  -Q      no quit confirmation
  -r      use advcpmv patched cp, mv
