@@ -65,7 +65,11 @@ Sessions can be loaded dynamically from within a running `nnn` instance, or with
 
 ## Filters
 
-Filters are substrings to find matching entries in the current directory instantly (search-as-you-type). There is a program option to use regex filters.
+Filters are substrings to find matching entries in the current directory instantly (_search-as-you-type_). There is a program option to switch to regex filters.
+
+To switch the filter type at runtime:
+- string to regex: press '\' at empty filter prompt
+- regex to string: press '/' at empty filter prompt
 
 Common regex use cases:
 - to list all matches starting with the filter expression, start with a `^` (caret)
@@ -167,6 +171,8 @@ The filter prompt interprets the following keys specially:
 | <kbd>^char</kbd> | Usual keybind functionality |
 | <kbd>Esc</kbd> | Exit filter prompt, but don't redraw |
 | <kbd>Up</kbd> | Apply last filter _(if filter is empty)_ |
+| <kbd>\\</kbd> | String to regex filter switch _(if filter is empty)_ |
+| <kbd>/</kbd> | Regex to string filter switch _(if filter is empty)_ |
 | <kbd>?</kbd> | Show help and config screen _(if filter is empty)_ |
 | <kbd>]</kbd> | Show command prompt _(if filter is empty)_ |
 | <kbd>=</kbd> | Launch an application _(if filter is empty)_ |
