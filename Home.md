@@ -171,7 +171,7 @@ The filter prompt interprets the following keys specially:
 |:---:| --- |
 | <kbd>^char</kbd> | Usual keybind functionality |
 | <kbd>Esc</kbd> | Exit filter prompt, but don't redraw |
-| <kbd>^L</kbd> | Apply last filter _(at empty prompt)_ else clear filter |
+| <kbd>^L</kbd> | Clear filter OR apply last filter _(at empty prompt)_ |
 | <kbd>\\</kbd> | String to regex filter switch _(at empty prompt)_ |
 | <kbd>/</kbd> | Regex to string filter switch _(at empty prompt)_ |
 | <kbd>:</kbd> | Toggle filter case-sensitivity _(at empty prompt)_ |
