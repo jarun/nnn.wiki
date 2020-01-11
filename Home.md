@@ -65,11 +65,12 @@ Sessions can be loaded dynamically from within a running `nnn` instance, or with
 
 ## Filters
 
-Filters are substrings to find matching entries in the current directory instantly (_search-as-you-type_). There is a [program option](https://github.com/jarun/nnn/wiki/Usage#command-line-options) to switch to regex filters.
+Filters are strings to find matching entries in the current directory instantly (_search-as-you-type_). There is a [program option](https://github.com/jarun/nnn/wiki/Usage#command-line-options) to switch to regex filters. Matches are case-insensitive by default.
 
-To switch the filter type at runtime:
+To modify match criteria at runtime:
 - string to regex: press <kbd>\\</kbd> at empty filter prompt
 - regex to string: press <kbd>/</kbd> at empty filter prompt
+- toggle case sensitivity: press '|' at empty filter prompt
 
 Common regex use cases:
 - to list all matches starting with the filter expression, start with a `^` (caret)
@@ -173,7 +174,7 @@ The filter prompt interprets the following keys specially:
 | <kbd>Up</kbd> | Apply last filter _(if filter is empty)_ |
 | <kbd>\\</kbd> | String to regex filter switch _(if filter is empty)_ |
 | <kbd>/</kbd> | Regex to string filter switch _(if filter is empty)_ |
-| <kbd>\|</kbd> | Toggle case-sensitivity in filtering _(if filter is empty)_ |
+| <kbd>\|</kbd> | Toggle filter case-sensitivity _(if filter is empty)_ |
 | <kbd>?</kbd> | Show help and config screen _(if filter is empty)_ |
 | <kbd>]</kbd> | Show command prompt _(if filter is empty)_ |
 | <kbd>=</kbd> | Launch an application _(if filter is empty)_ |
