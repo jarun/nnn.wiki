@@ -68,7 +68,7 @@ Sessions can be loaded dynamically from within a running `nnn` instance, or with
 Filters are substrings to find matching entries in the current directory instantly (_search-as-you-type_). There is a program option to switch to regex filters.
 
 To switch the filter type at runtime:
-- string to regex: press '\' at empty filter prompt
+- string to regex: press '\\' at empty filter prompt
 - regex to string: press '/' at empty filter prompt
 
 Common regex use cases:
