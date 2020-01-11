@@ -59,13 +59,13 @@ or a Bash function to handle arguments:
 
 Sessions are a way to save and restore states of work. A session stores the settings and contexts. All the session files are located in the `${XDG_CONFIG_HOME:-$HOME/.config}/nnn/sessions` directory by the session name.
 
-Sessions can be loaded dynamically from within a running `nnn` instance, or with a program option.
+Sessions can be loaded dynamically from within a running `nnn` instance, or with a [program option](https://github.com/jarun/nnn/wiki/Usage#command-line-options).
 
 **Note:** When a session is loaded dynamically, the last working session is saved automatically to a dedicated -- "last session" -- session file with the name "@".
 
 ## Filters
 
-Filters are substrings to find matching entries in the current directory instantly (_search-as-you-type_). There is a program option to switch to regex filters.
+Filters are substrings to find matching entries in the current directory instantly (_search-as-you-type_). There is a [program option](https://github.com/jarun/nnn/wiki/Usage#command-line-options) to switch to regex filters.
 
 To switch the filter type at runtime:
 - string to regex: press <kbd>\\</kbd> at empty filter prompt
@@ -80,15 +80,15 @@ Common regex use cases:
 
 In this mode directories are opened in filter mode, allowing continuous navigation. Works best with the **arrow keys**.
 
-When there's a unique match and it's a directory, `nnn` auto selects the directory and enters it in this mode. Use the relevant program option to disable this behaviour.
+When there's a unique match and it's a directory, `nnn` auto selects the directory and enters it in this mode. Use the relevant [program option](https://github.com/jarun/nnn/wiki/Usage#command-line-options) to disable this behaviour.
 
 This mode takes navigation to the next level when short, unique keypress sequences are possible. For example, to reach `nnn` development directory (located at `~/GitHub/nnn`) from my `$HOME` (which is the default directory the terminal starts in), I use the sequence <kbd>g</kbd><kbd>n</kbd>.
 
-To start in _nav-as-you-type_ mode, run `nnn -i` or start `nnn` and press any of the _nav-as-you-type_ toggle keys. Use one of the same keys once again to disable this mode.
+To start in _nav-as-you-type_ mode, use the relevant [program option](https://github.com/jarun/nnn/wiki/Usage#command-line-options) or press the _nav-as-you-type_ toggle key.
 
 ## Selection
 
-There are 3 groups of keybinds ([listing](https://github.com/jarun/nnn/wiki/Usage#keyboard-and-mouse)) to add files to selection:
+There are 3 groups of [keybinds](https://github.com/jarun/nnn/wiki/Usage#keyboard-and-mouse) to add files to selection:
 
 - hovered file selection toggle (deselects if `+` is visible before the entry, else adds to selection)
 - add a range of files to selection (repeat the range key on the same entry twice to clear selection completely) 
@@ -114,7 +114,7 @@ To edit the selection use the _edit selection_ key. Use this key to remove a fil
 
 #### File paths to system clipboard
 
-Use the program option `-x` to copy selection to the system clipboard. You must have plugins installed.
+Use the [program option](https://github.com/jarun/nnn/wiki/Usage#command-line-options) `-x` to copy selection to the system clipboard. You must have plugins installed.
 
 #### Grab file paths manually
 
