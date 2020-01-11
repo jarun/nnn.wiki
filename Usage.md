@@ -19,7 +19,7 @@ There is no config file. Associated files are stored under
 | `NNN_IDLE_TIMEOUT=300` | idle secs to lock term [default: off] |
 | `NNN_TRASH=1` | use desktop Trash [default: delete] |
 
-Note: If program option `-c` is used, the cli-only opener takes precedence over `NNN_USE_EDITOR`.
+Note: A cli-only opener (option `-c`) takes precedence over `NNN_USE_EDITOR`.
 
 ## Command-line options
 
