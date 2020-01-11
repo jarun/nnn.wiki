@@ -70,7 +70,7 @@ Filters are strings to find matching entries in the current directory instantly 
 To modify match criteria at runtime:
 - string to regex: press <kbd>\\</kbd> at empty filter prompt
 - regex to string: press <kbd>/</kbd> at empty filter prompt
-- toggle case sensitivity: press ':' at empty filter prompt
+- toggle case sensitivity: press <kbd>:</kbd> at empty filter prompt
 
 Common regex use cases:
 - to list all matches starting with the filter expression, start with a `^` (caret)
