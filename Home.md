@@ -173,6 +173,7 @@ The filter prompt interprets the following keys specially:
 | <kbd>Up</kbd> | Apply last filter _(if filter is empty)_ |
 | <kbd>\\</kbd> | String to regex filter switch _(if filter is empty)_ |
 | <kbd>/</kbd> | Regex to string filter switch _(if filter is empty)_ |
+| <kbd>|</kbd> | Toggle case-sensitivity in filtering _(if filter is empty)_ |
 | <kbd>?</kbd> | Show help and config screen _(if filter is empty)_ |
 | <kbd>]</kbd> | Show command prompt _(if filter is empty)_ |
 | <kbd>=</kbd> | Launch an application _(if filter is empty)_ |
