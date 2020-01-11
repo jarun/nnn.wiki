@@ -171,15 +171,15 @@ The filter prompt interprets the following keys specially:
 |:---:| --- |
 | <kbd>^char</kbd> | Usual keybind functionality |
 | <kbd>Esc</kbd> | Exit filter prompt, but don't redraw |
-| <kbd>Up</kbd> | Apply last filter, if one exists _(if filter is empty)_ |
-| <kbd>\\</kbd> | String to regex filter switch _(if filter is empty)_ |
-| <kbd>/</kbd> | Regex to string filter switch _(if filter is empty)_ |
-| <kbd>:</kbd> | Toggle filter case-sensitivity _(if filter is empty)_ |
-| <kbd>?</kbd> | Show help and config screen _(if filter is empty)_ |
-| <kbd>]</kbd> | Show command prompt _(if filter is empty)_ |
-| <kbd>=</kbd> | Launch an application _(if filter is empty)_ |
-| <kbd>;</kbd> | Run a plugin by its key _(if filter is empty)_ |
-| <kbd>,</kbd> | Pin current directory _(if filter is empty)_ |
+| <kbd>^L</kbd> | Apply last filter _(at empty prompt)_ else clear filter |
+| <kbd>\\</kbd> | String to regex filter switch _(at empty prompt)_ |
+| <kbd>/</kbd> | Regex to string filter switch _(at empty prompt)_ |
+| <kbd>:</kbd> | Toggle filter case-sensitivity _(at empty prompt)_ |
+| <kbd>?</kbd> | Show help and config screen _(at empty prompt)_ |
+| <kbd>]</kbd> | Show command prompt _(at empty prompt)_ |
+| <kbd>=</kbd> | Launch an application _(at empty prompt)_ |
+| <kbd>;</kbd> | Run a plugin by its key _(at empty prompt)_ |
+| <kbd>,</kbd> | Pin current directory _(at empty prompt)_ |
 
 ## File size
 
