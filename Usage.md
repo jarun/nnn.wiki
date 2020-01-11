@@ -90,7 +90,7 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
             v  Version                 E  Extension
          R ^T  Reverse (tac)
  MISC
-         ! ^]  Shell                 ; x  Execute plugin
+         ! ^]  Shell                ; ^F  Fire plugin
             ]  Cmd prompt             ^P  Pick plugin
             s  Manage session          =  Launch app
             c  Connect remote          u  Unmount
