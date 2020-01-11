@@ -38,7 +38,7 @@ Each context can have its own directory color specified in `NNN_CONTEXT_COLORS`.
 
 ### Dual pane
 
-The `nnn` way is to work with multiple contexts e.g. select files in context 1, <kbd>Tab</kbd> to context 2, navigate to destination directory and move the selection. Set different directory colors to easily distinguish between source and destination.
+The `nnn` way is to work with multiple contexts e.g. select files in context 1, <kbd>Tab</kbd> to context 2, navigate to destination directory and move the selection. Set different directory colors to easily distinguish between source and destination contexts.
 
 It's possible to simulate dual pane too! Any number of `nnn` instances can be opened simultaneously using a terminal multiplexer. For example, to open 2 instances or a dual pane mode in [`dvtm`](https://github.com/martanne/dvtm), run:
 
