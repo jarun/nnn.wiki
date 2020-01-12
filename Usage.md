@@ -83,12 +83,7 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
             P  Copy sel here           a  Select all
             V  Move sel here          ^V  Copy/move sel as
             X  Delete sel             ^X  Delete entry
-            y  List sel               ^Y  Edit sel
- ORDER TOGGLES
-            S  Disk usage              A  Apparent du
-            z  Size                    t  Time
-            v  Version                 E  Extension
-         R ^T  Reverse (tac)
+         o ^T  Order toggle
  MISC
          ! ^]  Shell                ; ^F  Fire plugin
             ]  Cmd prompt             ^P  Pick plugin
