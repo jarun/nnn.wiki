@@ -64,7 +64,7 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
          Up k  Up                PgUp ^U  Scroll up
          Dn j  Down              PgDn ^D  Scroll down
          Lt h  Parent            ~ ` @ -  HOME, /, start, last
-     Ret Rt l  Open                    '  First file
+     Ret Rt l  Open                    f  First file
          g ^A  Top                     .  Toggle hidden
          G ^E  End                     L  Lock terminal
          b ^/  Bookmark key            ,  Pin CWD
