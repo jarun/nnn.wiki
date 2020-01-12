@@ -11,6 +11,7 @@
 - no copying of filename strings while sorting/filtering
 - entries not matching a filter are moved to the lowest slots to ignore later
 - increased number of open file descriptors
+- fast redraw only affected lines and not the entire screen whenever possible
 - all the large buffers are aligned
 - frequently used structures optimized to facilitate SSE quad-instruction support
 - readahead request (to kernels supporting the feature)
