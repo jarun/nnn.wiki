@@ -81,6 +81,8 @@ To modify match criteria at runtime:
 - regex to string: press <kbd>/</kbd> at empty filter prompt
 - toggle case sensitivity: press <kbd>:</kbd> at empty filter prompt
 
+In each context the last filter is persisted at runtime or in saved sessions, and can be accessed with '^L' at the empty filter prompt. It's possible to change the match criteria and re-apply the last filter.
+
 Common regex use cases:
 - to list all matches starting with the filter expression, start with a `^` (caret)
 - type `\.mkv` to list all MKV files
