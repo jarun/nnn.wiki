@@ -38,7 +38,7 @@ Each context can have its own directory color specified in `NNN_CONTEXT_COLORS`.
 
 ### Dual pane
 
-The `nnn` way is to work with multiple contexts. E.g.
+The `nnn` way is to work with multiple contexts. E.g.,
 - select files in context 1
 - <kbd>Tab</kbd> to context 2 (which also creates a new context if necessary)
 - navigate to destination directory in context 2
