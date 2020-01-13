@@ -75,7 +75,7 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
          Q ^Q  Quit                    q  Quit context
  FILES
            ^O  Open with...            n  Create new/link
-            D  File details            d  Detail view toggle
+           ^F  File details            d  Detail view toggle
            ^R  Rename/dup              r  Batch rename
             z  Archive entry           *  Toggle exe
      Space ^J  (Un)select           m ^K  Mark range/clear
