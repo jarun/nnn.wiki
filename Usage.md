@@ -79,10 +79,10 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
            ^R  Rename/dup              r  Batch rename
             z  Archive entry           *  Toggle exe
      Space ^J  (Un)select           m ^K  Mark range/clear
-            P  Copy sel here           a  Select all
-            V  Move sel here          ^V  Copy/move sel as
-            X  Delete sel             ^X  Delete entry
-         o ^T  Order toggle           ^W  Edit sel
+            p  Copy sel here           a  Select all
+            v  Move sel here          ^V  Copy/move sel as
+            x  Delete sel             ^X  Delete entry
+         o ^T  Sort toggles            e  Edit sel
  MISC
          ; ^P  Plugin                  =  Launch app
          ! ^]  Shell                   ]  Cmd prompt
