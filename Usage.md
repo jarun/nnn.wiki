@@ -83,7 +83,7 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
             P  Copy sel here           a  Select all
             V  Move sel here          ^V  Copy/move sel as
             X  Delete sel             ^X  Delete entry
-         o ^T  Order toggle           ^Y  List, edit sel
+         o ^T  Order toggle           ^Y  Edit sel
  MISC
          ; ^P  Plugin                  =  Launch app
          ! ^]  Shell                   ]  Cmd prompt
