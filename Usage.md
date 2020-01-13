@@ -85,10 +85,10 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
             X  Delete sel             ^X  Delete entry
          o ^T  Order toggle           ^Y  List, edit sel
  MISC
-         ! ^]  Shell                ; ^F  Fire plugin
-            ]  Cmd prompt             ^P  Pick plugin
-            s  Manage session          =  Launch app
-            c  Connect remote          u  Unmount
+         ; ^P  Plugin                  =  Launch app
+         ! ^]  Shell                   ]  Cmd prompt
+            s  Manage session          u  Unmount
+            c  Connect remote
 ```
 
 Notes:
