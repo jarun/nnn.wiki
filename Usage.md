@@ -78,7 +78,6 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
             D  File details            d  Detail view toggle
            ^R  Rename/dup              r  Batch rename
             z  Archive entry           *  Toggle exe
-            e  Edit in EDITOR          p  Open in PAGER
      Space ^J  (Un)select           m ^K  Mark range/clear
             P  Copy sel here           a  Select all
             V  Move sel here          ^V  Copy/move sel as
