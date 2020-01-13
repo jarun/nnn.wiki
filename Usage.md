@@ -66,7 +66,7 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
          Lt h  Parent            ~ ` @ -  HOME, /, start, last
      Ret Rt l  Open                    f  First file
          g ^A  Top                     .  Toggle hidden
-         G ^E  End                     L  Lock terminal
+         G ^E  End                     0  Lock terminal
          b ^/  Bookmark key            ,  Pin CWD
           1-4  Context 1-4       (Sh)Tab  Cycle context
             /  Filter                 ^N  Nav-as-you-type toggle
