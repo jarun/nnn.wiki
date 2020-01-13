@@ -70,15 +70,15 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
          b ^/  Bookmark key            ,  Pin CWD
           1-4  Context 1-4       (Sh)Tab  Cycle context
             /  Filter                 ^N  Nav-as-you-type toggle
-          Esc  Exit prompt         F5 ^L  Redraw/clear prompt
+          Esc  Exit prompt            ^L  Redraw/clear prompt
             ?  Help, conf             ^G  QuitCD
          Q ^Q  Quit                    q  Quit context
  FILES
            ^O  Open with...            n  Create new/link
             D  File details            d  Detail view toggle
-            r  Batch rename        F2 ^R  Rename/duplicate
-            e  Edit in EDITOR          p  Open in PAGER
+           ^R  Rename/dup              r  Batch rename
             z  Archive entry           *  Toggle exe
+            e  Edit in EDITOR          p  Open in PAGER
      Space ^J  (Un)select           m ^K  Select range, clear
             P  Copy sel here           a  Select all
             V  Move sel here          ^V  Copy/move sel as
