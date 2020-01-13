@@ -106,7 +106,7 @@ There are 3 groups of [keybinds](https://github.com/jarun/nnn/wiki/Usage#keyboar
 - add a range of files to selection (repeat the range key on the same entry twice to clear selection completely) 
 - add all files in the current directory to selection
 
-A selection can be listed, edited, copied, moved, removed, archived or linked. Example workflow to copy or move some files:
+A selection can be edited, copied, moved, removed, archived or linked. Example workflow to copy or move some files:
 
 - add files from source dirs (you can select files from multiple dirs in `nnn`) to selection
 - navigate to a target directory
