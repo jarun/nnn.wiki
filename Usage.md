@@ -79,7 +79,7 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
            ^R  Rename/dup              r  Batch rename
             z  Archive entry           *  Toggle exe
             e  Edit in EDITOR          p  Open in PAGER
-     Space ^J  (Un)select           ' ^K  Select range, clear
+     Space ^J  (Un)select           m ^K  Mark range/clear
             P  Copy sel here           a  Select all
             V  Move sel here          ^V  Copy/move sel as
             X  Delete sel             ^X  Delete entry
