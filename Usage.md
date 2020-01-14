@@ -77,11 +77,11 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
          o ^O  Open with...            n  Create new/link
          f ^F  File details            d  Detail view toggle
            ^R  Rename/dup              r  Batch rename
-            z  Archive entry           *  Toggle exe
+            z  Archive                 *  Toggle exe
      Space ^J  (Un)select           m ^K  Mark range/clear
          p ^P  Copy sel here           a  Select all
          v ^V  Move sel here        w ^W  Copy/move sel as
-         x ^X  Delete sel              e  Edit sel
+         x ^X  Delete                  e  Edit sel
  MISC
          ; ^S  Select plugin           =  Launch app
          ! ^]  Shell                   ]  Cmd prompt
