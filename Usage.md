@@ -85,8 +85,8 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
  MISC
          ; ^S  Select plugin           =  Launch app
          ! ^]  Shell                   ]  Cmd prompt
-            s  Manage session          c  Connect remote
-         t ^T  Sort toggles            u  Unmount
+            c  Connect remote          u  Unmount
+         t ^T  Sort toggles            s  Manage session
 ```
 
 Notes:
