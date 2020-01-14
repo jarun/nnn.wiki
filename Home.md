@@ -45,7 +45,7 @@ The `nnn` way is to work with multiple contexts for repetitive workflows. E.g.,
 - move the selection
 - continue with other workflows with these 2 contexts.
 
-Tip: Set different directory colors to easily distinguish between contexts.
+**Tip:** Set different directory colors to easily distinguish between contexts.
 
 It's possible to simulate dual pane too! Any number of `nnn` instances can be opened simultaneously using a terminal multiplexer. For example, to open 2 instances or a dual pane mode in [`dvtm`](https://github.com/martanne/dvtm), run:
 
