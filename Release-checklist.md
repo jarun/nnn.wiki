@@ -1,5 +1,5 @@
 1. Run tests with generated `outdir` files
-2. Update program options and help in `README`, if required
+2. Update program options and help in Wiki, if required
 3. Update auto-completion scripts, if required
 4. Update `VERSION` in source
 5. Update date in man page
