@@ -64,7 +64,7 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
          Up k  Up                PgUp ^U  Scroll up
          Dn j  Down              PgDn ^D  Scroll down
          Lt h  Parent            ~ ` @ -  HOME, /, start, last
-     Ret Rt l  Open                    f  First file
+     Ret Rt l  Open                    '  First file
          g ^A  Top                     .  Toggle hidden
          G ^E  End                     0  Lock terminal
          b ^/  Bookmark key            ,  Pin CWD
@@ -74,20 +74,19 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
             ?  Help, conf             ^G  QuitCD
          Q ^Q  Quit                    q  Quit context
  FILES
-           ^O  Open with...            n  Create new/link
-           ^F  File details            d  Detail view toggle
+         o ^O  Open with...            n  Create new/link
+         f ^F  File details            d  Detail view toggle
            ^R  Rename/dup              r  Batch rename
             z  Archive entry           *  Toggle exe
      Space ^J  (Un)select           m ^K  Mark range/clear
-            p  Copy sel here           a  Select all
-            v  Move sel here          ^V  Copy/move sel as
-            x  Delete sel             ^X  Delete entry
-         o ^T  Sort toggles            e  Edit sel
+         p ^P  Copy sel here           a  Select all
+         v ^V  Move sel here        w ^W  Copy/move sel as
+         x ^X  Delete sel              e  Edit sel
  MISC
-         ; ^P  Plugin                  =  Launch app
+         ; ^S  Select plugin           =  Launch app
          ! ^]  Shell                   ]  Cmd prompt
-            s  Manage session          u  Unmount
-            c  Connect remote
+            s  Manage session          c  Connect remote
+         t ^T  Sort toggles            u  Unmount
 ```
 
 Notes:
