@@ -77,8 +77,7 @@ Sessions can be loaded dynamically from within a running `nnn` instance, or with
 Filters are strings to find matching entries in the current directory instantly (_search-as-you-type_). There is a [program option](https://github.com/jarun/nnn/wiki/Usage#command-line-options) to switch to regex filters. Matches are case-insensitive by default.
 
 To modify match criteria at runtime:
-- string to regex: press <kbd>\\</kbd> at empty filter prompt
-- regex to string: press <kbd>/</kbd> at empty filter prompt
+- toggle between string and regex: press <kbd>/</kbd> at empty filter prompt
 - toggle case sensitivity: press <kbd>:</kbd> at empty filter prompt
 
 In each context the last filter is persisted at runtime or in saved sessions, and can be accessed with <kbd>^L</kbd> at the empty filter prompt. It's possible to change the match criteria and re-apply the last filter.
