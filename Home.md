@@ -74,13 +74,22 @@ Sessions can be loaded dynamically from within a running `nnn` instance, or with
 
 ## Filters
 
-Filters are strings to find matching entries in the current directory instantly (_search-as-you-type_). There is a [program option](https://github.com/jarun/nnn/wiki/Usage#command-line-options) to switch to regex filters. Matches are case-insensitive by default.
+Filters are strings to find matching entries in the current directory instantly (_search-as-you-type_). There is a [program option](https://github.com/jarun/nnn/wiki/Usage#command-line-options) to switch to regex filters. Matches are case-insensitive by default. In each context the last filter is persisted at runtime or in saved sessions.
 
-To modify match criteria at runtime:
-- toggle between string and regex: press <kbd>/</kbd> at empty filter prompt
-- toggle case sensitivity: press <kbd>:</kbd> at empty filter prompt
+Special keys at filter prompt:
 
-In each context the last filter is persisted at runtime or in saved sessions, and can be accessed with <kbd>^L</kbd> at the empty filter prompt. It's possible to change the match criteria and re-apply the last filter.
+| Key | Function |
+|:---:| --- |
+| <kbd>/</kbd> | Toggle between string and regex _(at empty prompt)_ |
+| <kbd>:</kbd> | Toggle case-sensitivity _(at empty prompt)_ |
+| <kbd>^L</kbd> | Clear filter (_if non-empty_) OR apply last filter _(at empty prompt)_ |
+| <kbd>?</kbd> | Show help and config screen _(at empty prompt)_ |
+| <kbd>]</kbd> | Show command prompt _(at empty prompt)_ |
+| <kbd>=</kbd> | Launch an application _(at empty prompt)_ |
+| <kbd>;</kbd> | Run a plugin by its key _(at empty prompt)_ |
+| <kbd>,</kbd> | Pin current directory _(at empty prompt)_ |
+| <kbd>^char</kbd> | Usual keybind functionality |
+| <kbd>Esc</kbd> | Exit filter prompt but skip dir refresh |
 
 Common regex use cases:
 - to list all matches starting with the filter expression, start with a `^` (caret)
@@ -174,22 +183,6 @@ The command prompt understands environment variables (like `$PWD`) and aliases (
 The special variable `$nnn` denotes the hovered file name. It is accessible from the command prompt or a spawned shell.
 
 All binary questions are confirmed by <kbd>y</kbd> or <kbd>Y</kbd>.
-
-The filter prompt interprets the following keys specially:
-
-| Key | Function |
-|:---:| --- |
-| <kbd>^char</kbd> | Usual keybind functionality |
-| <kbd>Esc</kbd> | Exit filter prompt, but don't redraw |
-| <kbd>^L</kbd> | Clear filter OR apply last filter _(at empty prompt)_ |
-| <kbd>\\</kbd> | String to regex filter switch _(at empty prompt)_ |
-| <kbd>/</kbd> | Regex to string filter switch _(at empty prompt)_ |
-| <kbd>:</kbd> | Toggle filter case-sensitivity _(at empty prompt)_ |
-| <kbd>?</kbd> | Show help and config screen _(at empty prompt)_ |
-| <kbd>]</kbd> | Show command prompt _(at empty prompt)_ |
-| <kbd>=</kbd> | Launch an application _(at empty prompt)_ |
-| <kbd>;</kbd> | Run a plugin by its key _(at empty prompt)_ |
-| <kbd>,</kbd> | Pin current directory _(at empty prompt)_ |
 
 ## File size
 
