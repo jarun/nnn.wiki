@@ -1,6 +1,6 @@
 ## Configuration
 
-There is no config file. Associated files are located at
+There is no config file. Associated files are at
 
     ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/
 
