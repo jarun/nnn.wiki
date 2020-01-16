@@ -49,20 +49,18 @@ The `nnn` way is to work with multiple contexts for repetitive workflows. E.g.,
 
 It's possible to simulate dual pane too! Any number of `nnn` instances can be opened simultaneously using a terminal multiplexer. For example, to open 2 instances or a dual pane mode in [`dvtm`](https://github.com/martanne/dvtm), run:
 
-    dvtm -m '\\' n n
+    dvtm n n
 
 You can also have an alias:
 
-    alias n2="dvtm -m '\\\' n n"
+    alias n2="dvtm n n"
 
 or a Bash function to handle arguments:
 
     n2()
     {
-        dvtm -m '\\' "nnn -nr $@" "nnn -nr $@"
+        dvtm "nnn -nr $@" "nnn -nr $@"
     }
-
-**Note:** The `dvtm` MOD key is redefined to <kbd>\\</kbd> as the default one (<kbd>^G</kbd>) is also an `nnn` shortcut.
 
 ## Sessions
 
