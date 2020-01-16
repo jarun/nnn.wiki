@@ -59,7 +59,7 @@ or a Bash function to handle arguments:
 
     n2()
     {
-        dvtm -m '\\' "nnn -firs $@" "nnn -firs $@"
+        dvtm -m '\\' "nnn -nr $@" "nnn -nr $@"
     }
 
 **Note:** The `dvtm` MOD key is redefined to <kbd>\\</kbd> as the default one (<kbd>^G</kbd>) is also an `nnn` shortcut.
