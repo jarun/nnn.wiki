@@ -8,7 +8,6 @@ There is no config file. Associated files are at
 
 | Example `export` | Description |
 | --- | --- |
-| `NNN_OPENER="/path/to/custom/opener"` | custom opener (see plugin `nuke`) |
 | `NNN_BMS='d:~/Documents;D:~/Docs archive/'` | key-bookmark pairs [max 10] |
 | `NNN_PLUG='o:fzopen;m:nmount;x:_chmod +x $nnn'` | key-plugin (or cmd) pairs [max 15] |
 | `NNN_USE_EDITOR=1` | text in `$VISUAL` (else `$EDITOR`, vi) |
@@ -16,10 +15,7 @@ There is no config file. Associated files are at
 | `NNN_ARCHIVE="\\.(7z\|bz2\|gz\|tar\|tgz\|zip)$"` | archives [default: bzip2, (g)zip, tar]
 | `NNN_SSHFS_OPTS='sshfs -o reconnect,idmap=user'` | custom SSHFS cmd |
 | `NNN_RCLONE_OPTS='rclone mount --read-only'` | custom rclone cmd |
-| `NNN_IDLE_TIMEOUT=300` | idle secs to lock term [default: off] |
 | `NNN_TRASH=1` | use desktop Trash [default: delete] |
-
-Note: A CLI-only opener (program option `-c`) takes precedence over `NNN_USE_EDITOR`.
 
 ## Command-line options
 
