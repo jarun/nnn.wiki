@@ -31,8 +31,9 @@ optional args:
  -a      use access time
  -A      no dir auto-select
  -b key  open bookmark key
- -c      cli-only opener
+ -c      cli-only opener (overrides -e)
  -d      detail mode
+ -e      text in $VISUAL ($EDITOR/vi)
  -E      use EDITOR for undetached edits
  -g      regex filters [default: string]
  -H      show hidden files
@@ -45,6 +46,7 @@ optional args:
  -R      no rollover at edges
  -s name load session by name
  -S      du mode
+ -t secs timeout to lock
  -v      version sort
  -V      show version
  -x      notis, sel to system clipboard
