@@ -82,8 +82,6 @@ It has 2 methods to convert PDF to text. Please go through the script for the de
 
 ## Text file in new tab/window
 
-    export NNN_USE_EDITOR=1
-
 Set up a script (say `ewrap`) to open the editor in a new `xfce4-terminal` tab (you may want to change the terminal and the editor in the sample snippet below):
 
 ```
@@ -98,6 +96,8 @@ Make `ewrap` executable and drop it somewhere in your `$PATH`.
 Set `$VISUAL` (or `$EDITOR` if you don't have `$VISUAL`) to `ewrap`:
 
     export VISUAL=ewrap
+
+Start `nnn` with the program option `-e`. If you are using `nuke` as opener modify it to use `ewrap` for text files.
 
 It's _**important**_ to use the program option `-E` with detached editing enabled. `nnn` internal operations which need to wait for the editor (like batch rename, copy/move as) wouldn't work as usual because the control returns to `nnn` after the terminal emulator is spawned. To avoid this, set `$VISUAL` as above and `$EDITOR` to a CLI editor (like `vim`). The program option forces `$EDITOR` to be used for internal operations (overriding `$VISUAL` which takes precedence otherwise).
 
