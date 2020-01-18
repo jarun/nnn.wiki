@@ -63,14 +63,15 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
          Dn j  Down              PgDn ^D  Scroll down
          Lt h  Parent            ~ ` @ -  HOME, /, start, last
      Ret Rt l  Open                    '  First file
-         g ^A  Top                     .  Toggle hidden
+         g ^A  Top                  . F5  Toggle hidden
          G ^E  End                     0  Lock terminal
          b ^/  Bookmark key            ,  Pin CWD
           1-4  Context 1-4        (B)Tab  Cycle context
             /  Filter                 ^N  Nav-as-you-type toggle
           Esc  Exit prompt            ^L  Redraw/clear prompt
             ?  Help, conf             ^G  QuitCD
-         Q ^Q  Quit                    q  Quit context
+            q  Quit context            Q  Quit with err
+           ^Q  Quit
  FILES
          o ^O  Open with...            n  Create new/link
          f ^F  File details            d  Detail view toggle
