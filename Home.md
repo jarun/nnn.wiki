@@ -148,13 +148,7 @@ An special variable may be handy:
 
 so you can easily handle files together (**even at the `nnn` command prompt!**):
 
-    # bash/zsh
-    ls -ltr $(sel)
-    xargs -0 vimdiff < $(sel) // compare 2 selected files
-
-    # fish
-    ls -ltr (sel)
-    xargs -0 vimdiff < (sel) // compare 2 selected files
+    xargs -0 ls -l < $sel // compare 2 selected files
 
 ## Prompts
 
