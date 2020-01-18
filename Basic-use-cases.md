@@ -207,7 +207,7 @@ The above host `phone` will be mounted at `${XDG_CONFIG_HOME:-$HOME/.config}/nnn
 
 If you need to pass options to the `sshfs` command, you can do so:
 
-    export NNN_SSHFS_OPTS='sshfs -o reconnect,idmap=user,cache_timeout=3600'
+    export NNN_SSHFS='sshfs -o reconnect,idmap=user,cache_timeout=3600'
 
 The options must be preceded by `sshfs` and comma-separated without any space between them.
 
@@ -217,7 +217,7 @@ The remote needs to be [configured and authenticated](https://rclone.org/docs/) 
 
 Like SSHFS, if you need to pass options, use the dedicated environment variable:
 
-    export NNN_RCLONE_OPTS='rclone mount --read-only --no-checksum'
+    export NNN_RCLONE='rclone mount --read-only --no-checksum'
 
 A maximum of 5 flags can be passed.
 
