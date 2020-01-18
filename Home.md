@@ -149,12 +149,12 @@ An special variable may be handy:
 so you can easily handle files together (**even at the `nnn` command prompt!**):
 
     # bash/zsh
-    ls -ltr $(nsel)
+    ls -ltr $(sel)
     xargs -0 vimdiff < $(sel) // compare 2 selected files
 
     # fish
-    ls -ltr (nsel)
-    xargs -0 vimdiff < (nsel) // compare 2 selected files
+    ls -ltr (sel)
+    xargs -0 vimdiff < (sel) // compare 2 selected files
 
 ## Prompts
 
