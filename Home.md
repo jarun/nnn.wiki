@@ -138,35 +138,23 @@ Use the [program option](https://github.com/jarun/nnn/wiki/Usage#command-line-op
 
 Many plugins use this method. The file paths are `NUL`-terminated, so additional processing is required to make them usable.
 
-To get a space-separated list of the file paths in selection:
+To run `ls -l` on the file paths in selection:
 
-    xargs -0 echo < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection"
+    xargs -0 ls -l < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection"
 
-To get a newline-separated list of the file paths in selection:
+An special variable may be handy:
 
-    # bash/zsh
-    ls -ltr "$(tr '\0' '\n' < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection")"
-
-    # fish
-    ls -ltr (tr '\0' '\n' < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection")
-
-An alias may be handy, e.g. when you want to copy selection at the _run a command_ prompt:
-
-    alias nsel="tr '\0' '\n' < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection""
+    export sel=${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection
 
 so you can easily handle files together (**even at the `nnn` command prompt!**):
 
     # bash/zsh
     ls -ltr $(nsel)
-    vimdiff $(nsel) // compare 2 selected files
+    xargs -0 vimdiff < $(sel) // compare 2 selected files
 
     # fish
     ls -ltr (nsel)
-    vimdiff (nsel) // compare 2 selected files
-
-To get the list in a file:
-
-    nsel > out.txt
+    xargs -0 vimdiff < (nsel) // compare 2 selected files
 
 ## Prompts
 
