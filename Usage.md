@@ -11,10 +11,10 @@ There is no config file. Associated files are at
 | `NNN_OPENER="/path/to/custom/opener"` | custom opener (see plugin `nuke`) |
 | `NNN_BMS='d:~/Documents;D:~/Docs archive/'` | key-bookmark pairs [max 10] |
 | `NNN_PLUG='o:fzopen;m:nmount;x:_chmod +x $nnn'` | key-plugin (or cmd) pairs [max 15] |
-| `NNN_CONTEXT_COLORS='1234'` | context colors [default: '4444' (blue)] |
+| `NNN_COLORS='1234'` | context colors [default: '4444' (blue)] |
 | `NNN_ARCHIVE="\\.(7z\|bz2\|gz\|tar\|tgz\|zip)$"` | archives [default: bzip2, (g)zip, tar]
-| `NNN_SSHFS_OPTS='sshfs -o reconnect,idmap=user'` | custom SSHFS cmd |
-| `NNN_RCLONE_OPTS='rclone mount --read-only'` | custom rclone cmd |
+| `NNN_SSHFS='sshfs -o reconnect,idmap=user'` | custom SSHFS cmd |
+| `NNN_RCLONE='rclone mount --read-only'` | custom rclone cmd |
 | `NNN_TRASH=1` | use desktop Trash [default: delete] |
 
 ## Command-line options
