@@ -194,7 +194,7 @@ Host *
     ServerAliveInterval 300
     ServerAliveCountMax 2
 
-Host mobile
+Host phone
     HostName 192.168.43.1
     User u0_a117
     Port 8022
