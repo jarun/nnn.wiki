@@ -33,7 +33,7 @@ Stripped binary (or script) size & memory usage of `nnn` and some other popular 
 <b>  650K</b>  139720  <b>91220</b>   8460 S   1.1   ranger
 <b>    1M</b>   50496  <b>15328</b>   4076 S   0.2   vifm
 <b>    1M</b>   72152  <b>12468</b>   7336 S   0.2   mc
-<b>   65K</b>   15740  <b> 4348</b>   2460 S   0.1   nnn -S
+<b>   71K</b>   15740  <b> 4348</b>   2460 S   0.1   nnn -S
 </pre>
 
 ## nnn vs. ls
