@@ -104,7 +104,7 @@ Use the program option `-x`.
 
 ## Compile with PCRE lib
 
-Install the PCRE development library and set the Makefile variable `O_PCRE`. On Ubuntu:
+Install the PCRE development library and set the Makefile variable `O_PCRE`. On Ubuntu 18.04:
 
     sudo apt install libpcre3-dev
     make O_PCRE=1 strip
@@ -119,7 +119,7 @@ Set the Makefile variable `O_NORL`:
 
 The following procedure is tested on Ubuntu 16.04 amd64 for the **`norl`** target.
 
-1. Install the GPM development library.
+1. Install the GPM development library. On Ubuntu 18.04:
 
        sudo apt install libgpm-dev
 2. Compile the package.
