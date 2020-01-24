@@ -92,11 +92,9 @@ Webpage: https://github.com/jarun/nnn
 
 #### Installation
 
-- Install the packages `libncurses-devel` and `libreadline-devel`
-- Get `nnn` source
-- Compile the package
+Install the packages `libncurses-devel` and `libreadline-devel` and compile `nnn`:
 
-      make strip install
+    make strip install
 
 #### Copy to Windows clipboard
 
