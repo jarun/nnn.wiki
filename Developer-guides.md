@@ -109,7 +109,7 @@ Install libpcre development library and set the Makefile variable `O_PCRE`. On U
     sudo apt install libpcre3-dev
     make O_PCRE=1 strip
 
-## Drop readline
+## Compile out readline
 
 Set the Makefile variable `O_NORL`:
 
