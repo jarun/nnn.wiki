@@ -117,18 +117,15 @@ Set the Makefile variable `O_NORL`:
 
 ## Compile statically
 
-The following procedure is tested on Ubuntu 16.04 amd64 for the **`norl`** target.
+Install the GPM development library and set the Makefile variable `O_STATIC`. On Ubuntu 16.04:
 
-1. Install the GPM development library. On Ubuntu 18.04:
+    sudo apt install libgpm-dev
+    make O_STATIC=1 O_NORL=1 strip
 
-       sudo apt install libgpm-dev
-2. Compile the package.
+Verify the binary.
 
-       make O_STATIC=1 O_NORL=1 strip
-3. Verify the binary.
-
-       file nnn
-       nnn: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), statically linked, for GNU/Linux 2.6.32, BuildID[sha1]=1be54d27687f83cf42393dd59dba2723798956de, stripped
+    file nnn
+    nnn: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), statically linked, for GNU/Linux 2.6.32, BuildID[sha1]=1be54d27687f83cf42393dd59dba2723798956de, stripped
 
 ## Compile out locale
 
