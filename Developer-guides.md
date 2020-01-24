@@ -102,14 +102,18 @@ Webpage: https://github.com/jarun/nnn
 
 Use the program option `-x`.
 
-## Compile out locale
+## Compile with PCRE lib
 
-Makefile variable `O_NOLOC=1` drops locale support. Use it only if locale support is not required. The binary delivers the most optimal resource usage with `nnn`:
+Install libpcre development library and set the Makefile variable `O_PCRE`. On Ubuntu:
 
-```
-  PID USER      PR  NI    VIRT    RES    SHR S  %CPU %MEM     TIME+ COMMAND
- 6954 user      20   0   11904   2856   2044 S   0.0  0.0   0:00.03 nnn -firs
-```
+    sudo apt install libpcre3-dev
+    make O_PCRE=1 strip
+
+## Compile out readline
+
+Set the Makefile variable `O_NORL`:
+
+    make O_NORL=1 strip
 
 ## Compile statically
 
@@ -125,6 +129,15 @@ The following procedure is tested on Ubuntu 16.04 amd64 for the **`norl`** targe
 
        file nnn
        nnn: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), statically linked, for GNU/Linux 2.6.32, BuildID[sha1]=1be54d27687f83cf42393dd59dba2723798956de, stripped
+
+## Compile out locale
+
+Makefile variable `O_NOLOC=1` drops locale support. Use it only if locale support is not required. The binary delivers the most optimal resource usage with `nnn`:
+
+```
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU %MEM     TIME+ COMMAND
+ 6954 user      20   0   11904   2856   2044 S   0.0  0.0   0:00.03 nnn -firs
+```
 
 ## Cross-compile for Android
 
