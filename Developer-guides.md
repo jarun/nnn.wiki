@@ -116,7 +116,7 @@ Set the Makefile variable `O_NORL`:
 Install the GPM development library and set the Makefile variable `O_STATIC`. On Ubuntu 16.04:
 
     sudo apt install libgpm-dev
-    make O_STATIC=1 O_NORL=1 strip
+    make O_STATIC=1 strip
 
 Verify the binary.
 
