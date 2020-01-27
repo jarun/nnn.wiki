@@ -152,11 +152,9 @@ so you can easily handle files together (**even at the `nnn` command prompt!**):
 
 ## Prompts
 
-The prompts (except the filter prompt) support some bash-like command-line shortcuts - <kbd>^A</kbd> (or <kbd>Home</kbd>), <kbd>^E</kbd> (or <kbd>End</kbd>), <kbd>^U</kbd>.
+The prompts (except the filter prompt) support readline-like command-line shortcuts. <kbd>Enter</kbd> or <kbd>^D</kbd> at the empty prompt (except the filter prompt) exits the prompt.
 
-Key <kbd>^L</kbd> clears and <kbd>Esc</kbd> exits all prompts (except the command prompt).
-
-To exit the command prompt, clear the input and press <kbd>Enter</kbd>. When compiled with libreadline, <kbd>^D</kbd> works too.
+Key <kbd>^L</kbd> clears and <kbd>Esc</kbd> exits all prompts.
 
 The command prompt understands environment variables (like `$PWD`) and aliases (if your shell supports) (how to set one for the [selection list](https://github.com/jarun/nnn/wiki/Basic-use-cases#grab-selection-manually)). To fuzzy-select commands from your shell history at the command prompt and issue them after editing (like [fc](http://manpages.ubuntu.com/manpages/bionic/man1/fc.1posix.html)), copy the plugin `fzhist` (as `h` maybe?) in your `$PATH`.
 
