@@ -23,7 +23,7 @@ On context creation, the state of the previous context is copied. Each context r
 
 ### Context-specific color
 
-Each context can have its own directory color specified in `NNN_CONTEXT_COLORS`.
+Each context can have its own directory color specified in `NNN_COLORS`.
 
 | Code | Color |
 |:---:| --- |
