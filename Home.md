@@ -118,7 +118,7 @@ A selection can be edited, copied, moved, removed, archived or linked. Example w
 
 - add files from source dirs (you can select files from multiple dirs in `nnn`) to selection
 - navigate to a target directory
-- use <kbd>P</kbd> (cp) or <kbd>V</kbd> (mv) to copy or move the selected files
+- use <kbd>^P</kbd> (cp) or <kbd>^V</kbd> (mv) to copy or move the selected files
 
 Absolute paths of the selected files are copied to `.selection` file in the config directory.
 
