@@ -106,7 +106,7 @@ To start in _nav-as-you-type_ mode, use the relevant [program option](https://gi
 
 ## Selection
 
-`nnn` allows file selection across directories and contexts.
+`nnn` allows file selection across directories and contexts!
 
 There are 3 groups of [keybinds](https://github.com/jarun/nnn/wiki/Usage#keyboard-and-mouse) to add files to selection:
 
