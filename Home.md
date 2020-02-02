@@ -152,6 +152,23 @@ so you can easily handle files together (**even at the `nnn` command prompt!**):
 
     xargs -0 ls -l < $sel // compare 2 selected files
 
+## List files
+
+`nnn` can start in a mode where it displays a list of files you give it as input. You can give it either relative or absolute path, but they must be separated by `\0` (NULL byte). The input doesn't need to be terminated by NULL. `nnn` will only accept up to 65,536 paths and will read no more than 256 MiB of input.
+
+You start `nnn` in this mode by writing to its standard input.
+You can give it the output of another command, for example listing files in current directory larger than 1M:
+
+    find -maxdepth 1 -size +1M -print0 | nnn
+
+or you can give it a preexisting list from a file:
+
+    nnn < files.txt
+
+A temporary directory will be created containing symlinks to the given paths. Any action performed on these symlinks will be performed _only_ on their targets, after which they might become invalid.
+
+Even though the term "files" was used, anything can be given as long as it's a valid path. Invalid paths will be ignored.
+
 ## Prompts
 
 The prompts (except the filter prompt) support readline-like command-line shortcuts. <kbd>Enter</kbd> or <kbd>^D</kbd> at the empty prompt (except the filter prompt) exits the prompt.
