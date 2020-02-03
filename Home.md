@@ -21,7 +21,7 @@ Contexts serve the purpose of exploring multiple directories simultaneously. 4 c
 
 On context creation, the state of the previous context is copied. Each context remembers its last visited directory.
 
-### Context-specific color
+### Context color
 
 Each context can have its own directory color specified in `NNN_COLORS`.
 
