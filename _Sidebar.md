@@ -4,7 +4,7 @@
 
 Concepts:
 - [[Contexts|https://github.com/jarun/nnn/wiki#contexts]]
-  - [[Context-specific color|https://github.com/jarun/nnn/wiki#context-specific-color]]
+  - [[Context color|https://github.com/jarun/nnn/wiki#context-color]]
   - [[Dual pane|https://github.com/jarun/nnn/wiki#dual-pane]]
 - [[Sessions|https://github.com/jarun/nnn/wiki#sessions]]
 - [[Filters|https://github.com/jarun/nnn/wiki#filters]]
