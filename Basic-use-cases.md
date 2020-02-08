@@ -143,7 +143,7 @@ If you are a sudoer, open a new instance of `nnn` from the built-in prompt with 
 
 You can also have a short and sweet (but powerful) alias (which also works at the `nnn` prompt):
 
-    alias N='sudo nnn -dHi'
+    alias N='sudo -E nnn -dHn'
 
 ## File picker
 
