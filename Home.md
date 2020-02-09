@@ -168,7 +168,7 @@ or you can redirect a list from a file:
 
 A temporary directory will be created containing symlinks to the given paths. Any action performed on these symlinks will be performed _only_ on their targets, after which they might become invalid.
 
-Though the term "files" is used, any input is valid as long as it's a valid path. **Invalid paths will be ignored.**
+Though the term "files" is used, any input is valid as long as it's a valid path. **Invalid paths are ignored.**
 
 ## Prompts
 
