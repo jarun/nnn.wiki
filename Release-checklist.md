@@ -7,4 +7,4 @@
 7. Update `CHANGELOG`
 8. Create signed tag and push to GitHub
 9. Create a GitHub release and populate the release notes from `CHANGELOG`
-10. Run `make sign` to upload the signature for the source package
+10. Run `make upload-local` to upload source package signature and static binary
