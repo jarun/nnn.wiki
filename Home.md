@@ -96,7 +96,7 @@ Common regex use cases:
 
 ### Limitation
 
--  Use regex for case-sensitive filtering with wide chars as the function `strcasestr` (used for string filters) is locale dependent.
+-  Use regex for case-sensitive filtering with wide chars as the function `strcasestr` (used for string filters) does not work with multibyte locales ([more info](https://www.gnu.org/software/libunistring/manual/libunistring.html#char-_002a-strings)).
 
 ## Navigate-as-you-type
 
