@@ -94,6 +94,10 @@ Common regex use cases:
 - type `\.mkv` to list all MKV files
 - use `.*` to match any character (_sort of_ fuzzy search)
 
+### Limitation
+
+- Case-sensitive string filters with wide chars does not work because the function `strcasestr` is locale dependent. Use regex filters for this purpose.
+
 ## Navigate-as-you-type
 
 In this mode directories are opened in filter mode, allowing continuous navigation. Works best with the **arrow keys**.
