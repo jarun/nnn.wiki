@@ -16,7 +16,7 @@ Concepts:
 - [[File size|https://github.com/jarun/nnn/wiki#file-size]]
 - [[File indicators|https://github.com/jarun/nnn/wiki#file-indicators]]
 - [[Status bar symbols|https://github.com/jarun/nnn/wiki#status-bar-symbols]]
-- [[Design considerations|https://github.com/jarun/nnn/wiki#design-considerations]]
+- [[Design factors|https://github.com/jarun/nnn/wiki#design-factors]]
 
 Usage:
 - [[Configuration|https://github.com/jarun/nnn/wiki/Usage#configuration]]
