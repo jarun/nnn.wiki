@@ -75,6 +75,7 @@ Developer:
 - [[Compile on Cygwin|https://github.com/jarun/nnn/wiki/Developer-guides#compile-on-cygwin]]
 - [[Compile with PCRE lib|https://github.com/jarun/nnn/wiki/Developer-guides#compile-with-pcre-lib]]
 - [[Compile out readline|https://github.com/jarun/nnn/wiki/Developer-guides#compile-out-readline]]
+- [[Compile out mouse|https://github.com/jarun/nnn/wiki/Developer-guides#compile-out-mouse]]
 - [[Compile statically|https://github.com/jarun/nnn/wiki/Developer-guides#compile-statically]]
 - [[Compile out locale|https://github.com/jarun/nnn/wiki/Developer-guides#compile-out-locale]]
 - [[Cross-compile for Android|https://github.com/jarun/nnn/wiki/Developer-guides#cross-compile-for-android]]
