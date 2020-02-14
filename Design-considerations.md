@@ -14,7 +14,7 @@ Here's a list of the design decisions driving the core `nnn` program:
 - Analyze disk usage within the same filesystem, do not follow symbolic links
 - Case-insensitive alphabetic content listing instead of all uppercase first
 - Directories first in all modes (even in disk usage analyzer mode)
-- Case-insensitive version sort as default
+- Case-insensitive version sort
 - No navigation restriction with relative paths (let permissions handle it)
 - Directory updates are disabled in the following modes:
   - disk usage: re-scans are issued on every change in dir
