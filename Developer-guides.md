@@ -107,9 +107,11 @@ Install the PCRE development library and set the Makefile variable `O_PCRE`. On 
 
 ## Compile out readline
 
-Set the Makefile variable `O_NORL`:
-
     make O_NORL=1 strip
+
+## Compile out mouse
+
+    make O_NOMOUSE=1 strip
 
 ## Compile statically
 
@@ -125,12 +127,9 @@ Verify the binary.
 
 ## Compile out locale
 
-Makefile variable `O_NOLOC=1` drops locale support. Use it only if locale support is not required. The binary delivers the most optimal resource usage with `nnn`:
+    make O_NOLOC=1 strip
 
-```
-  PID USER      PR  NI    VIRT    RES    SHR S  %CPU %MEM     TIME+ COMMAND
- 6954 user      20   0   11904   2856   2044 S   0.0  0.0   0:00.03 nnn -firs
-```
+Use it only if locale support is not required.
 
 ## Cross-compile for Android
 
