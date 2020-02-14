@@ -70,7 +70,6 @@ Stats, info:
 - [[From noice to nnn|From noice to nnn]]
 
 Developer:
-- [[Design considerations|Design considerations]]
 - [[Verify sources|https://github.com/jarun/nnn/wiki/Developer-guides#verify-sources]]
 - [[Compile for Pi|https://github.com/jarun/nnn/wiki/Developer-guides#compile-for-pi]]
 - [[Compile on Cygwin|https://github.com/jarun/nnn/wiki/Developer-guides#compile-on-cygwin]]
