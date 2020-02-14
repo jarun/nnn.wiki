@@ -8,6 +8,7 @@ There is no config file. Associated files are at
 
 | Example `export` | Description |
 | --- | --- |
+| `NNN_OPTS="cEnrx"` | binary options to pass to `nnn` |
 | `NNN_OPENER="/path/to/custom/opener"` | custom opener (see plugin `nuke`) |
 | `NNN_BMS='d:~/Documents;D:~/Docs archive/'` | key-bookmark pairs [max 10] |
 | `NNN_PLUG='o:fzopen;m:nmount;x:_chmod +x $nnn'` | key-plugin (or cmd) pairs [max 15] |
