@@ -221,7 +221,7 @@ The minimum file size unit is byte (B). The rest are K, M, G, T, P, E, Z, Y (pow
 
 ## Design factors
 
-`nnn` (the core C utility) is, generally speaking, _feature-restricted_. If you are looking for a file manager with tons of fancy features notwithstanding memory consumption and performance, you should look somewhere else. `nnn` includes features which you _really_ need so it can remain light enough to finish your workflow accurately before your train of thought is lost. And the workflows should remain simple enough so you don't even notice the involvement of the file manager.
+`nnn` (the core C utility) is, generally speaking, _feature-restricted_. If you are looking for a file manager with tons of fancy features notwithstanding memory consumption and performance, you should look somewhere else. `nnn` includes features which you _really_ need so it can remain light enough to finish your workflow accurately before your train of thought is lost. And the workflows should remain simple and distraction-free.
 
 `nnn` supports [plugins](https://github.com/jarun/nnn/tree/master/plugins) to extend capabilities for specific use cases.
 
