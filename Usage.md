@@ -107,8 +107,11 @@ Notes:
 
 ## Help
 
-    $ nnn -h
-    $ man nnn
+```sh
+nnn -h
+man nnn
+```
+
 To lookup keyboard shortcuts at runtime, press <kbd>?</kbd>.
 
     user1: How it compares to Midnight Commander ?
