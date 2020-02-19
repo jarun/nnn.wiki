@@ -48,6 +48,9 @@ How to:
 - [[Hidden files on top|https://github.com/jarun/nnn/wiki/Basic-use-cases#hidden-files-on-top]]
 - [[Disable bold fonts|https://github.com/jarun/nnn/wiki/Basic-use-cases#disable-bold-fonts]]
 
+Power features:
+- [[Power features 1|https://github.com/jarun/nnn/wiki/Power-features-1]]
+
 Advanced:
 - [[Customize keybinds|https://github.com/jarun/nnn/wiki/Advanced-use-cases#customize-keybinds]]
 - [[CLI-only opener|https://github.com/jarun/nnn/wiki/Advanced-use-cases#cli-only-opener]]
