@@ -2,7 +2,9 @@
 
 Set environment variable `NNN_BMS` as a string of `key_char:location` pairs (max 10) separated by semicolons (`;`):
 
-    export NNN_BMS='d:~/Documents;u:/home/user/Cam Uploads;D:~/Downloads/'
+```sh
+export NNN_BMS='d:~/Documents;u:/home/user/Cam Uploads;D:~/Downloads/'
+```
 
 **Note:** To jump back and forth a specific directory during a session, you can pin the directory (key <kbd>,</kbd>). Visit it anytime using the Bookmark key followed by <kbd>,</kbd>. If a directory is pinned, the Bookmark key lists `,` as well.
 
@@ -42,7 +44,7 @@ The following procedure uses `imgsxiv` plugin and `dmenu` (`zenity` can replace 
 
 Save `sxiv` key-handler `~/.config/sxiv/exec/key-handler` with the following content:
 
-```
+```sh
 #!/usr/bin/env sh
 
 # ^X-^R: prompt for new image name (needs `dmenu`) and `mv`
@@ -84,7 +86,7 @@ It has 2 methods to convert PDF to text. Please go through the script for the de
 
 Set up a script (say `ewrap`) to open the editor in a new `xfce4-terminal` tab (you may want to change the terminal and the editor in the sample snippet below):
 
-```
+```sh
 #!/usr/bin/env sh
 
 # Remove option --tab for new window
@@ -119,7 +121,9 @@ There are several ways to run commands from `nnn`:
 
 If you use `!` to spawn a shell in the current directory and your shell is bash or zsh, it could be nice to add: 
 
-    [ -n "$NNNLVL" ] && PS1="N$NNNLVL $PS1"
+```sh
+[ -n "$NNNLVL" ] && PS1="N$NNNLVL $PS1"
+```
 
 To your shell's rc. This will have your prompt indicate that you are within a shell that will return you to nnn when you are done.
 
@@ -143,7 +147,9 @@ If you are a sudoer, open a new instance of `nnn` from the built-in prompt with 
 
 You can also have a short and sweet (but powerful) alias (which also works at the `nnn` prompt):
 
-    alias N='sudo -E nnn -dHn'
+```sh
+alias N='sudo -E nnn -dHn'
+```
 
 ## File picker
 
@@ -161,22 +167,22 @@ Ways to pick files:
 
 Example picker mode use cases:
 
-```
+```sh
 // list some files
-$ ls -l $(nnn -p -)
+ls -l $(nnn -p -)
 -rw-rw-r-- 1 vaio vaio 14722 Jul 10 07:24 /home/vaio/GitHub/nnn/CHANGELOG
 -rw-rw-r-- 1 vaio vaio  1472 Jul  7 21:49 /home/vaio/GitHub/nnn/LICENSE
 -rw-rw-r-- 1 vaio vaio  1697 Jul 10 07:24 /home/vaio/GitHub/nnn/Makefile
 ```
 
-```
+```sh
 // Attach some files and send a mail
-$ neomutt -a $(nnn -p -) ...
+neomutt -a $(nnn -p -) ...
 ```
 
-```
+```sh
 // append some files to MOC playlist
-$ mocp -a $(nnn -p -)
+mocp -a $(nnn -p -)
 ```
 
 ## Remote mounts
@@ -207,7 +213,9 @@ The above host `phone` will be mounted at `${XDG_CONFIG_HOME:-$HOME/.config}/nnn
 
 If you need to pass options to the `sshfs` command, you can do so:
 
-    export NNN_SSHFS='sshfs -o reconnect,idmap=user,cache_timeout=3600'
+```sh
+export NNN_SSHFS='sshfs -o reconnect,idmap=user,cache_timeout=3600'
+```
 
 The options must be preceded by `sshfs` and comma-separated without any space between them.
 
@@ -217,7 +225,9 @@ The remote needs to be [configured and authenticated](https://rclone.org/docs/) 
 
 Like SSHFS, if you need to pass options, use the dedicated environment variable:
 
-    export NNN_RCLONE='rclone mount --read-only --no-checksum'
+```sh
+export NNN_RCLONE='rclone mount --read-only --no-checksum'
+```
 
 A maximum of 5 flags can be passed.
 
@@ -237,7 +247,9 @@ The unmount option (which also unmounts mounted archives BTW) works in 2 ways:
 ## Take quick notes
 Open your note file OR directory (if your editor supports opening a dir like `vim`) in your favourite editor like a plugin (see plugin docs for more info):
 
-    export NNN_PLUG=n:-_vim /home/vaio/Dropbox/Public/Docs/Notes/note*
+```sh
+export NNN_PLUG=n:-_vim /home/vaio/Dropbox/Public/Docs/Notes/note*
+```
 
 Tip: To keep the file synced across systems you may want to specify a file synced by a cloud storage service or stored in a network share.
 
@@ -269,7 +281,9 @@ To create symbolic or hard links in batch:
 
 To show all files starting with dot (`.`, hidden files on Linux):
 
-    export LC_COLLATE="C"
+```sh
+export LC_COLLATE="C"
+```
 
 ## Disable bold fonts
 
