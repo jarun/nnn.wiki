@@ -49,18 +49,24 @@ The `nnn` way is to work with multiple contexts for repetitive workflows. E.g.,
 
 It's possible to simulate dual pane too! Any number of `nnn` instances can be opened simultaneously using a terminal multiplexer. For example, to open 2 instances or a dual pane mode in [`dvtm`](https://github.com/martanne/dvtm), run:
 
-    dvtm n n
+```sh
+dvtm n n
+```
 
 You can also have an alias:
 
-    alias n2="dvtm n n"
+```sh
+alias n2="dvtm n n"
+```
 
 or a Bash function to handle arguments:
 
-    n2()
-    {
-        dvtm "nnn -nr $@" "nnn -nr $@"
-    }
+```sh
+n2()
+{
+    dvtm "nnn -nr $@" "nnn -nr $@"
+}
+```
 
 ## Sessions
 
@@ -146,15 +152,21 @@ Many plugins use this method. The file paths are `NUL`-terminated, so additional
 
 To run `ls -l` on the file paths in selection:
 
-    xargs -0 ls -l < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection"
+```sh
+xargs -0 ls -l < "${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection"
+```
 
 An special variable may be handy:
 
-    export sel=${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection
+```sh
+export sel=${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection
+```
 
 so you can easily handle files together (**even at the `nnn` command prompt!**):
 
-    xargs -0 ls -l < $sel // compare 2 selected files
+```sh
+xargs -0 ls -l < $sel // compare 2 selected files
+```
 
 ## List files
 
@@ -164,11 +176,15 @@ Input is limited by 65,536 paths or 256 MiB of input.
 
 Start `nnn` in this mode by writing to its standard input. So the output of another command can be piped to it. For example, to list files in current directory larger than 1M:
 
-    find -maxdepth 1 -size +1M -print0 | nnn
+```sh
+find -maxdepth 1 -size +1M -print0 | nnn
+```
 
 or you can redirect a list from a file:
 
-    nnn < files.txt
+```sh
+nnn < files.txt
+```
 
 A temporary directory will be created containing symlinks to the given paths. Any action performed on these symlinks will be performed _only_ on their targets, after which they might become invalid.
 
