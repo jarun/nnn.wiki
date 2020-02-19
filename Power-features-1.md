@@ -1,4 +1,4 @@
-### 1. Pick files from multiple locations and pass to a command
+### 1. Redirect selection to a command
 
 `nnn` allows users to select a file at a time, a range of files or all files in a directory together. Once you are done selecting, you can run a command on all the files by using the selection file as input:
 
@@ -72,7 +72,7 @@ To edit the file in `$VISUAL` (or `$EDITOR`, or `vi`), hover on the file and pre
 
 The input prompts support several readline-like keys - <kbd>\^A</kbd>, <kbd>\^B</kbd>, <kbd>\^D</kbd>, <kbd>\^E</kbd>, <kbd>\^F</kbd>, <kbd>\^K</kbd>, <kbd>\^U</kbd>, <kbd>\^W</kbd>.
 
-### 8. Running custom commands with hotkeys
+### 8. Run custom commands with hotkeys
 
 `nnn` allows you to run custom commands like plugins. For example, to open a log file in `lnav`, add a plugin-ish key:command pair in your `NNN_PLUG` environment variable:
 
@@ -86,7 +86,7 @@ You can control several aspects while running commands and plugins (e.g., skip d
 
 `lnav` was taken as an example, you can easily open log files in `lnav` by editing the customizable sample opener [`nuke`](https://github.com/jarun/nnn/blob/master/plugins/nuke).
 
-### 9. Selection from multiple locations
+### 9. Select from multiple locations
 
 Unlike other file managers, `nnn` allows selection from multiple directories and contexts!
 
