@@ -1,4 +1,4 @@
-`nnn` is a file manager with many powerful features which may not be apparent immediately to users. However, these can significantly improve your current workflows. Here's the first installment of a 2-part write-up on some of these subtleties and _Easter Eggs_.
+`nnn` is a file manager with many powerful features which may not be apparent immediately. However, these can significantly improve your current workflows. Here's the first installment of a 2-part write-up on some of these subtleties and _Easter Eggs_.
 
 ### 1. Redirect selection to a command
 
