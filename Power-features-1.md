@@ -84,7 +84,7 @@ export NNN_PLUG='l:-_lnav $nnn*'
     
 Press <kbd>;</kbd> (select plugin shortcut) followed by <kbd>l</kbd> to open a log file in `lnav`.
 
-You can control several aspects while running commands and plugins (e.g., skip dir refresh after running a plugin, skip user confirmation after running a command) and even run GUI apps as a plugin. Visit the plugins documentation page of the project for more details.
+You can control several aspects while running commands and plugins (e.g., skip dir refresh after running a plugin, skip user confirmation after running a command) and even run GUI apps as a plugin. Visit [plugins](https://github.com/jarun/nnn/tree/master/plugins) for more details.
 
 `lnav` was taken as an example, you can easily open log files in `lnav` by editing the customizable sample opener [`nuke`](https://github.com/jarun/nnn/blob/master/plugins/nuke).
 
