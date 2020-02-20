@@ -72,7 +72,7 @@ To edit the file in `$VISUAL` (or `$EDITOR`, or `vi`), hover on the file and pre
 
 ### 7. Prompt shortcuts
 
-The native input prompts support several readline-like keys - <kbd>\^A</kbd>, <kbd>\^B</kbd>, <kbd>\^D</kbd>, <kbd>\^E</kbd>, <kbd>\^F</kbd>, <kbd>\^K</kbd>, <kbd>\^U</kbd>, <kbd>\^W</kbd>.
+Even if you compile `nnn` without libreadline, the native input prompts support several readline-like keys - <kbd>\^A</kbd>, <kbd>\^B</kbd>, <kbd>\^D</kbd>, <kbd>\^E</kbd>, <kbd>\^F</kbd>, <kbd>\^K</kbd>, <kbd>\^U</kbd>, <kbd>\^W</kbd>.
 
 ### 8. Run custom commands with hotkeys
 
