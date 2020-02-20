@@ -1,3 +1,5 @@
+`nnn` is a file manager with many powerful features which may not be apparent immediately to users. However, these can significantly improve your current workflows. Here's the first installment of a 2-part write-up on some of these subtleties and _Easter Eggs_.
+
 ### 1. Redirect selection to a command
 
 `nnn` allows users to select a file at a time, a range of files or all files in a directory together. Once you are done selecting, you can run a command on all the files by using the selection file as input:
