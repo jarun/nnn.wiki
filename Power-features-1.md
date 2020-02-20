@@ -86,7 +86,7 @@ Press <kbd>;</kbd> (select plugin shortcut) followed by <kbd>l</kbd> to open a l
 
 You can control several aspects while running commands and plugins (e.g., skip dir refresh after running a plugin, skip user confirmation after running a command) and even run GUI apps as a plugin. Visit [plugins](https://github.com/jarun/nnn/tree/master/plugins) for more details.
 
-`lnav` was taken as an example, you can easily open log files in `lnav` by editing the customizable sample opener [`nuke`](https://github.com/jarun/nnn/blob/master/plugins/nuke).
+Note: `lnav` was taken as an example, you can easily open log files in `lnav` by editing the customizable sample opener [`nuke`](https://github.com/jarun/nnn/blob/master/plugins/nuke).
 
 ### 9. Select from multiple locations
 
