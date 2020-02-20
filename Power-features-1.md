@@ -19,7 +19,9 @@ and simplify the command as:
 ```sh
 xargs -0 ls -l < $sel
 ```
-    
+
+Many plugins work this way!
+
 ### 2. Pin a frequently visited a directory
 
 If you need to repeat a directory repeatedly, you can pin it during a session using the shortcut <kbd>,</kbd>. When you have a pinned directory, pressing the bookmark key (<kbd>b</kbd> or <kbd>\^/</kbd>) will list `,` as the first key:
