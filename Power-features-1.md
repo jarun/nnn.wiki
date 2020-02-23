@@ -44,7 +44,7 @@ Filtering is the `nnn` way to search files in a directory. Did you know it's pos
 
 `nnn` provides you an option to mount archives when you press <kbd>Enter</kbd> on an archive. Press <kbd>m</kbd> to mount the archive and `nnn` will mount the archive and take you to the mountpoint of the mounted archive.
 
-Add some files in the mounted archive, go back to the `nnn` config directory (`${XDG_CONFIG_HOME:-$HOME/.config}/nnn`) and hover on the archive mountpoint. Press <kbd>u</kbd> to unmount the archive and generate a package with the new files. The original package is saved with the extension `.orig`.
+Add some files in the mounted archive, go back to the `nnn` config directory (`${XDG_CONFIG_HOME:-$HOME/.config}/nnn`) and hover on the archive mount point. Press <kbd>u</kbd> to unmount the archive and generate a package with the new files. The original package is saved with the extension `.orig`.
 
 ### 5. Hovered file path in `$nnn`
 
@@ -56,7 +56,7 @@ ls -l "$nnn"
 
 ### 6. Preview and edit files
 
-You can easily edit and view the changes to Markdown, man pages etc. in `nnn`. For this you need to use a CLI-based file opener. You can use plugin `nuke`, an example opener which you can customize to use your preferred apps. To set nuke as the default opener:
+You can easily edit and view the changes to Markdown, man pages etc. in `nnn`. For this you need to use a CLI file opener. You can use plugin [`nuke`](https://github.com/jarun/nnn/blob/master/plugins/nuke), a customizable example opener to specify your preferred apps. To set nuke as the default opener:
 
 ```sh
 export NNN_OPENER=/absolute/path/to/nuke
@@ -64,7 +64,7 @@ export NNN_OPENER=/absolute/path/to/nuke
     
 and start `nnn` as `nnn -c`.
 
-The option `-c` indicates to `nnn` that the opener is a CLI-only opener (note that `nuke` can open files in GUI apps as well; please read the docuemntation in the file).
+The option `-c` indicates to `nnn` that the opener is a CLI-only opener (note that `nuke` can open files in GUI apps as well; please read the documentation in the file).
 
 Now when you press <kbd>Enter</kbd> on a Markdown file `nuke` will try to open it in `glow` or a man page in `man`.
 
