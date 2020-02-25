@@ -69,7 +69,7 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
          g ^A  Top                  . F5  Toggle hidden
          G ^E  End                     0  Lock terminal
          b ^/  Bookmark key            ,  Pin CWD
-          1-4  Context 1-4        (B)Tab  Cycle context
+          1-4  Context 1-4       (Sh)Tab  Cycle context
             /  Filter                 ^N  Nav-as-you-type toggle
           Esc  Exit prompt            ^L  Redraw/clear prompt
             ?  Help, conf              +  Toggle proceed on open
