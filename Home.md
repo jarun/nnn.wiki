@@ -19,7 +19,7 @@ Contexts serve the purpose of exploring multiple directories simultaneously. 4 c
 - other active contexts are underlined
 - rest are inactive
 
-Cycle contexts using <kbd>Tab</kbd> or <kbd>Shift+Tab</kbd>. Use context-specific colors (see below) to distinguish each context.
+Cycle contexts using <kbd>Tab</kbd> or <kbd>Shift+Tab</kbd>. Use context-specific colors (see below) to identify each context easily.
 
 On context creation, the state of the previous context is copied. Each context remembers its last visited directory.
 
