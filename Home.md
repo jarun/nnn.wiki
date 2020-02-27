@@ -93,15 +93,21 @@ Special keys at filter prompt:
 | <kbd>^char</kbd> | Usual keybind functionality |
 | <kbd>Esc</kbd> | Exit filter prompt but skip dir refresh |
 
-Additional special keys in _nav-as-you-type_ mode:
+Additional special keys in _nav-as-you-type_ mode and _empty prompt_:
 
 | Key | Function |
 |:---:| --- |
-| <kbd>]</kbd> | Show command prompt _(at empty prompt)_ |
-| <kbd>=</kbd> | Launch an application _(at empty prompt)_ |
-| <kbd>;</kbd> | Run a plugin by its key _(at empty prompt)_ |
-| <kbd>,</kbd> | Pin current directory _(at empty prompt)_ |
-| <kbd>~</kbd> | Go HOME _(at empty prompt)_ |
+| <kbd>'</kbd> | Go to first non-dir file |
+| <kbd>+</kbd> | Toggle proceed on open |
+| <kbd>,</kbd> | Pin CWD |
+| <kbd>-</kbd> | Go to last visited dir |
+| <kbd>.</kbd> | Show hidden files |
+| <kbd>;</kbd> | Run a plugin by its key |
+| <kbd>=</kbd> | Launch a GUI application |
+| <kbd>@</kbd> | Visit start dir |
+| <kbd>]</kbd> | Show command prompt |
+| <kbd>`</kbd> | Visit / |
+| <kbd>~</kbd> | Go HOME |
 
 Common regex use cases:
 - to list all matches starting with the filter expression, start with a `^` (caret)
