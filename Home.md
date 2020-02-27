@@ -98,7 +98,7 @@ Special keys at **_empty filter prompt_**:
 | <kbd>:</kbd> | Toggle case-sensitivity |
 | <kbd>^L</kbd> | Clear filter (_if prompt is non-empty_)<br>OR apply last filter |
 
-Additional special keys in **_nav-as-you-type_** mode and **_empty filter prompt_**:
+Additional special keys at **_empty filter prompt_** in **_nav-as-you-type_** mode:
 
 | Key | Function |
 |:---:| --- |
