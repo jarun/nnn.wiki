@@ -82,7 +82,7 @@ Sessions can be loaded dynamically from within a running `nnn` instance, or with
 
 Filters are strings to find matching entries in the current directory instantly (_search-as-you-type_). There is a [program option](https://github.com/jarun/nnn/wiki/Usage#command-line-options) to switch to regex filters. Matches are case-insensitive by default. In each context the last filter is persisted at runtime or in saved sessions.
 
-Special keys at filter prompt:
+#### Special keys at filter prompt:
 
 | Key | Function |
 |:---:| --- |
@@ -91,6 +91,8 @@ Special keys at filter prompt:
 
 Special keys at **_empty filter prompt_**:
 
+| Key | Function |
+|:---:| --- |
 | <kbd>/</kbd> | Toggle between string and regex _(at empty prompt)_ |
 | <kbd>:</kbd> | Toggle case-sensitivity _(at empty prompt)_ |
 | <kbd>^L</kbd> | Clear filter (_if non-empty_) OR apply last filter _(at empty prompt)_ |
