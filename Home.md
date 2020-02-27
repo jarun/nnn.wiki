@@ -86,14 +86,17 @@ Special keys at filter prompt:
 
 | Key | Function |
 |:---:| --- |
+| <kbd>^char</kbd> | Usual keybind functionality |
+| <kbd>Esc</kbd> | Exit filter prompt but skip dir refresh |
+
+Special keys at **_empty filter prompt_**:
+
 | <kbd>/</kbd> | Toggle between string and regex _(at empty prompt)_ |
 | <kbd>:</kbd> | Toggle case-sensitivity _(at empty prompt)_ |
 | <kbd>^L</kbd> | Clear filter (_if non-empty_) OR apply last filter _(at empty prompt)_ |
 | <kbd>?</kbd> | Show help and config screen _(at empty prompt)_ |
-| <kbd>^char</kbd> | Usual keybind functionality |
-| <kbd>Esc</kbd> | Exit filter prompt but skip dir refresh |
 
-Additional special keys in _nav-as-you-type_ mode and _empty prompt_:
+Additional special keys in **_nav-as-you-type_** mode and **_empty filter prompt_**:
 
 | Key | Function |
 |:---:| --- |
