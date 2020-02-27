@@ -90,13 +90,18 @@ Special keys at filter prompt:
 | <kbd>:</kbd> | Toggle case-sensitivity _(at empty prompt)_ |
 | <kbd>^L</kbd> | Clear filter (_if non-empty_) OR apply last filter _(at empty prompt)_ |
 | <kbd>?</kbd> | Show help and config screen _(at empty prompt)_ |
+| <kbd>^char</kbd> | Usual keybind functionality |
+| <kbd>Esc</kbd> | Exit filter prompt but skip dir refresh |
+
+Additional special keys in _nav-as-you-type_ mode:
+
+| Key | Function |
+|:---:| --- |
 | <kbd>]</kbd> | Show command prompt _(at empty prompt)_ |
 | <kbd>=</kbd> | Launch an application _(at empty prompt)_ |
 | <kbd>;</kbd> | Run a plugin by its key _(at empty prompt)_ |
 | <kbd>,</kbd> | Pin current directory _(at empty prompt)_ |
 | <kbd>~</kbd> | Go HOME _(at empty prompt)_ |
-| <kbd>^char</kbd> | Usual keybind functionality |
-| <kbd>Esc</kbd> | Exit filter prompt but skip dir refresh |
 
 Common regex use cases:
 - to list all matches starting with the filter expression, start with a `^` (caret)
