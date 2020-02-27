@@ -93,10 +93,10 @@ Special keys at **_empty filter prompt_**:
 
 | Key | Function |
 |:---:| --- |
+| <kbd>?</kbd> | Show help and config screen |
 | <kbd>/</kbd> | Toggle between string and regex |
 | <kbd>:</kbd> | Toggle case-sensitivity |
-| <kbd>^L</kbd> | Clear filter (_if prompt is non-empty_) OR apply last filter |
-| <kbd>?</kbd> | Show help and config screen |
+| <kbd>^L</kbd> | Clear filter (_if prompt is non-empty_)<br>OR apply last filter |
 
 Additional special keys in **_nav-as-you-type_** mode and **_empty filter prompt_**:
 
