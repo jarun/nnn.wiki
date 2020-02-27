@@ -82,7 +82,7 @@ Sessions can be loaded dynamically from within a running `nnn` instance, or with
 
 Filters are strings to find matching entries in the current directory instantly (_search-as-you-type_). There is a [program option](https://github.com/jarun/nnn/wiki/Usage#command-line-options) to switch to regex filters. Matches are case-insensitive by default. In each context the last filter is persisted at runtime or in saved sessions.
 
-#### Special keys at filter prompt:
+#### Special keys at filter prompt
 
 | Key | Function |
 |:---:| --- |
@@ -114,7 +114,8 @@ Additional special keys in **_nav-as-you-type_** mode and **_empty filter prompt
 | <kbd>`</kbd> | Visit / |
 | <kbd>~</kbd> | Go HOME |
 
-Common regex use cases:
+#### Common regex use cases
+
 - to list all matches starting with the filter expression, start with a `^` (caret)
 - type `\.mkv` to list all MKV files
 - use `.*` to match any character (_sort of_ fuzzy search)
