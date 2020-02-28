@@ -10,8 +10,8 @@ There is no config file. Associated files are at
 | --- | --- |
 | `NNN_OPTS="cEnrx"` | binary options to `nnn` |
 | `NNN_OPENER="/path/to/custom/opener"` | custom opener (see plugin `nuke`) |
-| `NNN_BMS='d:~/Documents;D:~/Docs archive/'` | key-bookmark pairs [max 10] |
-| `NNN_PLUG='o:fzopen;m:nmount;x:_chmod +x $nnn'` | key-plugin (or cmd) pairs [max 15] |
+| `NNN_BMS='d:~/Documents;D:~/Docs archive/'` | key-bookmark pairs |
+| `NNN_PLUG='o:fzopen;m:nmount;x:_chmod +x $nnn'` | key-plugin (or cmd) pairs |
 | `NNN_COLORS='1234'` | context colors [default: '4444' (blue)] |
 | `NNN_ARCHIVE="\\.(7z\|bz2\|gz\|tar\|tgz\|zip)$"` | archives [default: bzip2, (g)zip, tar]
 | `NNN_SSHFS='sshfs -o reconnect,idmap=user'` | custom SSHFS cmd |
