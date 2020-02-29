@@ -23,7 +23,7 @@ Cycle contexts using <kbd>Tab</kbd> or <kbd>Shift+Tab</kbd>. Use context-specifi
 
 On context creation, the state of the previous context is copied. Each context remembers its last visited directory.
 
-#### Context color
+### Context color
 
 Each context can have its own directory color specified in `NNN_COLORS`.
 
@@ -38,7 +38,7 @@ Each context can have its own directory color specified in `NNN_COLORS`.
 | `6` | Cyan |
 | `7` | White |
 
-#### Dual pane
+### Dual pane
 
 The `nnn` way is to work with multiple contexts for repetitive workflows. E.g.,
 - select files in context 1
