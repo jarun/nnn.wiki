@@ -38,7 +38,7 @@ Each context can have its own directory color specified in `NNN_COLORS`.
 | `6` | Cyan |
 | `7` | White |
 
-### Dual pane
+#### Dual pane
 
 The `nnn` way is to work with multiple contexts for repetitive workflows. E.g.,
 - select files in context 1
