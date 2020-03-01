@@ -18,6 +18,8 @@ There is no config file. Associated files are at
 | `NNN_RCLONE='rclone mount --read-only'` | custom rclone cmd |
 | `NNN_TRASH=1` | use desktop Trash [default: delete] |
 
+Key-bookmark and key-plugin pairs are listed in the help and config screen (key <kbd>?</kbd>).
+
 `nnn` v2.9 and below have `NNN_CONTEXT_COLORS`, `NNN_SSHFS_OPTS` and `NNN_RCLONE_OPTS`.
 
 ## Command-line options
