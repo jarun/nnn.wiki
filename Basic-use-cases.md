@@ -6,7 +6,7 @@ Set environment variable `NNN_BMS` as a string of `key_char:location` pairs sepa
 export NNN_BMS='d:~/Documents;u:/home/user/Cam Uploads;D:~/Downloads/'
 ```
 
-The bookmarks are listed in the help and config screen.
+The bookmarks are listed in the help and config screen (key <kbd>?</kbd>).
 
 **Note:** To jump back and forth a specific directory during a session, you can ***pin the directory*** (key <kbd>,</kbd>). Visit it anytime using the Bookmark key followed by <kbd>,</kbd>. If a directory is pinned, the Bookmark key lists `,` as well.
 
