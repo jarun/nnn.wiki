@@ -106,6 +106,7 @@ Notes:
 | Left single/double on last 2 rows | Toggle nav-as-you-type |
 | Left single | Select context or entry |
 | Left double | Select context or open entry |
+| Right single | Add entry to selection |
 
 ## Help
 
