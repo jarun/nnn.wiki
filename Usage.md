@@ -10,17 +10,20 @@ There is no config file. Associated files are at
 | --- | --- |
 | `NNN_OPTS="cEnrx"` | binary options to `nnn` |
 | `NNN_OPENER="/path/to/custom/opener"` | custom opener (see plugin `nuke`) |
-| `NNN_BMS='d:~/Documents;D:~/Docs archive/'` * | key-bookmark pairs |
-| `NNN_PLUG='o:fzopen;m:nmount;x:_chmod +x $nnn'` * | key-plugin (or cmd) pairs |
-| `NNN_COLORS='1234'` | context colors [default: '4444' (blue)] |
-| `NNN_ARCHIVE="\\.(7z\|bz2\|gz\|tar\|tgz\|zip)$"` | archives [default: bzip2, (g)zip, tar]
-| `NNN_SSHFS='sshfs -o reconnect,idmap=user'` | custom SSHFS cmd |
-| `NNN_RCLONE='rclone mount --read-only'` | custom rclone cmd |
+| `NNN_BMS='d:~/Documents;D:~/Docs archive/'` <sup>1</sup> | key-bookmark pairs |
+| `NNN_PLUG='o:fzopen;m:nmount;x:_chmod +x $nnn'` <sup>1</sup> | key-plugin (or cmd) pairs |
+| `NNN_COLORS='1234'` <sup>3</sup> | context colors [default: '4444' (blue)] |
+| `NNN_ARCHIVE="\\.(7z\|bz2\|gz\|tar\|tgz\|zip)$"` <sup>2</sup> | archives [default: bzip2, (g)zip, tar]
+| `NNN_SSHFS='sshfs -o reconnect,idmap=user'` <sup>3</sup> | custom SSHFS cmd |
+| `NNN_RCLONE='rclone mount --read-only'` <sup>3</sup> | custom rclone cmd |
 | `NNN_TRASH=1` | use desktop Trash [default: delete] |
 
-\* Key-bookmark and key-plugin pairs are listed in the help and config screen (key <kbd>?</kbd>).
+1. Key-bookmark and key-plugin pairs are listed in the help and config screen (key <kbd>?</kbd>).
+2. With `atool` or `bsdtar` installed you can have:
 
-`nnn` v2.9 and below have `NNN_CONTEXT_COLORS`, `NNN_SSHFS_OPTS` and `NNN_RCLONE_OPTS`.
+       export NNN_ARCHIVE="\\.(7z|a|ace|alz|arc|arj|bz|bz2|cab|cpio|deb|gz|jar|lha|lz|lzh|lzma|lzo|rar|rpm|rz|t7z|tar|tbz|tbz2|tgz|tlz|txz|tZ|tzo|war|xpi|xz|Z|zip)$"
+
+3. `nnn` v2.9 and below have `NNN_CONTEXT_COLORS`, `NNN_SSHFS_OPTS` and `NNN_RCLONE_OPTS`.
 
 ## Command-line options
 
