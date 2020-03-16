@@ -114,6 +114,18 @@ Notes:
 | Right single | Add entry to selection |
 | Middle single | User configured |
 
+#### Broken control keybind
+
+Some control keybinds may not work if they are mapped by `stty`. To confirm, run `stty -a` and look for keybind conflicts. Some common ones are: `^Q` (start), `^S` (stop), `^V` (lnext).
+
+To remove the `stty` mapping:
+
+```
+stty start undef
+stty stop undef
+stty lnext undef
+```
+
 ## Help
 
 ```sh
