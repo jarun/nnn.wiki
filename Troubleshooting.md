@@ -4,18 +4,6 @@ The in-built batch-renamer implemented in `nnn` is a very simplified one. It's s
 
 If you need a more powerful batch-renamer, install plugins. `nnn` auto-detects and invokes the internal plugin `.nmv` which is feature-complete.
 
-## Broken control keybind
-
-Some control keybinds may not work if they are mapped by `stty`. To confirm, run `stty -a` and look for keybind conflicts. Some common ones are: `^Q` (start), `^S` (stop), `^V` (lnext).
-
-To remove the `stty` mapping:
-
-```
-stty start undef
-stty stop undef
-stty lnext undef
-```
-
 ## Tmux configuration
 
 `nnn` may not handle keypresses correctly when used with tmux (see issue #104 for more details). Set `TERM=xterm-256color` to address it.
