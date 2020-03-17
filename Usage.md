@@ -57,7 +57,7 @@ optional args:
  -s name load session by name
  -S      du mode
  -t secs timeout to lock
- -v      version sort
+ -T key  sort order [a/d/e/r/s/t/v]
  -V      show version
  -x      notis, sel to system clipboard
  -h      show help
