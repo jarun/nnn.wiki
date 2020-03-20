@@ -45,6 +45,7 @@ optional args:
  -d      detail mode
  -e      text in $VISUAL ($EDITOR/vi)
  -E      use EDITOR for undetached edits
+ -f      use readline history file
  -g      regex filters [default: string]
  -H      show hidden files
  -K      detect key collision
