@@ -109,6 +109,7 @@ Additional special keys at **_empty filter prompt_** in **_nav-as-you-type_** mo
 | <kbd>.</kbd> | Show hidden files |
 | <kbd>;</kbd> | Run a plugin by its key |
 | <kbd>=</kbd> | Launch a GUI application |
+| <kbd>></kbd> | Export file list |
 | <kbd>@</kbd> | Visit start dir |
 | <kbd>]</kbd> | Show command prompt |
 | <kbd>`</kbd> | Visit / |
