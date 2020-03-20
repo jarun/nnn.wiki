@@ -120,6 +120,7 @@ Additional special keys at **_empty filter prompt_** in **_nav-as-you-type_** mo
 - to list all matches starting with the filter expression, start with a `^` (caret)
 - type `\.mkv` to list all MKV files
 - use `.*` to match any character (_sort of_ fuzzy search)
+- exclude filenames having `nnn` ([with PCRE](https://github.com/jarun/nnn/wiki/Developer-guides#compile-with-pcre-lib)): `^(?!nnn)`
 
 #### Limitation
 
