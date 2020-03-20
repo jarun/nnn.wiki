@@ -92,7 +92,7 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
          p ^P  Copy sel here           a  Select all
          v ^V  Move sel here        w ^W  Copy/move sel as
          x ^X  Delete                  E  Edit sel
-            *  Toggle exe 
+            *  Toggle exe              >  Export list
  MISC
          ; ^S  Select plugin           =  Launch app
          ! ^]  Shell                   ]  Cmd prompt
