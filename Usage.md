@@ -43,7 +43,7 @@ optional args:
  -b key  open bookmark key
  -c      cli-only opener (overrides -e)
  -d      detail mode
- -e      text in $VISUAL ($EDITOR/vi)
+ -e      text in $VISUAL/$EDITOR/vi
  -E      use EDITOR for undetached edits
  -f      use readline history file
  -g      regex filters [default: string]
