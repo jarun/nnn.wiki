@@ -251,6 +251,7 @@ The minimum file size unit is byte (B). The rest are K, M, G, T, P, E, Z, Y (pow
 | `[(s):n/*]` | selection mode off/on:selected file count/range selection on |
 | `T` | modification time sorted |
 | `A` | access time sorted |
+| `C` | change time sorted |
 | `S` | size sorted |
 | `E` | file extension sorted |
 | `V` | version sorted |
