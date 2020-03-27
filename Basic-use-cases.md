@@ -84,15 +84,20 @@ The plugin `pdfview` can convert and render PDF files as text in the terminal.
 
 It has 2 methods to convert PDF to text. Please go through the script for the details.
 
-## Text file in new tab/window
+## Text file in new pane/tab/window
 
-Set up a script (say `ewrap`) to open the editor in a new `xfce4-terminal` tab (you may want to change the terminal and the editor in the sample snippet below):
+Set up a script (say `ewrap`) to open the editor in a new `tmux` split-pane or a new `xfce4-terminal` tab (you may want to change the terminal and the editor in the sample snippet below):
 
 ```sh
 #!/usr/bin/env sh
 
-# Remove option --tab for new window
-xfce4-terminal --tab -e "vim \"$*\""
+if ! { [ "$TERM" = "screen" ] && [ -n "$TMUX" ]; } then
+    # Remove option --tab for new window
+    xfce4-terminal --tab -e "vim \"$*\""
+else
+    # tmux session running
+    tmux split-window -h "vim \"$*\""
+fi
 ```
 
 Make `ewrap` executable and drop it somewhere in your `$PATH`.
