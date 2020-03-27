@@ -41,7 +41,7 @@ How to:
   - [[SSHFS|https://github.com/jarun/nnn/wiki/Basic-use-cases#sshfs]]
   - [[rclone|https://github.com/jarun/nnn/wiki/Basic-use-cases#rclone]]
   - [[Unmount remotes|https://github.com/jarun/nnn/wiki/Basic-use-cases#unmount-remotes]]
-- [[Take quick notes|https://github.com/jarun/nnn/wiki/Basic-use-cases#take-quick-notes]]
+- [[Synced quick notes|https://github.com/jarun/nnn/wiki/Basic-use-cases#take-quick-notes]]
 - [[Drag and drop|https://github.com/jarun/nnn/wiki/Basic-use-cases#drag-and-drop]]
 - [[Duplicate file|https://github.com/jarun/nnn/wiki/Basic-use-cases#duplicate-file]]
 - [[Create batch links|https://github.com/jarun/nnn/wiki/Basic-use-cases#create-batch-links]]
