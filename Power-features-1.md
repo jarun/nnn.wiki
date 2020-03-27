@@ -88,7 +88,7 @@ You can control several aspects while running commands and plugins (e.g., skip d
 
 Note: `lnav` was taken as an example, you can easily open log files in `lnav` by editing the customizable sample opener [`nuke`](https://github.com/jarun/nnn/blob/master/plugins/nuke).
 
-### 9. Select from multiple locations
+### 9. Select files from anywhere!
 
 Unlike other file managers, `nnn` allows selection from multiple directories and contexts!
 
