@@ -112,7 +112,7 @@ It's _**important**_ to use the program option `-E` with detached editing enable
 
 **Note:** If you are using a tiling window manager, the new terminal window with the editor would open beside your current window. In case of traditional window managers, the new window will be placed as per the window manager's placement configuration e.g. smart or centered on XFCE4.
 
-An alternative approach is to combine and use `nnn` with a multiplexer like `dvtm`:
+Another options is to combine and use `nnn` with a multiplexer like `dvtm`:
 
 ![](https://i.imgur.com/gLCuaqX.png)
 
