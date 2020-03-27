@@ -127,7 +127,7 @@ If you use `!` to spawn a shell in the current directory and your shell is bash 
 [ -n "$NNNLVL" ] && PS1="N$NNNLVL $PS1"
 ```
 
-To your shell's rc. This will have your prompt indicate that you are within a shell that will return you to nnn when you are done.
+To your shell's rc. This will have your prompt indicate that you are within a shell that will return you to `nnn` when you are done.
 
 This together with [cd on quit](#configure-cd-on-quit) becomes a powerful combination.
 
