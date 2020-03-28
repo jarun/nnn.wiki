@@ -38,7 +38,6 @@ positional args:
   PATH   start dir [default: .]
 
 optional args:
- -a      use access time
  -A      no dir auto-select
  -b key  open bookmark key
  -c      cli-only opener (overrides -e)
@@ -98,6 +97,7 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
          ! ^]  Shell                   ]  Cmd prompt
             c  Connect remote          u  Unmount
          t ^T  Sort toggles            s  Manage session
+            T  Set time type
 ```
 
 Notes:
