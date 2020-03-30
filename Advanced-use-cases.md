@@ -17,7 +17,7 @@ If you have a custom opener (like [`nuke`](https://github.com/jarun/nnn/blob/mas
     # export NNN_OPENER=nuke
     nnn -c
 
-## Configure as default FM
+## Set as default FM
 
 It's possible to configure `nnn` as your default file manager and set a keybind to launch it. The procedure is tested on the XFCE4 desktop.
 
