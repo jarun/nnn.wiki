@@ -65,7 +65,7 @@
 
 ##### Stats, info
 - [Performance](Performance)
-- [[From noice to nnn|From noice to nnn]]
+- [From noice to nnn](From-noice-to-nnn)
 
 ##### Developer
 - [Release checklist](https://github.com/jarun/nnn/wiki/Developer-guides#release-checklist)
