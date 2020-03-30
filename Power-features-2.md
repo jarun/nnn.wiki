@@ -14,7 +14,7 @@ It's easy to set up custom a text file opener script for `nnn` to open text base
 
 ### 14. Run custom commands with fine grained controls
 
-`nnn` can not only run custom commands with configurable keybinds (e.g. `git log` with <kbd>g</kbd>), you can also control several aspects of how the commnd would be run. Head [here](https://github.com/jarun/nnn/tree/master/plugins#running-commands-as-plugin) for details. The information is available in the man page as well.
+`nnn` can not only run custom commands with configurable keybinds (e.g. `git log` with <kbd>g</kbd>), you can also control several aspects of how the command would be run (like skip dir refresh after running commands which do not change directory entries, skip user confirmation after execution of commands that block, indicate a GUI application etc.). Head [here](https://github.com/jarun/nnn/tree/master/plugins#running-commands-as-plugin) for details. The information is available in the man page as well.
 
 ### 15. Export file list*
 
@@ -24,7 +24,7 @@ There's also a plugin `treeview` to list the files in the current directory alon
 
 ### 16. Enhanced X11 integration
 
-In addition to opening all files with the desktop opener by default in a desktop environment, `nnn` comes with an additional otpion `-x` to show desktop notifications when operations like copy, move or remove complete and to keep selection in sync with the system clipboard.
+In addition to opening all files with the desktop opener by default in a desktop environment, `nnn` comes with an additional option `-x` to show desktop notifications when operations like copy, move or remove complete and to keep selection in sync with the system clipboard.
 
 ### 17. Configurable middle mouse click*
 
