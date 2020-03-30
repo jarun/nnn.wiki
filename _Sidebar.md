@@ -8,7 +8,7 @@
   - [[Dual pane|https://github.com/jarun/nnn/wiki#dual-pane]]
 - [[Sessions|https://github.com/jarun/nnn/wiki#sessions]]
 - [[Filters|https://github.com/jarun/nnn/wiki#filters]]
-- [[Navigate-as-you-type|https://github.com/jarun/nnn/wiki#navigate-as-you-type]]
+- [[Nav-as-you-type|https://github.com/jarun/nnn/wiki#nav-as-you-type]]
 - [[Selection|https://github.com/jarun/nnn/wiki#selection]]
   - [[Work with selection|https://github.com/jarun/nnn/wiki#work-with-selection]]
 - [[List files|https://github.com/jarun/nnn/wiki#list-files]]
