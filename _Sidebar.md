@@ -79,4 +79,4 @@
 - [[Compile out batch renamer|https://github.com/jarun/nnn/wiki/Developer-guides#compile-out-batch-renamer]]
 - [[Cross-compile for Android|https://github.com/jarun/nnn/wiki/Developer-guides#cross-compile-for-android]]
 - [[Debugging nnn|https://github.com/jarun/nnn/wiki/Developer-guides#debugging-nnn]]
-- [[Release checklist|Release checklist]]
+- [Release checklist](https://github.com/jarun/nnn/wiki/Developer-guides#release-checklist)
