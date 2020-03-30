@@ -1,3 +1,16 @@
+## Release checklist
+
+1. Run tests with generated `outdir` files
+2. Update program options and help in Wiki, if required
+3. Update auto-completion scripts, if required
+4. Update `VERSION` in source
+5. Update date in man page
+6. Review list of auto-generated packages
+7. Update `CHANGELOG`
+8. Create signed tag and push to GitHub
+9. Create a GitHub release and populate the release notes from `CHANGELOG`
+10. Run `make upload-local` to upload source package signature and static binary
+
 ## Verify sources
 
 The sources tarball is signed with PGP key, which you can verify as following:
@@ -9,6 +22,47 @@ gpg:                using RSA key BBAD0B2F3093A7C3377A8F6BA75979F35C080412
 gpg: Good signature from "Arun Prakash Jana <...>"
 Primary key fingerprint: BBAD 0B2F 3093 A7C3 377A  8F6B A759 79F3 5C08 0412
 ```
+
+## make options
+
+#### Compile with PCRE
+
+Install the PCRE development library and set the Makefile variable `O_PCRE`. On Ubuntu 18.04:
+
+    sudo apt install libpcre3-dev
+    make O_PCRE=1 strip
+
+#### Compile out readline
+
+    make O_NORL=1 strip
+
+#### Compile out mouse
+
+    make O_NOMOUSE=1 strip
+
+#### Compile out locale
+
+    make O_NOLOC=1 strip
+
+Use it only if locale support is not required.
+
+#### Compile out batch renamer
+
+    make O_NOBATCH=1 strip
+
+Use it if you have plugin `.nmv` (bash script).
+
+#### Compile statically
+
+Install the GPM development library and set the Makefile variable `O_STATIC`. On Ubuntu 16.04:
+
+    sudo apt install libgpm-dev
+    make O_STATIC=1 strip
+
+Verify the binary.
+
+    file nnn
+    nnn: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), statically linked, for GNU/Linux 2.6.32, BuildID[sha1]=1be54d27687f83cf42393dd59dba2723798956de, stripped
 
 ## Compile for Pi
 
@@ -97,45 +151,6 @@ Install the packages `libncurses-devel` and `libreadline-devel` and compile `nnn
 #### Copy to Windows clipboard from Cygwin
 
 Use the program option `-x`.
-
-## Compile with PCRE
-
-Install the PCRE development library and set the Makefile variable `O_PCRE`. On Ubuntu 18.04:
-
-    sudo apt install libpcre3-dev
-    make O_PCRE=1 strip
-
-## Compile out readline
-
-    make O_NORL=1 strip
-
-## Compile out mouse
-
-    make O_NOMOUSE=1 strip
-
-## Compile statically
-
-Install the GPM development library and set the Makefile variable `O_STATIC`. On Ubuntu 16.04:
-
-    sudo apt install libgpm-dev
-    make O_STATIC=1 strip
-
-Verify the binary.
-
-    file nnn
-    nnn: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), statically linked, for GNU/Linux 2.6.32, BuildID[sha1]=1be54d27687f83cf42393dd59dba2723798956de, stripped
-
-## Compile out locale
-
-    make O_NOLOC=1 strip
-
-Use it only if locale support is not required.
-
-## Compile out batch renamer
-
-    make O_NOBATCH=1 strip
-
-Use it if you have plugin `.nmv` (bash script).
 
 ## Cross-compile for Android
 
