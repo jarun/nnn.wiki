@@ -50,6 +50,6 @@ If an idle timeout is set and none of the platform-specific terminal lockers are
 
 Use option `-F` to show fortune cookies in the help and settings screen (key <kbd>?</kbd>)!*
 
-===
+---
 
 __*__ These features are still in master, planned for the next release.
