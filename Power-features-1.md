@@ -90,7 +90,7 @@ Note: `lnav` was taken as an example, you can easily open log files in `lnav` by
 
 ### 9. Select files from anywhere!
 
-Unlike other file managers, `nnn` allows selection from multiple directories and contexts!
+Unlike other file managers, `nnn` allows selection from multiple directories and contexts! You can use the selection in any context as well.
 
 ### 10. Create dirs or files with tree, duplicate anywhere
 
