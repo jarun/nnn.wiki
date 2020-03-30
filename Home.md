@@ -229,7 +229,9 @@ All binary questions are confirmed by <kbd>y</kbd> or <kbd>Y</kbd>.
 
 The minimum file size unit is byte (B). The rest are K, M, G, T, P, E, Z, Y (powers of 1024), same as the default units in `ls`.
 
-## File indicators
+## Symbols
+
+### File indicators
 
 | Indicator | File type |
 |:---:| --- |
@@ -243,7 +245,7 @@ The minimum file size unit is byte (B). The rest are K, M, G, T, P, E, Z, Y (pow
 | `c` | Character device |
 | `?` | Unknown |
 
-## Status bar symbols
+### Status bar symbols
 
 | Symbol | Meaning |
 |:---:| --- |
