@@ -117,7 +117,7 @@ super + n
        xfce4-terminal -e "nwrap $*"
 ```
 
-## Show cp mv progress
+## cp mv progress
 
 **Note:** BSD and macOS users can press <kbd>^T</kbd> to check the progress.
 
