@@ -131,6 +131,12 @@ Verify the binary.
 
 Use it only if locale support is not required.
 
+## Compile out batch renamer
+
+    make O_NOBATCH=1 strip
+
+Use it if you have plugin `.nmv` (bash script).
+
 ## Cross-compile for Android
 
 This section applies to Linux as host, Android on arm64 target and an xterm-256color terminal.
