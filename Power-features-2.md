@@ -34,17 +34,21 @@ If your version of `ncurses` supports it, the middle mouse click can be configur
 
 The plugins `fzopen` and `fzcd`are handy to fuzzy search and find a file/directory in a subtree and open it or open the containing directory in the current or a different context in `nnn`.
 
-### 19. Access time and inode change time*
+### 19. Compile out features
+
+Compiling `nnn` from source is easy because of minimal library dependencies. We take complete advantage of this. On of the major implementation aspects of `nnn` is extreme modularity. So you can pick just the pieces you need and make it even leaner and lighter!!! For example, you can compile out libreadline usage [`O_NORL=1`] (and let `nnn` use its own input handler), compile in PCRE and replace POSIX regex calls [`O_PCRE=1`], compile out mouse support [`O_NOMOUSE=1`] and compile out locale support [`O_NOLOC=1`] (risky). You can also compile `nnn` statically [`O_STATIC=1`].
+
+### 20. Access time and inode change time*
 
 In addition to modification time (default), `nnn` can also order files by access time and inode change time.
 
-### 20. Trash files
+### 21. Trash files
 
 By default `nnn` deletes files irrecoverably using `rm`. To trash files instead, install `trash-cli`. Then tell `nnn` to use it:
 
     export NNN_TRASH=1
 
-### 21. Cool goodies!
+### 22. Cool goodies!*
 
 1. If an idle timeout is set and none of the platform-specific terminal lockers are found, `nnn` invokes `cmatrix` as the fallback. Try the option `-t` for this really cool eye candy!
 2. Use option `-F` to show fortune cookies in the help and settings screen (key <kbd>?</kbd>)!*
