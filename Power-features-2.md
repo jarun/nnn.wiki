@@ -8,6 +8,8 @@ Plugin `.nmv` is a full-featured batch renamer utility that `nnn` auto-detects a
 
 All instances of `nnn` write to the same selection file on the disk when a file is selected. The file paths written by the last instance in which files were selected is available to all other instances. So, if you have 2 instances of `nnn` _open_ in 2 panes of a terminal multiplexer, you can select in one pane and use the selection (e.g. to copy or move) in the other pane.
 
+_Did you know?_ `nnn` can select files across directories and contexts!
+
 ### 13. Open text files detached
 
 It's easy to set up a custom text file opener script for `nnn` to open text based files in a new `tmux` split pane or a new terminal tab/window ([instructions with sample script](https://github.com/jarun/nnn/wiki/Basic-use-cases#text-file-in-new-panetabwindow)).
