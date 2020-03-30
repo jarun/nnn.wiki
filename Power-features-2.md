@@ -10,7 +10,7 @@ All instances of `nnn` write to the same selection file on the disk when a file 
 
 ### 13. Open text files detached
 
-It's easy to set up a custom text file opener script for `nnn` to open text based files in a new `tmux` split pane or a new terminal tab/window ([instructions with sample script](https://github.com/jarun/nnn/wiki/Basic-use-cases#text-file-in-new-panetabwindow)).
+It's easy to set up a custom text file opener script for `nnn` to open text based files in a new `tmux` split pane or a new terminal tab/window ([instructions with sample script](https://github.com/jarun/nnn/wiki/Basic-use-cases#detached-text)).
 
 ### 14. Export file list*
 
