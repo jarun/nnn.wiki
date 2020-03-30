@@ -50,6 +50,7 @@ How to:
 
 Power features:
 - [[Power features 1|https://github.com/jarun/nnn/wiki/Power-features-1]]
+- [[Power features 2|https://github.com/jarun/nnn/wiki/Power-features-2]]
 
 Advanced:
 - [[Customize keybinds|https://github.com/jarun/nnn/wiki/Advanced-use-cases#customize-keybinds]]
