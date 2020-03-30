@@ -51,7 +51,7 @@
 - [[Customize keybinds|https://github.com/jarun/nnn/wiki/Advanced-use-cases#customize-keybinds]]
 - [[CLI-only opener|https://github.com/jarun/nnn/wiki/Advanced-use-cases#cli-only-opener]]
 - [[Set as default FM|https://github.com/jarun/nnn/wiki/Advanced-use-cases#set-as-default-fm]]
-- [[Show cp mv progress|https://github.com/jarun/nnn/wiki/Advanced-use-cases#show-cp-mv-progress]]
+- [[cp mv progress|https://github.com/jarun/nnn/wiki/Advanced-use-cases#cp-mv-progress]]
 - [[Control nnn's active dir|https://github.com/jarun/nnn/wiki/Advanced-use-cases#control-nnns-active-dir]]
 - [[Copy to Termux clipboard|https://github.com/jarun/nnn/wiki/Advanced-use-cases#copy-to-termux-clipboard]]
 - [[Pager as opener|https://github.com/jarun/nnn/wiki/Advanced-use-cases#pager-as-opener]]
