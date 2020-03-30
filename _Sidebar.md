@@ -82,6 +82,7 @@ Developer:
 - [[Compile out mouse|https://github.com/jarun/nnn/wiki/Developer-guides#compile-out-mouse]]
 - [[Compile statically|https://github.com/jarun/nnn/wiki/Developer-guides#compile-statically]]
 - [[Compile out locale|https://github.com/jarun/nnn/wiki/Developer-guides#compile-out-locale]]
+- [[Compile out batch renamer|https://github.com/jarun/nnn/wiki/Developer-guides#compile-out-batch-renamer]]
 - [[Cross-compile for Android|https://github.com/jarun/nnn/wiki/Developer-guides#cross-compile-for-android]]
 - [[Debugging nnn|https://github.com/jarun/nnn/wiki/Developer-guides#debugging-nnn]]
 - [[Release checklist|Release checklist]]
