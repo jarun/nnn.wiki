@@ -1,4 +1,4 @@
-## Batch rename limitations
+## Limited batch rename
 
 If you need a full-featured batch-renamer, install plugins. `nnn` auto-detects and invokes the internal plugin `.nmv` (a bash script) which is feature-complete.
 
