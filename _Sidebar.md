@@ -53,9 +53,9 @@
 - [[Set as default FM|https://github.com/jarun/nnn/wiki/Advanced-use-cases#set-as-default-fm]]
 - [[cp mv progress|https://github.com/jarun/nnn/wiki/Advanced-use-cases#cp-mv-progress]]
 - [[Control active dir|https://github.com/jarun/nnn/wiki/Advanced-use-cases#control-active-dir]]
-- [[Copy to Termux clipboard|https://github.com/jarun/nnn/wiki/Advanced-use-cases#copy-to-termux-clipboard]]
+- [[Termux tips|https://github.com/jarun/nnn/wiki/Advanced-use-cases#termux-tips]]
 - [[Pager as opener|https://github.com/jarun/nnn/wiki/Advanced-use-cases#pager-as-opener]]
-- [[Remote transfers with lftp|https://github.com/jarun/nnn/wiki/Advanced-use-cases#remote-transfers-with-lftp]]
+- [[Working with lftp|https://github.com/jarun/nnn/wiki/Advanced-use-cases#working-with-lftp]]
 
 ##### Troubleshooting
 - [[Batch rename limitations|https://github.com/jarun/nnn/wiki/Troubleshooting#batch-rename-limitations]]
