@@ -48,7 +48,7 @@ By default `nnn` deletes files irrecoverably using `rm`. To trash files instead,
 
     export NNN_TRASH=1
 
-### 22. Cool goodies!*
+### 22. Cool goodies!
 
 1. If an idle timeout is set and none of the platform-specific terminal lockers are found, `nnn` invokes `cmatrix` as the fallback. Try the option `-t` for this really cool eye candy!
 2. Use option `-F` to show fortune cookies in the help and settings screen (key <kbd>?</kbd>)!*
