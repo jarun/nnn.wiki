@@ -34,7 +34,7 @@ The plugins `fzopen` and `fzcd`are handy to fuzzy search and find a file/directo
 
 Compiling `nnn` from source is super-easy because of minimal library dependencies. And we take complete advantage of this! One of the major implementation aspects of `nnn` is extreme modularity. So you can pick just the pieces you need and make it even leaner and lighter!!! With `make` variables, you can:
 
-- compile out libreadline usage and let `nnn` use its own input handler (`O_NORL=1`)
+- compile out libreadline and use in-built input handler (`O_NORL=1`)
 - compile in PCRE and replace POSIX regex calls (`O_PCRE=1`)
 - compile out mouse support (`O_NOMOUSE=1`)
 - compile out locale support (`O_NOLOC=1`) (risky).
