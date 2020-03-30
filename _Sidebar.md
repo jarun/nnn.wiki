@@ -10,7 +10,6 @@
 - [[Filters|https://github.com/jarun/nnn/wiki#filters]]
 - [[Nav-as-you-type|https://github.com/jarun/nnn/wiki#nav-as-you-type]]
 - [[Selection|https://github.com/jarun/nnn/wiki#selection]]
-  - [[Work with selection|https://github.com/jarun/nnn/wiki#work-with-selection]]
 - [[List files|https://github.com/jarun/nnn/wiki#list-files]]
 - [[Prompts|https://github.com/jarun/nnn/wiki#prompts]]
 - [[File size|https://github.com/jarun/nnn/wiki#file-size]]
