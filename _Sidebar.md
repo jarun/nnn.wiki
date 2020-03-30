@@ -76,7 +76,7 @@
 - [[Verify sources|https://github.com/jarun/nnn/wiki/Developer-guides#verify-sources]]
 - [[Compile for Pi|https://github.com/jarun/nnn/wiki/Developer-guides#compile-for-pi]]
 - [[Compile on Cygwin|https://github.com/jarun/nnn/wiki/Developer-guides#compile-on-cygwin]]
-- [[Compile with PCRE lib|https://github.com/jarun/nnn/wiki/Developer-guides#compile-with-pcre-lib]]
+- [[Compile with PCRE|https://github.com/jarun/nnn/wiki/Developer-guides#compile-with-pcre]]
 - [[Compile out readline|https://github.com/jarun/nnn/wiki/Developer-guides#compile-out-readline]]
 - [[Compile out mouse|https://github.com/jarun/nnn/wiki/Developer-guides#compile-out-mouse]]
 - [[Compile statically|https://github.com/jarun/nnn/wiki/Developer-guides#compile-statically]]
