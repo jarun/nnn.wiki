@@ -27,7 +27,7 @@
 - [Add bookmarks](https://github.com/jarun/nnn/wiki/Basic-use-cases#add-bookmarks)
 - [Configure cd on quit](https://github.com/jarun/nnn/wiki/Basic-use-cases#configure-cd-on-quit)
 - [Hot-plugged drives](https://github.com/jarun/nnn/wiki/Basic-use-cases#hot-plugged-drives)
-- [Image & video](https://github.com/jarun/nnn/wiki/Basic-use-cases#image--video)
+- [Image and video](https://github.com/jarun/nnn/wiki/Basic-use-cases#image-and-video)
 - [Read pdf as text](https://github.com/jarun/nnn/wiki/Basic-use-cases#read-pdf-as-text)
 - [Detached text](https://github.com/jarun/nnn/wiki/Basic-use-cases#detached-text)
 - [Run commands](https://github.com/jarun/nnn/wiki/Basic-use-cases#run-commands)
