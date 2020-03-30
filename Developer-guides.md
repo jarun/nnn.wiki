@@ -98,7 +98,7 @@ Install the packages `libncurses-devel` and `libreadline-devel` and compile `nnn
 
 Use the program option `-x`.
 
-## Compile with PCRE lib
+## Compile with PCRE
 
 Install the PCRE development library and set the Makefile variable `O_PCRE`. On Ubuntu 18.04:
 
