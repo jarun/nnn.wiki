@@ -52,7 +52,7 @@
 - [[CLI-only opener|https://github.com/jarun/nnn/wiki/Advanced-use-cases#cli-only-opener]]
 - [[Set as default FM|https://github.com/jarun/nnn/wiki/Advanced-use-cases#set-as-default-fm]]
 - [[cp mv progress|https://github.com/jarun/nnn/wiki/Advanced-use-cases#cp-mv-progress]]
-- [[Control nnn's active dir|https://github.com/jarun/nnn/wiki/Advanced-use-cases#control-nnns-active-dir]]
+- [[Control active dir|https://github.com/jarun/nnn/wiki/Advanced-use-cases#control-active-dir]]
 - [[Copy to Termux clipboard|https://github.com/jarun/nnn/wiki/Advanced-use-cases#copy-to-termux-clipboard]]
 - [[Pager as opener|https://github.com/jarun/nnn/wiki/Advanced-use-cases#pager-as-opener]]
 - [[Remote transfers with lftp|https://github.com/jarun/nnn/wiki/Advanced-use-cases#remote-transfers-with-lftp]]
