@@ -28,7 +28,7 @@ In addition to opening all files with the desktop opener by default in a desktop
 
 ### 17. Configurable middle mouse click*
 
-If your version of `ncurses` supports it, the middle mouse click can be configured to emulate any key using by defining the config option `NNN_MCLICK`.
+If your version of `ncurses` supports it, the middle mouse click can be configured to emulate any key by defining the config option `NNN_MCLICK`.
 
 ### 18. Subtree search and open file (or go to directory)
 
