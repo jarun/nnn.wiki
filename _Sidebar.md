@@ -3,7 +3,7 @@
 </p>
 
 ##### Concepts
-- [Contexts](https://github.com/jarun/nnn/wiki#contexts)
+- [Contexts](Home#contexts)
   - [Context color](https://github.com/jarun/nnn/wiki#context-color)
   - [Dual pane](https://github.com/jarun/nnn/wiki#dual-pane)
 - [Sessions](https://github.com/jarun/nnn/wiki#sessions)
