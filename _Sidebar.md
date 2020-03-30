@@ -48,7 +48,7 @@
 - [[Power features 2|https://github.com/jarun/nnn/wiki/Power-features-2]]
 
 ##### Advanced
-- [[Customize keybinds|https://github.com/jarun/nnn/wiki/Advanced-use-cases#customize-keybinds]]
+- [[Custom keybinds|https://github.com/jarun/nnn/wiki/Advanced-use-cases#custom-keybinds]]
 - [[CLI-only opener|https://github.com/jarun/nnn/wiki/Advanced-use-cases#cli-only-opener]]
 - [[Set as default FM|https://github.com/jarun/nnn/wiki/Advanced-use-cases#set-as-default-fm]]
 - [[cp mv progress|https://github.com/jarun/nnn/wiki/Advanced-use-cases#cp-mv-progress]]
