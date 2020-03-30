@@ -13,8 +13,7 @@
 - [List input](https://github.com/jarun/nnn/wiki#list-input)
 - [Prompts](https://github.com/jarun/nnn/wiki#prompts)
 - [File size](https://github.com/jarun/nnn/wiki#file-size)
-- [File indicators](https://github.com/jarun/nnn/wiki#file-indicators)
-- [Status bar symbols](https://github.com/jarun/nnn/wiki#status-bar-symbols)
+- [Symbols](https://github.com/jarun/nnn/wiki#symbols)
 - [Design factors](https://github.com/jarun/nnn/wiki#design-factors)
 
 ##### Usage
