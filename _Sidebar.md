@@ -3,80 +3,75 @@
 </p>
 
 ##### Concepts
-- [[Contexts|https://github.com/jarun/nnn/wiki#contexts]]
-  - [[Context color|https://github.com/jarun/nnn/wiki#context-color]]
-  - [[Dual pane|https://github.com/jarun/nnn/wiki#dual-pane]]
-- [[Sessions|https://github.com/jarun/nnn/wiki#sessions]]
-- [[Filters|https://github.com/jarun/nnn/wiki#filters]]
-- [[Nav-as-you-type|https://github.com/jarun/nnn/wiki#nav-as-you-type]]
-- [[Selection|https://github.com/jarun/nnn/wiki#selection]]
-- [[List input|https://github.com/jarun/nnn/wiki#list-input]]
-- [[Prompts|https://github.com/jarun/nnn/wiki#prompts]]
-- [[File size|https://github.com/jarun/nnn/wiki#file-size]]
-- [[File indicators|https://github.com/jarun/nnn/wiki#file-indicators]]
-- [[Status bar symbols|https://github.com/jarun/nnn/wiki#status-bar-symbols]]
-- [[Design factors|https://github.com/jarun/nnn/wiki#design-factors]]
+- [Contexts](https://github.com/jarun/nnn/wiki#contexts)
+  - [Context color](https://github.com/jarun/nnn/wiki#context-color)
+  - [Dual pane](https://github.com/jarun/nnn/wiki#dual-pane)
+- [Sessions](https://github.com/jarun/nnn/wiki#sessions)
+- [Filters](https://github.com/jarun/nnn/wiki#filters)
+- [Nav-as-you-type](https://github.com/jarun/nnn/wiki#nav-as-you-type)
+- [Selection](https://github.com/jarun/nnn/wiki#selection)
+- [List input](https://github.com/jarun/nnn/wiki#list-input)
+- [Prompts](https://github.com/jarun/nnn/wiki#prompts)
+- [File size](https://github.com/jarun/nnn/wiki#file-size)
+- [File indicators](https://github.com/jarun/nnn/wiki#file-indicators)
+- [Status bar symbols](https://github.com/jarun/nnn/wiki#status-bar-symbols)
+- [Design factors](https://github.com/jarun/nnn/wiki#design-factors)
 
 ##### Usage
-- [[Configuration|https://github.com/jarun/nnn/wiki/Usage#configuration]]
-- [[Program options|https://github.com/jarun/nnn/wiki/Usage#program-options]]
-- [[Keyboard, mouse|https://github.com/jarun/nnn/wiki/Usage#keyboard-mouse]]
-- [[Help|https://github.com/jarun/nnn/wiki/Usage#help]]
+- [Configuration](https://github.com/jarun/nnn/wiki/Usage#configuration)
+- [Program options](https://github.com/jarun/nnn/wiki/Usage#program-options)
+- [Keyboard, mouse](https://github.com/jarun/nnn/wiki/Usage#keyboard-mouse)
+- [Help](https://github.com/jarun/nnn/wiki/Usage#help)
 
 ##### How to
-- [[Add bookmarks|https://github.com/jarun/nnn/wiki/Basic-use-cases#add-bookmarks]]
-- [[Configure cd on quit|https://github.com/jarun/nnn/wiki/Basic-use-cases#configure-cd-on-quit]]
-- [[Hot-plugged drives|https://github.com/jarun/nnn/wiki/Basic-use-cases#hot-plugged-drives]]
-- [[Previews|https://github.com/jarun/nnn/wiki/Basic-use-cases#previews]]
-- [[Browse, rename images|https://github.com/jarun/nnn/wiki/Basic-use-cases#browse-rename-images]]
-- [[Read pdf as text|https://github.com/jarun/nnn/wiki/Basic-use-cases#read-pdf-as-text]]
-- [[Detached text|https://github.com/jarun/nnn/wiki/Basic-use-cases#detached-text]]
-- [[Run commands|https://github.com/jarun/nnn/wiki/Basic-use-cases#run-commands]]
-- [[Launch applications|https://github.com/jarun/nnn/wiki/Basic-use-cases#launch-applications]]
-- [[Open as root|https://github.com/jarun/nnn/wiki/Basic-use-cases#open-as-root]]
-- [[File picker|https://github.com/jarun/nnn/wiki/Basic-use-cases#file-picker]]
-- [[Remote mounts|https://github.com/jarun/nnn/wiki/Basic-use-cases#remote-mounts]]
-- [[Synced quick notes|https://github.com/jarun/nnn/wiki/Basic-use-cases#take-quick-notes]]
-- [[Drag and drop|https://github.com/jarun/nnn/wiki/Basic-use-cases#drag-and-drop]]
-- [[Duplicate file|https://github.com/jarun/nnn/wiki/Basic-use-cases#duplicate-file]]
-- [[Create batch links|https://github.com/jarun/nnn/wiki/Basic-use-cases#create-batch-links]]
-- [[Hidden files on top|https://github.com/jarun/nnn/wiki/Basic-use-cases#hidden-files-on-top]]
-- [[Disable bold fonts|https://github.com/jarun/nnn/wiki/Basic-use-cases#disable-bold-fonts]]
+- [Add bookmarks](https://github.com/jarun/nnn/wiki/Basic-use-cases#add-bookmarks)
+- [Configure cd on quit](https://github.com/jarun/nnn/wiki/Basic-use-cases#configure-cd-on-quit)
+- [Hot-plugged drives](https://github.com/jarun/nnn/wiki/Basic-use-cases#hot-plugged-drives)
+- [Previews](https://github.com/jarun/nnn/wiki/Basic-use-cases#previews)
+- [Browse, rename images](https://github.com/jarun/nnn/wiki/Basic-use-cases#browse-rename-images)
+- [Read pdf as text](https://github.com/jarun/nnn/wiki/Basic-use-cases#read-pdf-as-text)
+- [Detached text](https://github.com/jarun/nnn/wiki/Basic-use-cases#detached-text)
+- [Run commands](https://github.com/jarun/nnn/wiki/Basic-use-cases#run-commands)
+- [Launch applications](https://github.com/jarun/nnn/wiki/Basic-use-cases#launch-applications)
+- [Open as root](https://github.com/jarun/nnn/wiki/Basic-use-cases#open-as-root)
+- [File picker](https://github.com/jarun/nnn/wiki/Basic-use-cases#file-picker)
+- [Remote mounts](https://github.com/jarun/nnn/wiki/Basic-use-cases#remote-mounts)
+- [Synced quick notes](https://github.com/jarun/nnn/wiki/Basic-use-cases#take-quick-notes)
+- [Drag and drop](https://github.com/jarun/nnn/wiki/Basic-use-cases#drag-and-drop)
+- [Duplicate file](https://github.com/jarun/nnn/wiki/Basic-use-cases#duplicate-file)
+- [Create batch links](https://github.com/jarun/nnn/wiki/Basic-use-cases#create-batch-links)
+- [Hidden files on top](https://github.com/jarun/nnn/wiki/Basic-use-cases#hidden-files-on-top)
+- [Disable bold fonts](https://github.com/jarun/nnn/wiki/Basic-use-cases#disable-bold-fonts)
 
 ##### Power features
-- [[Power features 1|https://github.com/jarun/nnn/wiki/Power-features-1]]
-- [[Power features 2|https://github.com/jarun/nnn/wiki/Power-features-2]]
+- [Power features 1](https://github.com/jarun/nnn/wiki/Power-features-1)
+- [Power features 2](https://github.com/jarun/nnn/wiki/Power-features-2)
 
 ##### Advanced
-- [[Custom keybinds|https://github.com/jarun/nnn/wiki/Advanced-use-cases#custom-keybinds]]
-- [[CLI-only opener|https://github.com/jarun/nnn/wiki/Advanced-use-cases#cli-only-opener]]
-- [[Set as default FM|https://github.com/jarun/nnn/wiki/Advanced-use-cases#set-as-default-fm]]
-- [[cp mv progress|https://github.com/jarun/nnn/wiki/Advanced-use-cases#cp-mv-progress]]
-- [[Control active dir|https://github.com/jarun/nnn/wiki/Advanced-use-cases#control-active-dir]]
-- [[Termux tips|https://github.com/jarun/nnn/wiki/Advanced-use-cases#termux-tips]]
-- [[Pager as opener|https://github.com/jarun/nnn/wiki/Advanced-use-cases#pager-as-opener]]
-- [[Working with lftp|https://github.com/jarun/nnn/wiki/Advanced-use-cases#working-with-lftp]]
+- [Custom keybinds](https://github.com/jarun/nnn/wiki/Advanced-use-cases#custom-keybinds)
+- [CLI-only opener](https://github.com/jarun/nnn/wiki/Advanced-use-cases#cli-only-opener)
+- [Set as default FM](https://github.com/jarun/nnn/wiki/Advanced-use-cases#set-as-default-fm)
+- [cp mv progress](https://github.com/jarun/nnn/wiki/Advanced-use-cases#cp-mv-progress)
+- [Control active dir](https://github.com/jarun/nnn/wiki/Advanced-use-cases#control-active-dir)
+- [Termux tips](https://github.com/jarun/nnn/wiki/Advanced-use-cases#termux-tips)
+- [Pager as opener](https://github.com/jarun/nnn/wiki/Advanced-use-cases#pager-as-opener)
+- [Working with lftp](https://github.com/jarun/nnn/wiki/Advanced-use-cases#working-with-lftp)
 
 ##### Troubleshooting
-- [[Batch rename limits|https://github.com/jarun/nnn/wiki/Troubleshooting#batch-rename-limits]]
-- [[Tmux configuration|https://github.com/jarun/nnn/wiki/Troubleshooting#tmux-configuration]]
-- [[Broken control key|https://github.com/jarun/nnn/wiki/Troubleshooting#broken-control-key]]
-- [[BSD terminal issue|https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue]]
+- [Batch rename limits](https://github.com/jarun/nnn/wiki/Troubleshooting#batch-rename-limits)
+- [Tmux configuration](https://github.com/jarun/nnn/wiki/Troubleshooting#tmux-configuration)
+- [Broken control key](https://github.com/jarun/nnn/wiki/Troubleshooting#broken-control-key)
+- [BSD terminal issue](https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue)
 
 ##### Stats, info
-- [[Performance|Performance]]
-- [[From noice to nnn|From noice to nnn]]
+- [Performance](Performance)
+- [From noice to nnn](From noice to nnn)
 
 ##### Developer
-- [[Verify sources|https://github.com/jarun/nnn/wiki/Developer-guides#verify-sources]]
-- [[Compile for Pi|https://github.com/jarun/nnn/wiki/Developer-guides#compile-for-pi]]
-- [[Compile on Cygwin|https://github.com/jarun/nnn/wiki/Developer-guides#compile-on-cygwin]]
-- [[Compile with PCRE|https://github.com/jarun/nnn/wiki/Developer-guides#compile-with-pcre]]
-- [[Compile out readline|https://github.com/jarun/nnn/wiki/Developer-guides#compile-out-readline]]
-- [[Compile out mouse|https://github.com/jarun/nnn/wiki/Developer-guides#compile-out-mouse]]
-- [[Compile statically|https://github.com/jarun/nnn/wiki/Developer-guides#compile-statically]]
-- [[Compile out locale|https://github.com/jarun/nnn/wiki/Developer-guides#compile-out-locale]]
-- [[Compile out batch renamer|https://github.com/jarun/nnn/wiki/Developer-guides#compile-out-batch-renamer]]
-- [[Cross-compile for Android|https://github.com/jarun/nnn/wiki/Developer-guides#cross-compile-for-android]]
-- [[Debugging nnn|https://github.com/jarun/nnn/wiki/Developer-guides#debugging-nnn]]
 - [Release checklist](https://github.com/jarun/nnn/wiki/Developer-guides#release-checklist)
+- [Verify sources](https://github.com/jarun/nnn/wiki/Developer-guides#verify-sources)
+- [make options](https://github.com/jarun/nnn/wiki/Developer-guides#make-options)
+- [Compile for Pi](https://github.com/jarun/nnn/wiki/Developer-guides#compile-for-pi)
+- [Compile on Cygwin](https://github.com/jarun/nnn/wiki/Developer-guides#compile-on-cygwin)
+- [Cross-compile for Android](https://github.com/jarun/nnn/wiki/Developer-guides#cross-compile-for-android)
+- [Debugging nnn](https://github.com/jarun/nnn/wiki/Developer-guides#debugging-nnn)
