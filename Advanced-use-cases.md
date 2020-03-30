@@ -1,4 +1,4 @@
-## Customize keybinds
+## Custom keybinds
 
 The keybinds are defined in the `bindings` structure in `nnn.h`. Users can modify these to set their preferred shortcuts. After modifying, `nnn` needs to be compiled ([instructions](https://github.com/jarun/nnn#from-source)).
 
