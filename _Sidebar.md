@@ -19,8 +19,8 @@
 
 ##### Usage
 - [[Configuration|https://github.com/jarun/nnn/wiki/Usage#configuration]]
-- [[Command-line options|https://github.com/jarun/nnn/wiki/Usage#command-line-options]]
-- [[Keyboard and mouse|https://github.com/jarun/nnn/wiki/Usage#keyboard-and-mouse]]
+- [[Program options|https://github.com/jarun/nnn/wiki/Usage#program-options]]
+- [[Keyboard, mouse|https://github.com/jarun/nnn/wiki/Usage#keyboard-mouse]]
 - [[Help|https://github.com/jarun/nnn/wiki/Usage#help]]
 
 ##### How to
