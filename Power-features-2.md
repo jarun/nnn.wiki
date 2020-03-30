@@ -37,7 +37,8 @@ Compiling `nnn` from source is super-easy because of minimal library dependencie
 - compile out libreadline and use in-built input handler (`O_NORL=1`)
 - compile with PCRE lib to replace POSIX regex (`O_PCRE=1`)
 - compile out mouse support (`O_NOMOUSE=1`)
-- compile out locale support (`O_NOLOC=1`) (risky).
+- compile out locale support (`O_NOLOC=1`) (risky)
+- compile out native batch renamer (`O_NOBATCH=1`)
 
 You can also compile `nnn` statically (`O_STATIC=1`).
 
