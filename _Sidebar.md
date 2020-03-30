@@ -60,7 +60,7 @@
 ##### Troubleshooting
 - [[Batch rename limits|https://github.com/jarun/nnn/wiki/Troubleshooting#batch-rename-limits]]
 - [[Tmux configuration|https://github.com/jarun/nnn/wiki/Troubleshooting#tmux-configuration]]
-- [[Broken control keybind|https://github.com/jarun/nnn/wiki/Troubleshooting#broken-control-keybind]]
+- [[Broken control key|https://github.com/jarun/nnn/wiki/Troubleshooting#broken-control-key]]
 - [[BSD terminal issue|https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue]]
 
 ##### Stats, info
