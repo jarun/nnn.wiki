@@ -32,7 +32,7 @@
 - [[Read pdf as text|https://github.com/jarun/nnn/wiki/Basic-use-cases#read-pdf-as-text]]
 - [[Detached text|https://github.com/jarun/nnn/wiki/Basic-use-cases#detached-text]]
 - [[Run commands|https://github.com/jarun/nnn/wiki/Basic-use-cases#run-commands]]
-  - [[Shell depth indicator|https://github.com/jarun/nnn/wiki/Basic-use-cases#shell-depth-indicator]]
+  - [[Shell depth|https://github.com/jarun/nnn/wiki/Basic-use-cases#shell-depth]]
 - [[Launch applications|https://github.com/jarun/nnn/wiki/Basic-use-cases#launch-applications]]
 - [[Open as root|https://github.com/jarun/nnn/wiki/Basic-use-cases#open-as-root]]
 - [[File picker|https://github.com/jarun/nnn/wiki/Basic-use-cases#file-picker]]
