@@ -16,7 +16,7 @@ It's easy to set up a custom text file opener script for `nnn` to open text base
 
 Use the shortcut <kbd>></kbd> to export the list of (filtered) entries to a temporary file and edit it in your editor.
 
-There's also a plugin `treeview` to list the files in the current directory along with permissions and size as a tree.
+There's a plugin `treeview` to list the files in the current directory along with permissions and size as a tree. File details show the UID and GID of individual files. To list UID and GID of all the files in the directory use plugin `uidgid`.
 
 ### 15. Enhanced X11 integration
 
