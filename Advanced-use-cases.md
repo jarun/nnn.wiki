@@ -130,7 +130,7 @@ To enable the feature, copy the avdcpmv-patched binaries in your PATH. Note that
 
 Use the relevant program option to show the progress of the operations.
 
-## Control `nnn`'s active dir
+## Control active dir
 
 You can control `nnn`'s active directory from a plugin. Find the instructions [here](https://github.com/jarun/nnn/tree/master/plugins#controlling-nnns-active-directory).
 
