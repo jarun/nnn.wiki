@@ -21,6 +21,8 @@ If that's the case, clear (`undef`) the setting. E.g.:
     stty lwrap undef
     stty lnext undef
 
+You can do this when starting `nnn`. See the [quitcd scripts](https://github.com/jarun/nnn/tree/master/misc/quitcd).
+
 ## BSD terminal issue
 
 **TL;DR:** On releases previous to v2.7, use the keybind <kbd>K</kbd> to toggle selection if you are having issues with <kbd>^Y</kbd>.
