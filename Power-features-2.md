@@ -47,7 +47,7 @@ In addition to modification time (default), `nnn` can also order files by access
 
 ### 20. Trash files
 
-By default `nnn` deletes files irrecoverably using `rm`. To trash files instead, install `trash-cli`. Then tell `nnn` to use it:
+By default `nnn` deletes files irrecoverably using `rm`. To trash files instead, install FreeDesktop compliant `trash-cli`. Then tell `nnn` to use it:
 
     export NNN_TRASH=1
 
