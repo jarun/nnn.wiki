@@ -58,7 +58,7 @@
 - [[Working with lftp|https://github.com/jarun/nnn/wiki/Advanced-use-cases#working-with-lftp]]
 
 ##### Troubleshooting
-- [[Batch rename limitations|https://github.com/jarun/nnn/wiki/Troubleshooting#batch-rename-limitations]]
+- [[Batch rename limits|https://github.com/jarun/nnn/wiki/Troubleshooting#batch-rename-limits]]
 - [[Tmux configuration|https://github.com/jarun/nnn/wiki/Troubleshooting#tmux-configuration]]
 - [[Broken control keybind|https://github.com/jarun/nnn/wiki/Troubleshooting#broken-control-keybind]]
 - [[BSD terminal issue|https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue]]
