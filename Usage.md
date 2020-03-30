@@ -27,7 +27,7 @@ There is no config file. Associated files are at
 3. `nnn` v2.9 and below have `NNN_CONTEXT_COLORS`, `NNN_SSHFS_OPTS` and `NNN_RCLONE_OPTS`.
 4. Only the first character is considered if _not_ a `Ctrl-key` combo.
 
-## Command-line options
+## Program options
 
 ```
 usage: nnn [OPTIONS] [PATH]
@@ -64,7 +64,7 @@ optional args:
  -h      show help
 ```
 
-## Keyboard and mouse
+## Keyboard, mouse
 
 The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see the keybinds in your installed version.
 
