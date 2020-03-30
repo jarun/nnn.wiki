@@ -18,13 +18,13 @@
 - [[Status bar symbols|https://github.com/jarun/nnn/wiki#status-bar-symbols]]
 - [[Design factors|https://github.com/jarun/nnn/wiki#design-factors]]
 
-#### Usage
+##### Usage
 - [[Configuration|https://github.com/jarun/nnn/wiki/Usage#configuration]]
 - [[Command-line options|https://github.com/jarun/nnn/wiki/Usage#command-line-options]]
 - [[Keyboard and mouse|https://github.com/jarun/nnn/wiki/Usage#keyboard-and-mouse]]
 - [[Help|https://github.com/jarun/nnn/wiki/Usage#help]]
 
-#### How to
+##### How to
 - [[Add bookmarks|https://github.com/jarun/nnn/wiki/Basic-use-cases#add-bookmarks]]
 - [[Configure cd on quit|https://github.com/jarun/nnn/wiki/Basic-use-cases#configure-cd-on-quit]]
 - [[Hot-plugged drives|https://github.com/jarun/nnn/wiki/Basic-use-cases#hot-plugged-drives]]
@@ -48,11 +48,11 @@
 - [[Hidden files on top|https://github.com/jarun/nnn/wiki/Basic-use-cases#hidden-files-on-top]]
 - [[Disable bold fonts|https://github.com/jarun/nnn/wiki/Basic-use-cases#disable-bold-fonts]]
 
-#### Power features
+##### Power features
 - [[Power features 1|https://github.com/jarun/nnn/wiki/Power-features-1]]
 - [[Power features 2|https://github.com/jarun/nnn/wiki/Power-features-2]]
 
-#### Advanced
+##### Advanced
 - [[Customize keybinds|https://github.com/jarun/nnn/wiki/Advanced-use-cases#customize-keybinds]]
 - [[CLI-only opener|https://github.com/jarun/nnn/wiki/Advanced-use-cases#cli-only-opener]]
 - [[Configure as default FM|https://github.com/jarun/nnn/wiki/Advanced-use-cases#configure-as-default-fm]]
@@ -62,17 +62,17 @@
 - [[Pager as opener|https://github.com/jarun/nnn/wiki/Advanced-use-cases#pager-as-opener]]
 - [[Remote transfers with lftp|https://github.com/jarun/nnn/wiki/Advanced-use-cases#remote-transfers-with-lftp]]
 
-#### Troubleshooting
+##### Troubleshooting
 - [[Batch rename limitations|https://github.com/jarun/nnn/wiki/Troubleshooting#batch-rename-limitations]]
 - [[Tmux configuration|https://github.com/jarun/nnn/wiki/Troubleshooting#tmux-configuration]]
 - [[Broken control keybind|https://github.com/jarun/nnn/wiki/Troubleshooting#broken-control-keybind]]
 - [[BSD terminal issue|https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue]]
 
-#### Stats, info
+##### Stats, info
 - [[Performance|Performance]]
 - [[From noice to nnn|From noice to nnn]]
 
-#### Developer
+##### Developer
 - [[Verify sources|https://github.com/jarun/nnn/wiki/Developer-guides#verify-sources]]
 - [[Compile for Pi|https://github.com/jarun/nnn/wiki/Developer-guides#compile-for-pi]]
 - [[Compile on Cygwin|https://github.com/jarun/nnn/wiki/Developer-guides#compile-on-cygwin]]
