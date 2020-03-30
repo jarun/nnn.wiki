@@ -2,7 +2,7 @@
 <a><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Noto_Emoji_Oreo_1f42c.svg/96px-    Noto_Emoji_Oreo_1f42c.svg.png" /></a>
 </p>
 
-#### Concepts
+##### Concepts
 - [[Contexts|https://github.com/jarun/nnn/wiki#contexts]]
   - [[Context color|https://github.com/jarun/nnn/wiki#context-color]]
   - [[Dual pane|https://github.com/jarun/nnn/wiki#dual-pane]]
