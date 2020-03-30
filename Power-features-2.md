@@ -1,4 +1,4 @@
-This is the second part of the power features series.
+This is the second part of the power features series ([Part 1](https://github.com/jarun/nnn/wiki/Power-features-1)).
 
 ### 11. Full-featured batch file renamer*
 
