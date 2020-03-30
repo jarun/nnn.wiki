@@ -30,7 +30,7 @@
 - [[Previews|https://github.com/jarun/nnn/wiki/Basic-use-cases#previews]]
 - [[Browse, rename images|https://github.com/jarun/nnn/wiki/Basic-use-cases#browse-rename-images]]
 - [[Read pdf as text|https://github.com/jarun/nnn/wiki/Basic-use-cases#read-pdf-as-text]]
-- [[Text file in new pane/tab/window|https://github.com/jarun/nnn/wiki/Basic-use-cases#text-file-in-new-panetabwindow]]
+- [[Detached text|https://github.com/jarun/nnn/wiki/Basic-use-cases#detached-text]]
 - [[Run commands|https://github.com/jarun/nnn/wiki/Basic-use-cases#run-commands]]
   - [[Shell depth indicator|https://github.com/jarun/nnn/wiki/Basic-use-cases#shell-depth-indicator]]
 - [[Launch applications|https://github.com/jarun/nnn/wiki/Basic-use-cases#launch-applications]]
