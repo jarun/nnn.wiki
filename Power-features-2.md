@@ -36,7 +36,7 @@ The plugins `fzopen` and `fzcd`are handy to fuzzy search and find a file/directo
 
 ### 19. Compile out features
 
-Compiling `nnn` from source is super-easy because of minimal library dependencies. We take complete advantage of this! On of the major implementation aspects of `nnn` is extreme modularity. So you can pick just the pieces you need and make it even leaner and lighter!!! For example, you can compile out libreadline usage [`O_NORL=1`] (and let `nnn` use its own input handler), compile in PCRE and replace POSIX regex calls [`O_PCRE=1`], compile out mouse support [`O_NOMOUSE=1`] and compile out locale support [`O_NOLOC=1`] (risky). You can also compile `nnn` statically [`O_STATIC=1`].
+Compiling `nnn` from source is super-easy because of minimal library dependencies. And we take complete advantage of this! One of the major implementation aspects of `nnn` is extreme modularity. So you can pick just the pieces you need and make it even leaner and lighter!!! For example, you can compile out libreadline usage [`O_NORL=1`] (and let `nnn` use its own input handler), compile in PCRE and replace POSIX regex calls [`O_PCRE=1`], compile out mouse support [`O_NOMOUSE=1`] or compile out locale support [`O_NOLOC=1`] (risky). You can also compile `nnn` statically [`O_STATIC=1`].
 
 ### 20. Access time and inode change time*
 
