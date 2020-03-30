@@ -28,7 +28,9 @@ Mount status external storage devices can be toggled in a REPL using the plugin 
 
 For auto-mounting external storage drives use udev rules or udisks wrappers.
 
-## Previews
+## Image & video
+
+#### Previews
 
 ![](https://i.imgur.com/14iPDIq.png)
 
@@ -40,7 +42,7 @@ There are several plugins to preview images and videos in the terminal:
 
 In addition, the plugin `imgsxiv` (opens its own window) is particularly useful to browse images in a directory, set the wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts)).
 
-## Browse, rename images
+#### Browse, rename images
 
 The following procedure uses `imgsxiv` plugin and `dmenu` (`zenity` can replace `dmenu`).
 
