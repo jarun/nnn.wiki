@@ -4,49 +4,49 @@ This is the second part of the power features series.
 
 Plugin `.nmv` is a full-featured batch renamer utility that `nnn` auto-detects and invokes. If plugins are not installed `nnn` uses the built-in (and feature limited) fallback batch file renaming capability.
 
-### 12. Trash files
+### 12. Auto-synced selection for terminal multiplexers
+
+All instances of `nnn` write to the same selection file on the disk when a file is selected. The file paths written by the last instance in which files were selected is available to all other instances. So, if you have 2 instances of `nnn` _open_ in 2 panes of a terminal multiplexer, you can select in one pane and use the selection (e.g. to copy or move) in the other pane.
+
+### 13. Open text files detached
+
+It's easy to set up custom a text file opener script for `nnn` to open text based files in a new `tmux` split pane or a new terminal tab/window [instructions](https://github.com/jarun/nnn/wiki/Basic-use-cases#text-file-in-new-panetabwindow).
+
+### 14. Run custom commands with fine grained controls
+
+`nnn` can not only run custom commands with configurable keybinds (e.g. `git log` with <kbd>g</kbd>), you can also control several aspects of how the commnd would be run. Head [here](https://github.com/jarun/nnn/tree/master/plugins#running-commands-as-plugin) for details. The information is available in the man page as well.
+
+### 15. Export file list*
+
+Use the shortcut <kbd>></kbd> to export the list of (filtered) entries to a temporary file and edit it in your editor.
+
+There's also a plugin `treeview` to list the files in the current directory along with permissions and size as a tree.
+
+### 16. Enhanced X11 integration
+
+In addition to opening all files with the desktop opener by default in a desktop environment, `nnn` comes with an additional otpion `-x` to show desktop notifications when operations like copy, move or remove complete and to keep selection in sync with the system clipboard.
+
+### 17. Configurable middle mouse click*
+
+If your version of `ncurses` supports it, the middle mouse click can be configured to emulate any key using by defining the config option `NNN_MCLICK`.
+
+### 18. Subtree search and open file (or go to directory)
+
+The plugins `fzopen` and `fzcd`are handy to fuzzy search and find a file/directory in a subtree and open it or open the containing directory in the current or a different context in `nnn`.
+
+### 19. Access time and inode change time*
+
+In addition to modification time (default), `nnn` can also order files by access time and inode change time.
+
+### 20. Trash files
 
 By default `nnn` deletes files irrecoverably using `rm`. To trash files instead, install `trash-cli`. Then tell `nnn` to use it:
 
     export NNN_TRASH=1
-
-### 13. Auto-synced selection for terminal multiplexers
-
-All instances of `nnn` write to the same selection file on the disk when a file is selected. The file paths written by the last instance in which files were selected is available to all other instances. So, if you have 2 instances of `nnn` _open_ in 2 panes of a terminal multiplexer, you can select in one pane and use the selection (e.g. to copy or move) in the other pane.
-
-### 14. Open text files detached
-
-It's easy to set up custom a text file opener script for `nnn` to open text based files in a new `tmux` split pane or a new terminal tab/window [instructions](https://github.com/jarun/nnn/wiki/Basic-use-cases#text-file-in-new-panetabwindow).
-
-### 15. Run custom commands with fine grained controls
-
-`nnn` can not only run custom commands with configurable keybinds (e.g. `git log` with <kbd>g</kbd>), you can also control several aspects of how the commnd would be run. Head [here](https://github.com/jarun/nnn/tree/master/plugins#running-commands-as-plugin) for details. The information is available in the man page as well.
-
-### 16. Export file list*
-
-Use the shortcut <kbd>></kbd> to export the list of files to a temporary file and edit it in your editor.
-
-There's also a plugin `treeview` to list the files in the current directory along with permissions and size as a tree.
-
-### 17. Enhanced X11 integration
-
-In addition to opening all files with the desktop opener by default in a desktop environment, `nnn` comes with an additional otpion `-x` to show desktop notifications when operations like copy, move or remove complete and to keep selection in sync with the system clipboard.
-
-### 18. Configurable middle mouse click*
-
-If your version of `ncurses` supports it, the middle mouse click can be configured to emulate any key using by defining the config option `NNN_MCLICK`.
-
-### 19. Subtree search and open file (or go to directory)
-
-The plugins `fzopen` and `fzcd`are handy to fuzzy search and find a file/directory in a subtree and open it or open the containing directory in the current or a different context in `nnn`.
-
-### 20. Access time and inode change time*
-
-In addition to modification time (default), `nnn` can also order files by access time and inode change time.
 
 ### BONUS: cool goodies!
 
 1. If an idle timeout is set and none of the platform-specific terminal lockers are found, `nnn` invokes `cmatrix` as the fallback. Try the option `-t` for this really cool eye candy!
 2. Use option `-F` to show fortune cookies in the help and settings screen (key <kbd>?</kbd>)!*
 
-*: These features are still in master, ready for the next release.
+__*: These features are still in master, ready for the next release.__
