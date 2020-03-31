@@ -48,7 +48,7 @@
 ##### Advanced
 - [Custom keybinds](https://github.com/jarun/nnn/wiki/Advanced-use-cases#custom-keybinds)
 - [CLI-only opener](https://github.com/jarun/nnn/wiki/Advanced-use-cases#cli-only-opener)
-- [Set as default FM](https://github.com/jarun/nnn/wiki/Advanced-use-cases#set-as-default-fm)
+- [Desktop integration](https://github.com/jarun/nnn/wiki/Advanced-use-cases#desktop-integration)
 - [cp mv progress](https://github.com/jarun/nnn/wiki/Advanced-use-cases#cp-mv-progress)
 - [Control active dir](https://github.com/jarun/nnn/wiki/Advanced-use-cases#control-active-dir)
 - [Termux tips](https://github.com/jarun/nnn/wiki/Advanced-use-cases#termux-tips)
