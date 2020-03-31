@@ -17,21 +17,40 @@ If you have a custom opener (like [`nuke`](https://github.com/jarun/nnn/blob/mas
     # export NNN_OPENER=nuke
     nnn -c
 
-## Set as default FM
+## Desktop integration
 
-It's possible to configure `nnn` as your default file manager and set a keybind to launch it. The procedure is tested on the XFCE4 desktop.
+To make `nnn` available in a XDG compatible desktop environment like GNOME, KDE, XFCE, etc. a [`nnn.desktop`](https://github.com/jarun/nnn/tree/master/misc/desktop/nnn.desktop) file is provided. To install it, run:
 
-#### Create a script `nwrap` with the necessary exports
-
+```sh
+make install-desktop
 ```
-$ cat /usr/local/bin/nwrap
+
+Or copy [`nnn.desktop`](https://github.com/jarun/nnn/tree/master/misc/desktop/nnn.desktop) to `~/.local/share/applications/`.
+
+This will show a `nnn` entry in your desktop's application menu, search, in graphical applications' *Open with* menu, etc.
+
+Note that when started from a display manager (GDM, ...) the desktop environment might start `nnn` in a terminal without calling any login shell. So if `NNN_*` variables are exported in e.g. `.bashrc`, `.zshrc`, `.bash_profile`, and not in `.profile` or `.xprofile` it might never be sourced, and thus never be available to `nnn`.
+
+### Keep your variable exports in `.bashrc`
+
+If you want to keep your variable exports in `.bashrc` and your display manager never sources it, you can change the `Exec=` line in `nnn.profile` like so:
+
+```.desktop
+Exec=bash -lc "nnn %f"
+```
+
+### Use a wrapper script to export variables
+
+Or you can also call `nnn` in a wrapper script with necessary exports, example:
+
+```sh
 #!/bin/sh
 
 # If you use pywal, you need to restore the scheme here
 # (cat ~/.cache/wal/sequences &)
 
 export NNN_BMS="D:~/Downloads;v:~/Videos"
-export NNN_CONTEXT_COLORS="5236"
+export NNN_COLORS="5236"
 alias nsel="cat ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/.selection | tr '\0' '\n'"
 
 # To use a CLI opener, specify the `-c` option to `nnn`
@@ -45,50 +64,19 @@ stty stop undef
 nnn -n "$@"
 ```
 
-Make the script executable with `chmod +x nwrap` and drop `nwrap` in your `PATH`.
+Call it, e.g., `nwrap`, make it executable with `chmod +x nwrap` and drop it in your `PATH`.
 
-#### Create a script `nnnfm` to invoke `nwrap` in xfce4-terminal
+### Deeper GNOME integration
 
-```
-$ cat /usr/local/bin/nnnfm
-#!/bin/sh
+You can edit `nnn.desktop` to integrate more deeply with some GNOME features:
 
-xfce4-terminal -e "nwrap \"$*\""
-```
-
-Make the script executable and drop `nnnfm` in your `PATH`.
-
-You can now optionally **_set a keybind to launch_** `nnnfm` from your DE settings.
-
-#### Create the nnn.desktop file
-
-```
-$ cat /usr/share/applications/nnn.desktop
-[Desktop Entry]
-Type=Application
-Name=nnn
-Comment=Launches the nnn file manager
-Icon=utilities-terminal
-Terminal=true
-Exec=nnnfm
-Categories=ConsoleOnly;System;FileTools;FileManager
-MimeType=inode/directory;
-```
-
-Now got to the preferred applications menu from Settings (or run `exo-preferred-applications -c`) and select `nnnfm` as your default file manager.
-
-#### GNOME-specific nnn.desktop file
-
-GNOME users can launch `nnn` using `gnome-terminal`. Sample `nnn.desktop` file:
-
-```
-$ cat /usr/share/applications/nnn.desktop
+```.desktop
 [Desktop Entry]
 Name=NNN for gnome
 GenericName=NNN
 Comment=Supercute cli
 Keywords=shell;prompt;command;commandline;cmd;nnn;
-Exec=gnome-terminal --class "NNN" -- bash -ilc nnn
+Exec=gnome-terminal --class "NNN" -- bash -ilc "nnn %f"
 Icon=org.gnome.Terminal
 Type=Application
 Categories=GNOME;GTK;System;TerminalEmulator;
@@ -98,18 +86,36 @@ OnlyShowIn=GNOME;Unity;
 StartupWMClass=NNN
 ```
 
-Details:
-1. `--class "NNN"` used to group all nnn instances together and `StartupWMClass=NNN` to tell launcher which windows should be associated with this icon
-2. `bash -ilc nnn` used to force bash to read `~/.profile`, `~/.bashrc` and so on, so all your env vars and functions work in nnn too. Same applies to xfce variant - just use `Exec=xfce4-terminal -e 'bash -ilc nnn'`
-3. placing `nnn.desktop` in `$HOME/.local/share/applications` allows you to create launcher icon in case you haven't access to sudo (and let it survive during system reinstall)
+`--class "NNN"` is used to group all `nnn` instances together and `StartupWMClass=NNN` to tell launcher which windows should be associated with this icon.
 
-#### On a Tiling Window Manager
+## Launch `nnn` with a keyboard shortcut
 
-If you are using a Tiling Window Manager like `i3wm`, `bspwm` or `awesomewm` you can launch `nnn` with a keyboard shortcut.
+### On a Desktop Environment (KDE, GNOME, XFCE)
 
-1. Create a `nwrap` script.
-2. Drop the script in your `PATH`.
-3. On the keyboard shortcuts section of your WM config file, you need to add a shortcut to launch `nwrap`. Here's is an example for `sxhkd`, you need to change `xfce4-terminal` to the terminal you want to use:
+#### XDG application method
+
+If your DE supports setting keybindings to applications, just install `nnn.desktop`, as explained [above](#desktop-integration). Then set a keybind from you DE's settings.
+
+#### Wrapper script method
+
+You might want to create a wrapper script to launch `nnn` in a terminal, example with `xfce4-terminal`:
+
+```sh
+#!/bin/sh
+
+xfce4-terminal -e "nnn \"$*\""
+```
+Name it, e.g. , `nnnfm`, make it executable, and drop it in your `PATH`.
+
+You can now **_set a keybind to launch_** `nnnfm` from your DE settings.
+
+##### Set as default file manager in XFCE
+
+Now go to the preferred applications menu from Settings (or run `exo-preferred-applications -c`) and select `nnnfm` as your default file manager.
+
+### On a bare X window manager (`i3wm`, `bspwm`, `awesomewm` ...)
+
+On the keyboard shortcuts section of your WM config file, you need to add a shortcut to launch `nnn` in a terminal. Here's is an example for `sxhkd`, you need to change `xfce4-terminal` to the terminal you want to use:
 
 ```
 ## File Manager
