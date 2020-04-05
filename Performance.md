@@ -29,7 +29,7 @@
 - replace quicksort with a more aggressive algorithm by favoring space over time complexity (once there was a random load option, now removed)
 - call non-standard platform-specific APIs like `getdents()`/`getdents64()` (the _Description_ section in the Linux man page starts with _These  are not the interfaces you are interested in_); applies to Linux-specific `statx()` too
 - spend time on performance optimization over 10K entries in a dir as this is not the regular case and the performance with 10K files is quite good with the current implementation (in addition SSD and NVMe are the future)
-- use lazy/background/threaded load (`nnn` supports disk usage mode, sort orders and _nav-as-you-type_ as program options, so it needs to `stat` all files first for a _correct_ ordering of the entries)
+- use lazy/background/threaded load (`nnn` supports disk usage mode, sort orders and _nav-as-you-type_ as program options, so it needs to `stat` all files first for a _correct_ calculation/ordering of the entries)
 
 ## Comparison
 
