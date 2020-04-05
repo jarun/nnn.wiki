@@ -37,7 +37,7 @@
   - performance with 10K files is good enough today
   - SSD/NVMe are the future
 - use lazy/background/threaded load
-  - the du, sort and _nav-as-you-type_ program options require a `stat` all files beforehand
+  - du, sort and _nav-as-you-type_ program options require the `stat` of all entries
 
 ## Comparison
 
