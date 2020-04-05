@@ -6,7 +6,7 @@
 
 `nnn` uses highly optimized algorithms for performance.
 
-#### Significant factors:
+#### Significant factors
 
 - quicksort with pre-filters to sort by filename, time, size etc.
 - 0 fragmentation - no byte loss while storing file name of directory entries
@@ -26,7 +26,7 @@
 - `O3` level compiler optimization
 - 0-warning statically-analyzed code (forced `-Wall -Wextra -Werror` in CI)
 
-#### Rejected optimization options:
+#### Rejected optimization options
 
 - replace quicksort with a more aggressive algorithm (favor space over time complexity)
   - usually not perceptible by human beings
