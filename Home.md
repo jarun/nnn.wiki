@@ -239,11 +239,12 @@ The minimum file size unit is byte (B). The rest are K, M, G, T, P, E, Z, Y (pow
 | `*` | Executable |
 | `\|` | Fifo |
 | `=` | Socket |
-| `@` | Symbolic link (dimmed) |
-| | Hard link (dimmed) |
+| `@` | Symlink to file (dimmed) |
 | `b` | Block device |
 | `c` | Character device |
 | `?` | Unknown |
+
+Note: All links (hard/sym) are dimmed.
 
 ### Status bar symbols
 
