@@ -4,8 +4,6 @@
 
 ## Optimization techniques
 
-`nnn` uses highly optimized algorithms for performance.
-
 #### Significant factors
 
 - quicksort with pre-filters to sort by filename, time, size etc.
