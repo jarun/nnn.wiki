@@ -244,7 +244,7 @@ The minimum file size unit is byte (B). The rest are K, M, G, T, P, E, Z, Y (pow
 | `c` | Character device |
 | `?` | Unknown |
 
-Note: All links (hard/sym) are dimmed.
+**Note:** All links (hard/sym) are dimmed.
 
 ### Status bar symbols
 
