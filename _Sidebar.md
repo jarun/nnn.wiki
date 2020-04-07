@@ -35,7 +35,7 @@
 - [File picker](https://github.com/jarun/nnn/wiki/Basic-use-cases#file-picker)
 - [Remote mounts](https://github.com/jarun/nnn/wiki/Basic-use-cases#remote-mounts)
 - [Synced quick notes](https://github.com/jarun/nnn/wiki/Basic-use-cases#synced-quick-notes)
-- [Drag and drop](https://github.com/jarun/nnn/wiki/Basic-use-cases#drag-and-drop)
+- [[Drag and drop|https://github.com/jarun/nnn/wiki/Basic-use-cases#drag-and-drop]]
 - [Duplicate file](https://github.com/jarun/nnn/wiki/Basic-use-cases#duplicate-file)
 - [Create batch links](https://github.com/jarun/nnn/wiki/Basic-use-cases#create-batch-links)
 - [Hidden files on top](https://github.com/jarun/nnn/wiki/Basic-use-cases#hidden-files-on-top)
