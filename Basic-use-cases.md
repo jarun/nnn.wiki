@@ -108,7 +108,9 @@ Set `$VISUAL` (or `$EDITOR` if you don't have `$VISUAL`) to `ewrap`:
 
     export VISUAL=ewrap
 
-Start `nnn` with the program option `-e`. If you are using `nuke` as opener modify it to use `ewrap` for text files.
+Start `nnn` with the program option `-e`.
+
+If you are using `nuke` as opener modify it to use `ewrap` for text files. You can also enhance `ewrap` (re-use code from `nuke`) to handle text files by file type and use the right program (e.g. w3m for html, man for man pages). That way you don't have to change the opener.
 
 **IMPORTANT:** Use the program option `-E` with detached text editing enabled. `nnn` internal operations which need to wait for the editor (like batch rename, copy/move as) wouldn't work as usual because the control returns to `nnn` after the terminal emulator is spawned. To avoid this, set `$VISUAL` as above and `$EDITOR` to a CLI editor (like `vim`). The program option forces `$EDITOR` to be used for internal operations (overriding `$VISUAL` which takes precedence otherwise).
 
