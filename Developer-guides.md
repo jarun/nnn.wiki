@@ -40,12 +40,6 @@ Install the PCRE development library and set the Makefile variable `O_PCRE`. On 
 
     make O_NOMOUSE=1 strip
 
-#### Compile out locale
-
-    make O_NOLOC=1 strip
-
-Use it only if locale support is not required.
-
 #### Compile out batch renamer
 
     make O_NOBATCH=1 strip
@@ -63,6 +57,12 @@ Verify the binary.
 
     file nnn
     nnn: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), statically linked, for GNU/Linux 2.6.32, BuildID[sha1]=1be54d27687f83cf42393dd59dba2723798956de, stripped
+
+#### Compile out locale
+
+    make O_NOLOC=1 strip
+
+Use it only if locale support is not required. This option may break file names and status bar.
 
 ## Compile for Pi
 
