@@ -300,7 +300,7 @@ Here's a list of the design decisions driving the core `nnn` program:
   - it's also a risk to privacy and confidentiality (users should see only what they *explicitly* want to see)
   - `nnn` is not a image viewer or pager or editor, there are excellent utilities which specialize in those areas and can be integrated easily
 - Only directories in color, no icons
-  - To search by extension, use filter or sort by extension option
+  - To search/group by extension, use filter or sort by extension option
 - Scan each directory on visit (even in disk usage analyzer mode) rather than storing all the information from the first scan. This keeps the information up to date. To compensate, use fast re-scan with highly optimized algorithms.
 - No floating point calculations
 - No feature bloat
