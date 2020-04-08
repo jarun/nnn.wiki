@@ -56,10 +56,15 @@ Use it if you have plugin `.nmv` (bash script).
 
 #### Compile statically
 
-Install the GPM development library and set the Makefile variable `O_STATIC`. On Ubuntu 16.04:
+Install the GPM development library and set the Makefile variable `O_STATIC`.
+
+On Ubuntu 16.04:
 
     sudo apt install libgpm-dev
     make O_STATIC=1 strip
+
+On macOS: It's not possible to compile with `-static` on macOS at the moment. So please ignore this option if you're on macOS.
+> This option will not work on Mac OS X unless all libraries (including libgcc.a) have also been compiled with -static. Since neither a static version of libSystem.dylib nor crt0.o are provided, this option is not useful to most people.
 
 Verify the binary.
 
