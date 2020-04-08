@@ -142,6 +142,10 @@ You can control `nnn`'s active directory from a plugin. Find the instructions [h
 
 ## Termux tips
 
+#### General
+
+It may be a good idea to let the default opener handle non-text files. Set `$VISUAL`/`$EDITOR` to your preferred CLI editor and use the program option `-e`. The program option `-R` disables rollover at edges (useful on smaller form factors). Also see the mouse click options for simplified navigation and and usability with touch.
+
 #### Copy to clipboard
 
 - Install the [Termux:API](https://play.google.com/store/apps/details?id=com.termux.api) app from Google Play
