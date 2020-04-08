@@ -1,6 +1,6 @@
 ## Welcome to the `nnn` wiki!
 
-The intention of this wiki is to make the transition to a new utility simpler and keep the learning curve low. It's editable. Feel free to add to the knowledge base.
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Noto_Emoji_Oreo_1f34a.svg/96px-Noto_Emoji_Oreo_1f34a.svg.png) The intention of this wiki is to make the transition to a new utility simpler and keep the learning curve low. It's editable. Feel free to add to the knowledge base.
 
 Visit the [project home](https://github.com/jarun/nnn) for the list of features, installation instructions and general usage.
 
