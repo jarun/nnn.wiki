@@ -1,7 +1,3 @@
-<p align="center">
-<a><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Noto_Emoji_Oreo_1f34a.svg/96px-Noto_Emoji_Oreo_1f34a.svg.png" /></a>
-</p>
-
 ##### Concepts
 - [Contexts](https://github.com/jarun/nnn/wiki#contexts)
   - [Context color](https://github.com/jarun/nnn/wiki#context-color)
