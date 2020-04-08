@@ -271,6 +271,7 @@ The minimum file size unit is byte (B). The rest are K, M, G, T, P, E, Z, Y (pow
 Here's a list of the design decisions driving the core `nnn` program:
 
 - Clean and clutter-free single-window view focused on content
+  - Easily switch context/tabs with (Sh)TAB
 - One utility instead of multiple utilities for related tasks e.g.
   - file management, disk usage analysis, launching apps etc.
 - Zero-config comfort-zone for GUI users _out of the box_
@@ -291,6 +292,7 @@ Here's a list of the design decisions driving the core `nnn` program:
   - no child directory panes as at one point only one pane is actively used (parent or child)
   - select child directory when parent dir is visited from child dir
 - No file previews (in core `nnn`)
+  - no standard available
   - mostly boils down to image browsing and previews; the `sxiv` plugin integrates very well with `nnn` and can be used to browse images, set wallpaper, copy path, browse and rename etc.
   - 2 additional plugins to view images and image thumbnails in the terminal
   - text preview of PDF files is supported through plugin
@@ -298,6 +300,7 @@ Here's a list of the design decisions driving the core `nnn` program:
   - it's also a risk to privacy and confidentiality (users should see only what they *explicitly* want to see)
   - `nnn` is not a image viewer or pager or editor, there are excellent utilities which specialize in those areas and can be integrated easily
 - Only directories in color, no icons
+  - To search by extension, use filter or sort by extension option
 - Scan each directory on visit (even in disk usage analyzer mode) rather than storing all the information from the first scan. This keeps the information up to date. To compensate, use fast re-scan with highly optimized algorithms.
 - No floating point calculations
 - No feature bloat
