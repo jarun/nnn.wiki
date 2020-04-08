@@ -275,7 +275,6 @@ Here's a list of the design decisions driving the core `nnn` program:
 - Only directories in color, no icons
   - To search/group by extension, use filter or sort by extension option
 - No file previews (in core `nnn`)
-  - no standard available
   - mostly boils down to image browsing and previews; the `sxiv` plugin integrates very well with `nnn` and can be used to browse images, set wallpaper, copy path, browse and rename etc.
   - 2 additional plugins to view images and image thumbnails in the terminal
   - text preview of PDF files is supported through plugin
