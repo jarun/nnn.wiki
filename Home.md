@@ -1,8 +1,3 @@
-![](https://i.imgur.com/4XqgxxW.png)
----
-
-<p align="center"><i>contexts, file type indicators, multi-selection, numeric sort in dual-pane (using dvtm)</i></p>
-
 ## Welcome to the `nnn` wiki!
 
 The intention of this wiki is to make the transition to a new utility simpler and keep the learning curve low. It's editable. Feel free to add to the knowledge base.
