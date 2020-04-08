@@ -86,6 +86,10 @@ Special keys at **_empty filter prompt_**:
 
 Additional special keys at **_empty filter prompt_** in **_nav-as-you-type_** mode:
 
+<table>
+<tr><th>Listing 1</th><th>Listing 2</th></tr>
+<tr><td>
+
 | Key | Function |
 |:---:| --- |
 | <kbd>'</kbd> | Go to first non-dir file |
@@ -94,12 +98,19 @@ Additional special keys at **_empty filter prompt_** in **_nav-as-you-type_** mo
 | <kbd>-</kbd> | Go to last visited dir |
 | <kbd>.</kbd> | Show hidden files |
 | <kbd>;</kbd> | Run a plugin by its key |
+
+</td><td>
+
+| Key | Function |
+|:---:| --- |
 | <kbd>=</kbd> | Launch a GUI application |
 | <kbd>></kbd> | Export file list |
 | <kbd>@</kbd> | Visit start dir |
 | <kbd>]</kbd> | Show command prompt |
 | <kbd>`</kbd> | Visit / |
 | <kbd>~</kbd> | Go HOME |
+
+</td></tr> </table>
 
 #### Common regex use cases
 
