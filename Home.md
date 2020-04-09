@@ -17,13 +17,13 @@ Cycle contexts using <kbd>Tab</kbd> or <kbd>Shift+Tab</kbd>. Use context-specifi
 
 A new context copies the state of the previous context.
 
-#### Context color
+### Context color
 
 Each context can have its own color specified in `NNN_COLORS`. The color codes are:
 
     0: black, 1: red, 2: green, 3: yellow, 4: blue (default), 5: magenta, 6: cyan, 7: white
 
-#### Dual pane
+### Dual pane
 
 The `nnn` way is to work with multiple contexts using <kbd>Tab</kbd> or <kbd>Shift+Tab</kbd>.
 
