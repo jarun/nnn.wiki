@@ -143,6 +143,8 @@ A selection can be edited, copied, moved, removed, archived or linked. Example w
 
 Absolute paths of the selected files are copied to `.selection` file in the config directory.
 
+### Editing selection
+
 To edit the selection use the _edit selection_ key. Use this key to remove a file from selection after you navigate away from its directory or remove duplicates. Editing doesn't end the selection mode. You can add more files to the selection and edit the list again. If no file is selected in the current session, this option attempts to list the selection file.
 
 ### Access selection outside `nnn`
