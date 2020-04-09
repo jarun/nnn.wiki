@@ -35,10 +35,6 @@
 - [Hidden files on top](https://github.com/jarun/nnn/wiki/Basic-use-cases#hidden-files-on-top)
 - [Disable bold fonts](https://github.com/jarun/nnn/wiki/Basic-use-cases#disable-bold-fonts)
 
-##### Power features
-- [Power features 1](https://github.com/jarun/nnn/wiki/Power-features-1)
-- [Power features 2](https://github.com/jarun/nnn/wiki/Power-features-2)
-
 ##### Advanced
 - [Custom keybinds](https://github.com/jarun/nnn/wiki/Advanced-use-cases#custom-keybinds)
 - [CLI-only opener](https://github.com/jarun/nnn/wiki/Advanced-use-cases#cli-only-opener)
@@ -48,6 +44,7 @@
 - [Termux tips](https://github.com/jarun/nnn/wiki/Advanced-use-cases#termux-tips)
 - [Pager as opener](https://github.com/jarun/nnn/wiki/Advanced-use-cases#pager-as-opener)
 - [Working with lftp](https://github.com/jarun/nnn/wiki/Advanced-use-cases#working-with-lftp)
+- [Power toys](https://github.com/jarun/nnn/wiki/Power-toys)
 
 ##### Troubleshooting
 - [Batch rename limits](https://github.com/jarun/nnn/wiki/Troubleshooting#batch-rename-limits)
