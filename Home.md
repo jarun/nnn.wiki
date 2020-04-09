@@ -58,7 +58,7 @@ Sessions can be loaded dynamically from within a running `nnn` instance, or with
 
 ## Filters
 
-Filters are strings to find matching entries in the current directory instantly (_search-as-you-type_). There is a [program option](https://github.com/jarun/nnn/wiki/Usage#program-options) to switch to regex filters. Matches are case-insensitive by default. In each context the last filter is persisted at runtime or in saved sessions.
+Filters are strings (or regex patterns) to find matching entries in the current directory instantly (_search-as-you-type_). Matches are case-insensitive by default. The last filter in each context is persisted at runtime or in saved sessions.
 
 #### Special keys at filter prompt
 
