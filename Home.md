@@ -125,7 +125,7 @@ To start in _nav-as-you-type_ mode, use the program option `-n` or press <kbd>^N
 
 ## Selection
 
-`nnn` allows file selection across directories and contexts!
+_`nnn` allows file selection across directories and contexts!_
 
 There are 3 groups of [keybinds](https://github.com/jarun/nnn/wiki/Usage#keyboard-mouse) to add files to selection:
 
