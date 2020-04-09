@@ -119,7 +119,7 @@ Use regex for case-sensitive filtering with wide chars as the function [`strcase
 
 In this mode directories are opened in filter mode, allowing continuous navigation.
 
-When there's a unique match and it's a directory, `nnn` auto selects the directory and enters it in this mode. Program option `-A` to disables this.
+When there's a unique match and it's a directory, `nnn` auto selects the directory and enters it in this mode. Program option `-A` disables this.
 
 To start in _nav-as-you-type_ mode, use the program option `-n` or press <kbd>^N</kbd>.
 
