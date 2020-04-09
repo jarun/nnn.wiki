@@ -117,13 +117,11 @@ Use regex for case-sensitive filtering with wide chars as the function [`strcase
 
 ## Nav-as-you-type
 
-In this mode directories are opened in filter mode, allowing continuous navigation. Works best with the **arrow keys**.
+In this mode directories are opened in filter mode, allowing continuous navigation.
 
-When there's a unique match and it's a directory, `nnn` auto selects the directory and enters it in this mode. Use the relevant [program option](https://github.com/jarun/nnn/wiki/Usage#program-options) to disable this behaviour.
+When there's a unique match and it's a directory, `nnn` auto selects the directory and enters it in this mode. Program option `-A` to disables this.
 
-This mode takes navigation to the next level when short, unique keypress sequences are possible. For example, to reach `nnn` development directory (located at `~/GitHub/nnn`) from my `$HOME` (which is the default directory the terminal starts in), I use the sequence <kbd>g</kbd><kbd>n</kbd>.
-
-To start in _nav-as-you-type_ mode, use the relevant [program option](https://github.com/jarun/nnn/wiki/Usage#program-options) or press the _nav-as-you-type_ toggle key.
+To start in _nav-as-you-type_ mode, use the program option `-n` or press <kbd>^N</kbd>.
 
 ## Selection
 
