@@ -184,17 +184,17 @@ xargs -0 ls -l < $sel // compare 2 selected files
 
 ## List input
 
-`nnn` can receive a list of files as input. The paths should be NUL-separated ('\0') but doesn't need to be NUL-terminated. Paths and can be relative to the current directory or absolute.
+`nnn` can receive a list of NUL-separated ('\0') file paths as input. Paths and can be relative to the current directory or absolute.
 
 Input is limited by 65,536 paths or 256 MiB of input.
 
-Start `nnn` in this mode by writing to its standard input. So the output of another command can be piped to it. For example, to list files in current directory larger than 1M:
+Start `nnn` in this mode by writing to its standard input. E.g., to list files in current directory larger than 1M:
 
 ```sh
 find -maxdepth 1 -size +1M -print0 | nnn
 ```
 
-or you can redirect a list from a file:
+or redirect a list from a file:
 
 ```sh
 nnn < files.txt
@@ -202,7 +202,7 @@ nnn < files.txt
 
 A temporary directory will be created containing symlinks to the given paths. Any action performed on these symlinks will be performed _only_ on their targets, after which they might become invalid.
 
-Though the term "files" is used, any input is valid as long as it's a valid path. **Invalid paths are ignored.**
+**Invalid paths in the input are ignored.**
 
 ## Prompts
 
