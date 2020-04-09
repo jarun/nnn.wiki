@@ -7,8 +7,7 @@ Visit the [project home](https://github.com/jarun/nnn) for the list of features,
 The name `nnn` is a recursive acronym from _Nnn's Not Noice!_.
 
 ## Contexts
-
-Contexts serve the purpose of exploring multiple directories simultaneously. 4 contexts are available. The status of the contexts are shown in the top left corner:
+Explore multiple directories simultaneously with 4 contexts. The status is shown in the top left corner:
 
 - the current context is in reverse video
 - other active contexts are underlined
@@ -16,26 +15,19 @@ Contexts serve the purpose of exploring multiple directories simultaneously. 4 c
 
 Cycle contexts using <kbd>Tab</kbd> or <kbd>Shift+Tab</kbd>. Use context-specific colors (see below) to identify each context easily.
 
-On context creation, the state of the previous context is copied. Each context remembers its last visited directory.
+A new context copies the state of the previous context.
 
 ### Context color
 
-Each context can have its own directory color specified in `NNN_COLORS`. The color codes are:
+Each context can have its own color specified in `NNN_COLORS`. The color codes are:
 
     0: black, 1: red, 2: green, 3: yellow, 4: blue (default), 5: magenta, 6: cyan, 7: white
 
 ### Dual pane
 
-The `nnn` way is to work with multiple contexts for repetitive workflows. E.g.,
-- select files in context 1
-- <kbd>Tab</kbd> to context 2 (which also creates a new context if necessary)
-- navigate to destination directory in context 2
-- move the selection
-- continue with other workflows with these 2 contexts.
+The `nnn` way is to work with multiple contexts using <kbd>Tab</kbd> or <kbd>Shift+Tab</kbd>.
 
-**Tip:** Set different directory colors to easily distinguish between contexts.
-
-It's possible to simulate dual pane too! Any number of `nnn` instances can be opened simultaneously using a terminal multiplexer. For example, to open 2 instances or a dual pane mode in [`dvtm`](https://github.com/martanne/dvtm), run:
+For dual pane, use a terminal multiplexer. For example, to open 2 instances or a dual pane mode in [`dvtm`](https://github.com/martanne/dvtm), run:
 
 ```sh
 dvtm n n
