@@ -125,12 +125,14 @@ To start in _nav-as-you-type_ mode, use the program option `-n` or press <kbd>^N
 
 ## Selection
 
-_`nnn` allows file selection across directories and contexts!_
+`nnn` allows file selection across directories and contexts!
 
 There are 3 groups of [keybinds](https://github.com/jarun/nnn/wiki/Usage#keyboard-mouse) to add files to selection:
 
-- hovered file selection toggle (deselects if `+` is visible before the entry, else adds to selection)
-- add a range of files to selection (repeat the range key on the same entry twice to clear selection completely) 
+- hovered file selection toggle
+  - deselects if `+` is visible before the entry, else adds to selection
+- add a range of files to selection
+  - repeat the range key on the same entry twice to clear selection completely
 - add all files in the current directory to selection
 
 A selection can be edited, copied, moved, removed, archived or linked. Example workflow to copy or move some files:
