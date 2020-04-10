@@ -1,6 +1,6 @@
 ##### Concepts
-- [Contexts](https://github.com/jarun/nnn/wiki#contexts)
-- [Sessions](https://github.com/jarun/nnn/wiki#sessions)
+[Contexts](https://github.com/jarun/nnn/wiki#contexts)
+[Sessions](https://github.com/jarun/nnn/wiki#sessions)
 - [Filters](https://github.com/jarun/nnn/wiki#filters)
 - [Nav-as-you-type](https://github.com/jarun/nnn/wiki#nav-as-you-type)
 - [Selection](https://github.com/jarun/nnn/wiki#selection)
