@@ -200,6 +200,17 @@ or redirect a list from a file:
 nnn < files.txt
 ```
 
+Handy bash/zsh shell function to list files by mime-type in current directory:
+
+```sh
+# to show video files, run: list video
+
+list ()                                                                                                    
+{
+    find . -maxdepth 1 | file -if- | grep "$1" | awk -F: '{printf "%s\0", $1}' | nnn 
+}
+```
+
 A temporary directory will be created containing symlinks to the given paths. Any action performed on these symlinks will be performed _only_ on their targets, after which they might become invalid.
 
 **Invalid paths in the input are ignored.**
