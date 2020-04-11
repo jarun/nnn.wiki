@@ -230,50 +230,6 @@ All binary questions are confirmed by <kbd>y</kbd> or <kbd>Y</kbd>.
 
 The minimum file size unit is byte (B). The rest are K, M, G, T, P, E, Z, Y (powers of 1024), same as the default units in `ls`.
 
-## Symbols
-
-### File indicators
-
-<table>
-<tr><th>Listing 1</th><th>Listing 2</th></tr>
-<tr><td>
-
-| Indicator | File type |
-|:---:| --- |
-| `/` | Directory |
-| `*` | Executable |
-| `\|` | Fifo |
-| `=` | Socket |
-
-</td><td>
-
-| Indicator | File type |
-|:---:| --- |
-| `@` | Symlink to file |
-| `b` | Block device |
-| `c` | Character device |
-| `?` | Unknown |
-
-</td></tr> </table>
-
-**Note:** All links (hard/sym) are dimmed.
-
-### Status bar symbols
-
-| Symbol | Meaning |
-|:---:| --- |
-| `x/y` | current file num / total |
-| `[(s):(n/*)]` | selection mode on:selected count/range selection on |
-| `M` | modification time sorted |
-| `A` | access time sorted |
-| `C` | change time sorted |
-| `S` | size sorted |
-| `E` | file extension sorted |
-| `V` | version sorted |
-| `R` | reverse sorted |
-| `du` | disk usage |
-| `au` | apparent disk usage |
-
 ## Design factors
 
 `nnn` (the core C utility) is, generally speaking, _feature-restricted_. If you are looking for a file manager with tons of fancy features notwithstanding memory consumption and performance, you should look somewhere else. `nnn` includes features which you _really_ need so it can remain light enough to finish your workflow accurately before your train of thought is lost. And the workflows should remain simple and distraction-free.
