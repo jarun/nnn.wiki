@@ -130,6 +130,50 @@ stty stop undef
 stty lnext undef
 ```
 
+## Symbols
+
+### File indicators
+
+<table>
+<tr><th>Listing 1</th><th>Listing 2</th></tr>
+<tr><td>
+
+| Indicator | File type |
+|:---:| --- |
+| `/` | Directory |
+| `*` | Executable |
+| `\|` | Fifo |
+| `=` | Socket |
+
+</td><td>
+
+| Indicator | File type |
+|:---:| --- |
+| `@` | Symlink to file |
+| `b` | Block device |
+| `c` | Character device |
+| `?` | Unknown |
+
+</td></tr> </table>
+
+**Note:** All links (hard/sym) are dimmed.
+
+### Status bar symbols
+
+| Symbol | Meaning |
+|:---:| --- |
+| `x/y` | current file num / total |
+| `[(s):(n/*)]` | selection mode on:selected count/range selection on |
+| `M` | modification time sorted |
+| `A` | access time sorted |
+| `C` | change time sorted |
+| `S` | size sorted |
+| `E` | file extension sorted |
+| `V` | version sorted |
+| `R` | reverse sorted |
+| `du` | disk usage |
+| `au` | apparent disk usage |
+
 ## Help
 
 ```sh
