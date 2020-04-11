@@ -7,13 +7,13 @@
 - [List input](https://github.com/jarun/nnn/wiki#list-input)
 - [Prompts](https://github.com/jarun/nnn/wiki#prompts)
 - [File size](https://github.com/jarun/nnn/wiki#file-size)
-- [Symbols](https://github.com/jarun/nnn/wiki#symbols)
 - [Design factors](https://github.com/jarun/nnn/wiki#design-factors)
 
 ##### Usage
 - [Configuration](https://github.com/jarun/nnn/wiki/Usage#configuration)
 - [Program options](https://github.com/jarun/nnn/wiki/Usage#program-options)
 - [Keyboard, mouse](https://github.com/jarun/nnn/wiki/Usage#keyboard-mouse)
+- [Symbols](https://github.com/jarun/nnn/wiki/Usage#symbols)
 - [Help](https://github.com/jarun/nnn/wiki/Usage#help)
 
 ##### How to
