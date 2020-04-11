@@ -7,7 +7,7 @@
 - [List input](https://github.com/jarun/nnn/wiki#list-input)
 - [Prompts](https://github.com/jarun/nnn/wiki#prompts)
 - [File size](https://github.com/jarun/nnn/wiki#file-size)
-- [Design factors](https://github.com/jarun/nnn/wiki#design-factors)
+- [Design factors](https://github.com/jarun/nnn/wiki#design)
 
 ##### Usage
 - [Configuration](https://github.com/jarun/nnn/wiki/Usage#configuration)
