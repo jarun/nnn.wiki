@@ -21,7 +21,6 @@
 - [Configure cd on quit](https://github.com/jarun/nnn/wiki/Basic-use-cases#configure-cd-on-quit)
 - [Hot-plugged drives](https://github.com/jarun/nnn/wiki/Basic-use-cases#hot-plugged-drives)
 - [Image, video, pdf](https://github.com/jarun/nnn/wiki/Basic-use-cases#image-video-pdf)
-- [Read pdf as text](https://github.com/jarun/nnn/wiki/Basic-use-cases#read-pdf-as-text)
 - [Detached text](https://github.com/jarun/nnn/wiki/Basic-use-cases#detached-text)
 - [Run commands](https://github.com/jarun/nnn/wiki/Basic-use-cases#run-commands)
 - [Launch applications](https://github.com/jarun/nnn/wiki/Basic-use-cases#launch-applications)
