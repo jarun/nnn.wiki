@@ -28,7 +28,7 @@ Mount status external storage devices can be toggled in a REPL using the plugin 
 
 For auto-mounting external storage drives use udev rules or udisks wrappers.
 
-## Image and video
+## Image, video, pdf
 
 ### Previews
 
@@ -80,7 +80,7 @@ Now hover on an image or directory and open it with the `imgsxiv` plugin. Browse
 
 For file operations visit [sxiv issue #228](https://github.com/muennich/sxiv/issues/228#issuecomment-260261751).
 
-## Read pdf as text
+### Read pdf as text
 
 The plugin `pdfview` can convert and render PDF files as text in the terminal.
 
