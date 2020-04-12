@@ -87,7 +87,7 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
            ^Q  Quit                    Q  Quit with err
  FILES
          o ^O  Open with...            n  Create new/link
-         f ^F  File details            d  Detail view toggle
+         f ^F  File details            d  Detail mode toggle
            ^R  Rename/dup              r  Batch rename
             z  Archive                 e  Edit in EDITOR
      Space ^J  (Un)select           m ^K  Mark range/clear
