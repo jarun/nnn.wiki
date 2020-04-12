@@ -85,7 +85,7 @@ Additional special keys at **_empty filter prompt_** in **_nav-as-you-type_** mo
 | Key | Function |
 |:---:| --- |
 | <kbd>'</kbd> | Go to first non-dir file |
-| <kbd>+</kbd> | Toggle proceed on open |
+| <kbd>+</kbd> | Toggle auto-advance |
 | <kbd>,</kbd> | Pin CWD |
 | <kbd>-</kbd> | Go to last visited dir |
 | <kbd>.</kbd> | Show hidden files |
