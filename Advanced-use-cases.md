@@ -6,7 +6,7 @@ While it's easy to compile because of few library dependencies, customizing shor
 
     nnn -K
 
-**Note:** There's one alternative keybind with the CONTROL (`^`) modifier for many operations. Those are for users who prefer to run `nnn` in the _navigate-as-you-type_ mode.
+**Note:** There's one alternative keybind with the CONTROL (`^`) modifier for many operations. Those are for users who prefer to run `nnn` in the _type-to-nav_ mode.
 
 ## CLI-only opener
 
