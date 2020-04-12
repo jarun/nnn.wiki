@@ -80,9 +80,9 @@ The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see th
          G ^E  End                     0  Lock terminal
          b ^/  Bookmark key            ,  Pin CWD
           1-4  Context 1-4       (Sh)Tab  Cycle context
-            /  Filter                 ^N  Nav-as-you-type toggle
+            /  Filter                 ^N  Toggle type-to-nav
           Esc  Exit prompt            ^L  Redraw/clear prompt
-            ?  Help, conf              +  Toggle proceed on open
+            ?  Help, conf              +  Toggle auto-advance
             q  Quit context           ^G  QuitCD
            ^Q  Quit                    Q  Quit with err
  FILES
