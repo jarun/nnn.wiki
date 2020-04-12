@@ -2,7 +2,7 @@
 - [Contexts](https://github.com/jarun/nnn/wiki#contexts)
 - [Sessions](https://github.com/jarun/nnn/wiki#sessions)
 - [Filters](https://github.com/jarun/nnn/wiki#filters)
-- [Nav-as-you-type](https://github.com/jarun/nnn/wiki#nav-as-you-type)
+- [Nav-as-you-type](https://github.com/jarun/nnn/wiki#type-to-nav)
 - [Selection](https://github.com/jarun/nnn/wiki#selection)
 - [List input](https://github.com/jarun/nnn/wiki#list-input)
 - [Prompts](https://github.com/jarun/nnn/wiki#prompts)
