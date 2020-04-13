@@ -18,7 +18,7 @@ There is no config file. Associated files are at
 | `NNN_RCLONE='rclone mount --read-only'` <sup>3</sup> | custom rclone cmd |
 | `NNN_TRASH=1` | use desktop Trash [default: delete] |
 | `NNN_MCLICK='^R'` <sup>4</sup> | key emulated by middle mouse click |
-| `NO_COLOR` | if defined, disable ANSI color output |
+| `NO_COLOR` <sup>5</sup> | disable ANSI color output |
 
 1. Key-bookmark and key-plugin pairs are listed in the help and config screen (key <kbd>?</kbd>).
 2. With `atool` or `bsdtar` installed you can have:
@@ -27,6 +27,7 @@ There is no config file. Associated files are at
 
 3. `nnn` v2.9 and below have `NNN_CONTEXT_COLORS`, `NNN_SSHFS_OPTS` and `NNN_RCLONE_OPTS`.
 4. Only the first character is considered if _not_ a `Ctrl-key` combo.
+5. Overridden by `NNN_COLORS`.
 
 ## Program options
 
