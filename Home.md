@@ -84,7 +84,7 @@ Additional special keys at **_empty filter prompt_** in **_type-to-nav_** mode:
 
 | Key | Function |
 |:---:| --- |
-| <kbd>'</kbd> | Go to first non-dir file |
+| <kbd>'</kbd> | Go to first file/match |
 | <kbd>+</kbd> | Toggle auto-advance |
 | <kbd>,</kbd> | Pin CWD |
 | <kbd>-</kbd> | Go to last visited dir |
