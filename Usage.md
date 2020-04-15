@@ -17,7 +17,7 @@ There is no config file. Associated files are at
 | `NNN_SSHFS='sshfs -o reconnect,idmap=user'` <sup>3</sup> | custom SSHFS cmd |
 | `NNN_RCLONE='rclone mount --read-only'` <sup>3</sup> | custom rclone cmd |
 | `NNN_TRASH=1` | use desktop Trash [default: delete] |
-| `NNN_LOCKER='bmon -p wlp1s0' | terminal locker |
+| `NNN_LOCKER='bmon -p wlp1s0'` | terminal locker |
 | `NNN_MCLICK='^R'` <sup>4</sup> | key emulated by middle mouse click |
 | `NO_COLOR` <sup>5</sup> | disable ANSI color output |
 
