@@ -109,6 +109,17 @@ Notes:
 1. Help & settings, file details and archive listing are shown in the `$PAGER`.
 2. To change shortcuts modify key bindings in `nnn.h` and compile. Option `-K` detects collisions.
 
+#### Graphical map
+
+![nnn QWERTY map](http://vgx.fr/nnn-cheatsheet.png)
+
+([![CC BY-SA](https://i.creativecommons.org/l/by-sa/3.0/80x15.png)](https://creativecommons.org/licenses/by-sa/3.0/)
+Léo Villeveygoux, based on [Qwerty.svg](https://commons.wikimedia.org/wiki/File:Qwerty.svg))
+
+[SVG version](http://vgx.fr/nnn-cheatsheet.svg)
+
+#### Mouse
+
 | Mouse click | Function |
 |---| --- |
 | Left single on context number | Visit context |
