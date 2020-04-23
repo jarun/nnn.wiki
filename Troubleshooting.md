@@ -32,3 +32,7 @@ On OpenBSD & FreeBSD (and probably on macOS as well) `stty` maps <kbd>^Y</kbd> t
 ## Help not showing
 
 If your PAGER is `less`, remove the option `-F` (automatically exit if the entire file can be displayed on the first screen). There are other screens which use `less` as well.
+
+## Amethyst WM
+
+There's a known issue with Amethyst window manager on macOS - redraws do not work correctly and the screen breaks. See [issue #521](https://github.com/jarun/nnn/issues/521) for more details.
