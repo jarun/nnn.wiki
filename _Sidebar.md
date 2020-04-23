@@ -50,6 +50,8 @@
 - [Tmux configuration](https://github.com/jarun/nnn/wiki/Troubleshooting#tmux-configuration)
 - [Broken control key](https://github.com/jarun/nnn/wiki/Troubleshooting#broken-control-key)
 - [BSD terminal issue](https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue)
+- [Help not showing](https://github.com/jarun/nnn/wiki/Troubleshooting#help-not-showing)
+- [Amethyst WM](https://github.com/jarun/nnn/wiki/Troubleshooting#amethyst-wm)
 
 ##### Stats, info
 - [Performance](https://github.com/jarun/nnn/wiki/Performance)
