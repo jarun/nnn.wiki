@@ -75,7 +75,7 @@ Verify the binary.
 
     make O_NOLOC=1 strip
 
-Use it only if locale support is not required. This option may truncate file names. Operations on files work.
+This option may truncate file names with unsupported character(s). Operations on files work.
 
 ## Compile for Pi
 
