@@ -206,7 +206,8 @@ Handy bash/zsh shell function to list files by mime-type in current directory:
 
 list ()                                                                                                    
 {
-    find . -maxdepth 1 | file -if- | grep "$1" | awk -F: '{printf "%s\0", $1}' | nnn 
+    find . -maxdepth 1 | file -if- | grep "$1" | awk -F: '{printf "%s\0", $1}' | nnn
+    # fd . -d 1 | file -if- | grep "$1" | awk -F: '{printf "%s\0", $1}' | nnn -n
 }
 ```
 
