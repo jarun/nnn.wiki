@@ -191,6 +191,7 @@ Start `nnn` in this mode by writing to its standard input. E.g., to list files i
 
 ```sh
 find -maxdepth 1 -size +1M -print0 | nnn
+# fd -d 2 -S +1M -0 | nnn
 ```
 
 or redirect a list from a file:
