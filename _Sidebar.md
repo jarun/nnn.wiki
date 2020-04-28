@@ -5,15 +5,16 @@
 4. [Type-to-nav](https://github.com/jarun/nnn/wiki#type-to-nav)
 5. [Selection](https://github.com/jarun/nnn/wiki#selection)
 6. [List input](https://github.com/jarun/nnn/wiki#list-input)
-7. [Prompts](https://github.com/jarun/nnn/wiki#prompts)8. [File size](https://github.com/jarun/nnn/wiki#file-size)
+7. [Prompts](https://github.com/jarun/nnn/wiki#prompts)
+8. [File size](https://github.com/jarun/nnn/wiki#file-size)
 9. [Design](https://github.com/jarun/nnn/wiki#design)
 
 ##### Usage
-- [Configuration](https://github.com/jarun/nnn/wiki/Usage#configuration)
-- [Program options](https://github.com/jarun/nnn/wiki/Usage#program-options)
-- [Keyboard, mouse](https://github.com/jarun/nnn/wiki/Usage#keyboard-mouse)
-- [Symbols](https://github.com/jarun/nnn/wiki/Usage#symbols)
-- [Help](https://github.com/jarun/nnn/wiki/Usage#help)
+1. [Configuration](https://github.com/jarun/nnn/wiki/Usage#configuration)
+2. [Program options](https://github.com/jarun/nnn/wiki/Usage#program-options)
+3. [Keyboard, mouse](https://github.com/jarun/nnn/wiki/Usage#keyboard-mouse)
+4. [Symbols](https://github.com/jarun/nnn/wiki/Usage#symbols)
+5. [Help](https://github.com/jarun/nnn/wiki/Usage#help)
 
 ##### How to
 - [Add bookmarks](https://github.com/jarun/nnn/wiki/Basic-use-cases#add-bookmarks)
