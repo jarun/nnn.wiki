@@ -20,7 +20,7 @@ There is no config file. Associated files are at
 | `NNN_LOCKER='saidar -c'` | terminal locker |
 | `NNN_MCLICK='^R'` <sup>4</sup> | key emulated by middle mouse click |
 | `NNN_SEL=/tmp/.sel` | custom selection file |
-| `NO_COLOR` <sup>5</sup> | disable ANSI color output |
+| `NO_COLOR=1` <sup>5</sup> | disable ANSI color output |
 
 1. Key-bookmark and key-plugin pairs are listed in the help and config screen (key <kbd>?</kbd>).
 2. With `atool` or `bsdtar` installed you can have:
