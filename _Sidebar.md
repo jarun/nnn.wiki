@@ -1,13 +1,12 @@
 ##### Concepts
-- [Contexts](https://github.com/jarun/nnn/wiki#contexts)
-- [Sessions](https://github.com/jarun/nnn/wiki#sessions)
-- [Filters](https://github.com/jarun/nnn/wiki#filters)
-- [Type-to-nav](https://github.com/jarun/nnn/wiki#type-to-nav)
-- [Selection](https://github.com/jarun/nnn/wiki#selection)
-- [List input](https://github.com/jarun/nnn/wiki#list-input)
-- [Prompts](https://github.com/jarun/nnn/wiki#prompts)
-- [File size](https://github.com/jarun/nnn/wiki#file-size)
-- [Design](https://github.com/jarun/nnn/wiki#design)
+1. [Contexts](https://github.com/jarun/nnn/wiki#contexts)
+2. [Sessions](https://github.com/jarun/nnn/wiki#sessions)
+3. [Filters](https://github.com/jarun/nnn/wiki#filters)
+4. [Type-to-nav](https://github.com/jarun/nnn/wiki#type-to-nav)
+5. [Selection](https://github.com/jarun/nnn/wiki#selection)
+6. [List input](https://github.com/jarun/nnn/wiki#list-input)
+7. [Prompts](https://github.com/jarun/nnn/wiki#prompts)8. [File size](https://github.com/jarun/nnn/wiki#file-size)
+9. [Design](https://github.com/jarun/nnn/wiki#design)
 
 ##### Usage
 - [Configuration](https://github.com/jarun/nnn/wiki/Usage#configuration)
