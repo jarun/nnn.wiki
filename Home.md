@@ -2,7 +2,7 @@
 
 The name `nnn` (or `n³`) is a recursive acronym from _Nnn's Not Noice!_
 
-Visit the [project home](https://github.com/jarun/nnn) for the list of features, installation instructions and quickstart guide.
+If you are looking for a list of features, installation instructions or the quickstart guide visit the [project home](https://github.com/jarun/nnn).
 
 ## Contexts
 Explore multiple directories simultaneously with 4 contexts. The status is shown in the top left corner:
