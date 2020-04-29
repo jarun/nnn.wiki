@@ -232,15 +232,16 @@ The minimum file size unit is byte (B). The rest are K, M, G, T, P, E, Z, Y (pow
 
 ## Design
 
-`nnn` (the core C utility) is, generally speaking, _feature-restricted_. If you are looking for a file manager with tons of fancy features notwithstanding memory consumption and performance, you should look somewhere else. `nnn` includes features which you _really_ need so it can remain light enough to finish your workflow accurately before your train of thought is lost. The workflows are designed to be quick and distraction-free.
+`nnn` (the core C utility) is, generally speaking, _feature-restricted_. If you are looking for a file manager with tons of fancy features notwithstanding memory consumption and performance, you should look somewhere else. `nnn` includes features which you _really_ need so it can remain light enough to finish your workflow accurately before your train of thought is lost.
 
 `nnn` supports [plugins](https://github.com/jarun/nnn/tree/master/plugins) to extend its capabilities.
 
-Here's a list of the design decisions driving the core `nnn` program:
+Here's a list of the design principles driving the core `nnn` program:
 
 - `nnn` complements X, doesn't substitute it
   - Brings the best of CLI to a GUI user
-  - Doesn't expect the user to abandon GUI, the GUI is well-established for a reason
+  - Doesn't expect the user to abandon GUI (the GUI is well-established for a reason)
+- Quick and distraction-free workflows
 - Clean and clutter-free single-window view focused on content
   - Easily switch context/tabs with (Sh)TAB
 - Only directories in color, no icons
