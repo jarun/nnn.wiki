@@ -1,8 +1,8 @@
 ![](https://github.com/jarun/nnn/blob/master/misc/logo/logo-64x64.png)Welcome to the `nnn` Wiki! It's editable. Feel free to add to the knowledge base.
 
-Visit the [project home](https://github.com/jarun/nnn) for the list of features, installation instructions and quickstart guide.
+The name `nnn` (or `n³`) is a recursive acronym from _Nnn's Not Noice!_
 
-The name `nnn` is a recursive acronym from _Nnn's Not Noice!_
+**Note:** Visit the [project home](https://github.com/jarun/nnn) for the list of features, installation instructions and quickstart guide.
 
 ## Contexts
 Explore multiple directories simultaneously with 4 contexts. The status is shown in the top left corner:
