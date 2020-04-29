@@ -1,4 +1,3 @@
-![](https://github.com/jarun/nnn/blob/master/misc/logo/logo-64x64.png)
 ##### Concepts
 1. [Contexts](https://github.com/jarun/nnn/wiki#contexts)
 2. [Sessions](https://github.com/jarun/nnn/wiki#sessions)
