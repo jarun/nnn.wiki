@@ -1,4 +1,4 @@
-The intention of this wiki is to make the transition to a new utility simpler and keep the learning curve low. It's editable. Feel free to add to the knowledge base.
+![](https://github.com/jarun/nnn/blob/master/misc/logo/logo-64x64.png)The intention of this wiki is to make the transition to a new utility simpler and keep the learning curve low. It's editable. Feel free to add to the knowledge base.
 
 Visit the [project home](https://github.com/jarun/nnn) for the list of features, installation instructions and quickstart guide.
 
