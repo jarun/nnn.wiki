@@ -238,7 +238,9 @@ The minimum file size unit is byte (B). The rest are K, M, G, T, P, E, Z, Y (pow
 
 Here's a list of the design decisions driving the core `nnn` program:
 
-- `nnn` brings the best of CLI to a GUI user - it complements X, doesn't substitute it
+- `nnn` complements X, doesn't substitute it
+  - Brings the best of CLI to a GUI user
+  - Doesn't expect the user to abandon GUI, the GUI is well-established for a reason
 - Clean and clutter-free single-window view focused on content
   - Easily switch context/tabs with (Sh)TAB
 - Only directories in color, no icons
