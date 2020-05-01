@@ -210,7 +210,7 @@ stty lnext undef
 
 ## Symbols
 
-### File indicators
+#### File indicators
 
 <table>
 <tr><th>Listing 1</th><th>Listing 2</th></tr>
@@ -236,7 +236,7 @@ stty lnext undef
 
 **Note:** All links (hard/sym) are dimmed.
 
-### Status bar symbols
+#### Status bar symbols
 
 | Symbol | Meaning |
 |:---:| --- |
