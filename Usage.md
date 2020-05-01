@@ -2,13 +2,11 @@
 
 **TL;DR:** Can't install packages? Get the statically linked binary from the [latest release](https://github.com/jarun/nnn/releases/latest).
 
-#### Library deps
+#### Dependencies
 
 A curses library with wide char support (e.g. ncursesw), libc and libreadline (optional).
 
-#### Utility deps
-
-| Dependency | Install? | Operation |
+| Utility | Install? | Operation |
 | --- | --- | --- |
 | xdg-open (Linux), open(1) (macOS), cygstart (Cygwin), open (Haiku) | base | desktop opener |
 | file, coreutils (cp, mv, rm), xargs | base | file type, copy, (re)move |
