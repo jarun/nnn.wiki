@@ -1,3 +1,11 @@
+<img align="left" src="https://github.com/jarun/nnn/blob/master/misc/logo/logo-128x128.png">
+
+Welcome to the `nnn` Wiki! It's editable. Feel free to add to the knowledge base.
+
+`nnn` (or `n³`) is a recursive acronym from _Nnn's Not Noice!_
+
+Looking for a list of features or quickstart guide? Visit the [project home](https://github.com/jarun/nnn).
+
 ## Installation
 
 **TL;DR:** Can't install packages? Get the statically linked binary from the [latest release](https://github.com/jarun/nnn/releases/latest).
