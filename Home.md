@@ -6,7 +6,7 @@ Welcome to the `nnn` Wiki! It's editable. Feel free to add to the knowledge base
 
 Looking for a list of features or quickstart guide? Visit the [project home](https://github.com/jarun/nnn).
 
-# Contexts
+## Contexts
 Explore multiple directories simultaneously with 4 contexts. The status is shown in the top left corner:
 
 - the current context is in reverse video
@@ -48,7 +48,7 @@ n2()
 }
 ```
 
-# Sessions
+## Sessions
 
 Sessions are a way to save and restore states of work. A session stores the settings and contexts. All the session files are located in the `${XDG_CONFIG_HOME:-$HOME/.config}/nnn/sessions` directory by the session name.
 
@@ -56,7 +56,7 @@ Sessions can be loaded dynamically from within a running `nnn` instance, or with
 
 **Note:** When a session is loaded dynamically, the last working session is saved automatically to a dedicated -- "last session" -- session file. The "last session" is also used in persistent session mode.
 
-# Filters
+## Filters
 
 Filters are strings (or regex patterns) to find matching entries in the current directory instantly (_search-as-you-type_). Matches are case-insensitive by default. The last filter in each context is persisted at runtime or in saved sessions.
 
@@ -115,7 +115,7 @@ Additional special keys at **_empty filter prompt_** in **_type-to-nav_** mode:
 
 Use regex for case-sensitive filtering with wide chars as the function [`strcasestr`](https://manpages.ubuntu.com/manpages/bionic/en/man3/strcasestr.3.html) (used for string filters) does not work with multibyte locales ([ref1](https://www.gnu.org/software/libunistring/manual/libunistring.html#char-_002a-strings), [ref2](https://www.gnu.org/software/gnulib/manual/html_node/c_002dstrcasestr.html)).
 
-# Type-to-nav
+## Type-to-nav
 
 In this mode directories are opened in filter mode, allowing continuous navigation.
 
@@ -123,7 +123,7 @@ When there's a unique match and it's a directory, `nnn` auto selects the directo
 
 To start in _type-to-nav_ mode, use the program option `-n` or press <kbd>^N</kbd>.
 
-# Selection
+## Selection
 
 `nnn` allows file selection across directories and contexts!
 
@@ -181,7 +181,7 @@ xargs -0 ls -l < $sel // compare 2 selected files
 2. If an already selected file doesn't have the `+` symbol before it (say, on a directory refresh or after navigating away and back to the dir), the selection toggle key will add it again.
 3. Window managers like i3/sway re-dimensions window and forces redraw when opening a file. So the `+` symbol disappears. To get rid of this use a CLI opener like `nuke`. For example, when opening and renaming files with `nuke`, the images are opened in the terminal in `viu` and there is no window-manager redraw involved. See issue [#464](https://github.com/jarun/nnn/issues/464).
 
-# List input
+## List input
 
 `nnn` can receive a list of NUL-separated ('\0') file paths as input. Paths and can be relative to the current directory or absolute.
 
@@ -216,7 +216,7 @@ A temporary directory will be created containing symlinks to the given paths. An
 
 **Invalid paths in the input are ignored.**
 
-# Prompts
+## Prompts
 
 The prompts (except the filter prompt) support readline-like command-line shortcuts. <kbd>Enter</kbd> or <kbd>^D</kbd> at the empty prompt (except the filter prompt) exits the prompt.
 
@@ -228,7 +228,7 @@ The special variable `$nnn` denotes the hovered file name. It is accessible from
 
 All binary questions are confirmed by <kbd>y</kbd> or <kbd>Y</kbd>.
 
-# Design
+## Design
 
 `nnn` (the core C utility) is, generally speaking, _feature-restricted_. If you are looking for a file manager with tons of fancy features notwithstanding memory consumption and performance, you should look somewhere else. `nnn` includes features which you _really_ need so it can remain light enough to finish your workflow accurately before your train of thought is lost.
 
