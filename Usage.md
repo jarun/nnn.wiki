@@ -10,11 +10,11 @@ Looking for a list of features or quickstart guide? Visit the [project home](htt
 
 **TL;DR:** Can't install packages? Get the statically linked binary from the [latest release](https://github.com/jarun/nnn/releases/latest).
 
-#### Library dependencies
+#### Library deps
 
 A curses library with wide char support (e.g. ncursesw), libc and libreadline (optional).
 
-#### Utility dependencies
+#### Utility deps
 
 | Dependency | Install? | Operation |
 | --- | --- | --- |
