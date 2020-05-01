@@ -145,7 +145,7 @@ optional args:
 
 ## Keyboard, mouse
 
-The list below is from the **dev branch**. Press <kbd>?</kbd> in `nnn` to see the keybinds in your installed version.
+The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybinds in your installed version.
 
 ```
  NAVIGATION
