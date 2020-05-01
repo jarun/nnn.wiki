@@ -30,9 +30,9 @@ For auto-mounting external storage drives use udev rules or udisks wrappers.
 
 ## Image, video, pdf
 
-### Previews
-
 ![](https://i.imgur.com/14iPDIq.png)
+
+#### Previews
 
 There are several plugins to preview images and videos in the terminal:
 
@@ -42,7 +42,7 @@ There are several plugins to preview images and videos in the terminal:
 
 In addition, the plugin `imgsxiv` (opens its own window) is particularly useful to browse images in a directory, set the wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts)).
 
-### Browse, rename images
+#### Browse, rename images
 
 The following procedure uses `imgsxiv` plugin and `dmenu` (`zenity` can replace `dmenu`).
 
@@ -80,7 +80,7 @@ Now hover on an image or directory and open it with the `imgsxiv` plugin. Browse
 
 For file operations visit [sxiv issue #228](https://github.com/muennich/sxiv/issues/228#issuecomment-260261751).
 
-### Read pdf as text
+#### Read pdf as text
 
 The plugin `pdfview` can convert and render PDF files as text in the terminal.
 
