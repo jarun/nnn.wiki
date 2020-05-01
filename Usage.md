@@ -61,7 +61,7 @@ See the [developer guides](https://github.com/jarun/nnn/wiki/Developer-guides) f
 
 #### Shell completion
 
-Completion scripts for Bash, Fish and Zsh are [available](misc/auto-completion). Refer to your shell's manual to install.
+Completion scripts for Bash, Fish and Zsh are [available](https://github.com/jarun/nnn/tree/master/misc/auto-completion). Refer to your shell's manual to install.
 
 ## Configuration
 
