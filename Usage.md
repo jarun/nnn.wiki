@@ -1,6 +1,6 @@
 ## Installation
 
-**TL;DR:** Can't install packages? Get the statically linked binary from the [latest release]((https://github.com/jarun/nnn/releases/latest)).
+**TL;DR:** Can't install packages? Get the statically linked binary from the [latest release](https://github.com/jarun/nnn/releases/latest).
 
 #### Library dependencies
 
