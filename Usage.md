@@ -4,7 +4,7 @@
 
 #### Library dependencies
 
-A curses library with wide char support (e.g. ncursesw), libreadline (optional) and standard libc.
+A curses library with wide char support (e.g. ncursesw), libc and libreadline (optional).
 
 #### Utility dependencies
 
