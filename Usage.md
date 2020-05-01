@@ -25,7 +25,13 @@ A curses library with wide char support (e.g. ncursesw), libreadline (optional) 
 
 Install `nnn` from your package manager. If the version available is dated try an alternative installation method.
 
-<details><summary>Packaging status (expand)</summary>
+<details><summary>Packaging status (expand)
+<sub>
+      <a href="https://repology.org/metapackage/nnn/versions">
+        <img src="https://repology.org/badge/tiny-repos/nnn.svg" alt="Packaging status">
+      </a>
+    </sub>
+</summary>
 <p>
 <br>
 <a href="https://repology.org/project/nnn/versions"><img src="https://repology.org/badge/vertical-allrepos/nnn.svg" alt="Packaging status"></a>
