@@ -48,7 +48,7 @@ Packages for Arch Linux, CentOS, Debian, Fedora, Ubuntu and a static binary are 
 
 #### From source
 
-Download the [latest release](https://github.com/jarun/nnn/releases/latest) or clone this repository (*risky*), install deps and compile. On Ubuntu 18.04:
+Download the [latest release](https://github.com/jarun/nnn/releases/latest) or clone this repo (*risky*), install deps and compile. On Ubuntu 18.04:
 
 ```sh
 sudo apt-get install pkg-config libncursesw5-dev libreadline-dev
@@ -61,7 +61,7 @@ See the [developer guides](https://github.com/jarun/nnn/wiki/Developer-guides) f
 
 #### Shell completion
 
-Completion scripts for Bash, Fish and Zsh are [available](misc/auto-completion). Refer to your shell's manual for installation.
+Completion scripts for Bash, Fish and Zsh are [available](misc/auto-completion). Refer to your shell's manual to install.
 
 ## Configuration
 
