@@ -15,7 +15,7 @@ A curses library with wide char support (e.g. ncursesw), libreadline (optional) 
 | tar, (un)zip [atool/bsdtar for more formats] | base | create, list, extract bzip2, (g)zip, tar |
 | archivemount, fusermount(3)/umount (macOS) | optional | mount, unmount archives |
 | sshfs, [rclone](https://rclone.org/), fusermount(3)/umount (macOS) | optional | mount, unmount remotes |
-| trash-cli | optional | trash files (default action: rm) |
+| trash-cli | optional | trash files (default: rm) |
 | vlock (Linux), bashlock (macOS), lock(1) (BSD), peaclock (Haiku), `$NNN_LOCKER` | optional | lock terminal |
 | advcpmv (Linux) ([integration](https://github.com/jarun/nnn/wiki/Advanced-use-cases#cp-mv-progress)) | optional | copy, move progress |
 | fortune | optional | random quotes in help |
