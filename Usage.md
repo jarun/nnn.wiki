@@ -6,7 +6,7 @@
 
 A curses library with wide char support (e.g. ncursesw), libc and libreadline (optional).
 
-| Utility | Install? | Operation |
+| Utility deps | Install? | Operation |
 | --- | --- | --- |
 | xdg-open (Linux), open(1) (macOS), cygstart (Cygwin), open (Haiku) | base | desktop opener |
 | file, coreutils (cp, mv, rm), xargs | base | file type, copy, (re)move |
