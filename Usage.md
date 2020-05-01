@@ -31,8 +31,6 @@ A curses library with wide char support (e.g. ncursesw), libc and libreadline (o
 
 #### From a package manager
 
-Install `nnn` from your package manager. If the version available is dated try an alternative installation method.
-
 <details><summary>Packaging status (expand)
 <sub>
       <a href="https://repology.org/metapackage/nnn/versions">
