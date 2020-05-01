@@ -143,17 +143,15 @@ A selection can be edited, copied, moved, removed, archived or linked. Example w
 
 Absolute paths of the selected files are copied to `.selection` file in the config directory. The selection file is shared between multiple program instances. The most recent instance writing to the file overwrites the entries from earlier writes. If you have 2 instances of `nnn` _open_ in 2 panes of a terminal multiplexer, you can select in one pane and use the selection (e.g. to copy or move) in the other pane (if the instance doesn't have any local selection already).
 
-### Editing selection
+#### Editing selection
 
 To edit the selection use the _edit selection_ key. Use this key to remove a file from selection after you navigate away from its directory or remove duplicates. Editing doesn't end the selection mode. You can add more files to the selection and edit the list again. If no file is selected in the current session, this option attempts to list the selection file.
 
-### Access selection outside `nnn`
-
-#### File paths to system clipboard
+#### File paths in selection to system clipboard
 
 Use the [program option](https://github.com/jarun/nnn/wiki/Usage#program-options) `-x` to copy selection to the system clipboard. You must have plugins installed.
 
-#### Grab file paths manually
+#### Grab file paths in selection manually
 
 Many plugins use this method. The file paths are `NUL`-terminated, so additional processing is required to make them usable.
 
