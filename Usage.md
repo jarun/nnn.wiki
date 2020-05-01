@@ -1,6 +1,6 @@
 ## Installation
 
-No permission to install packages? Get the statically linked binary from the latest release.
+TL;DR: Can't install packages? Get the statically linked binary from the latest release.
 
 #### Library dependencies
 
