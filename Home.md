@@ -2,7 +2,7 @@
 
 Welcome to the `nnn` Wiki! It's editable. Feel free to add to the knowledge base.
 
-The name `nnn` (or `n³`) is a recursive acronym from _Nnn's Not Noice!_
+`nnn` (or `n³`) is a recursive acronym from _Nnn's Not Noice!_
 
 Looking for a list of features or quickstart guide? Visit the [project home](https://github.com/jarun/nnn).
 
