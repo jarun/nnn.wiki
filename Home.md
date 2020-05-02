@@ -248,7 +248,7 @@ Here's a list of the design principles driving the core `nnn` program:
    - text preview of PDF files is supported through plugin
    - previewing large files on hover is a wastage of processing power and time. A slow/faulty disk or over the network access makes the experience very painful.
    - it's also a risk to privacy and confidentiality (users should see only what they *explicitly* want to see)
-   - `nnn` is not a image viewer or pager or editor, there are excellent utilities which specialize in those areas and can be integrated easily
+   - `nnn` is not an image viewer or pager or editor, there are excellent utilities which specialize in those areas and can be integrated easily
 6. One utility instead of multiple utilities for related tasks e.g.
    - file management, batch rename, disk usage analysis, launching apps etc.
 7. Zero-config comfort-zone for GUI users _out of the box_
