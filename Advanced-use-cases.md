@@ -138,7 +138,7 @@ Use the relevant program option to show the progress of the operations.
 
 ## Control active dir
 
-You can control `nnn`'s active directory from a plugin. Find the instructions [here](https://github.com/jarun/nnn/tree/master/plugins#controlling-nnns-active-directory).
+You can control `nnn`'s active directory from a plugin. Find the instructions [here](https://github.com/jarun/nnn/tree/master/plugins#send-data-to-nnn).
 
 ## Termux tips
 
