@@ -82,10 +82,11 @@ There is no config file. Associated files are at
 | `NNN_SSHFS='sshfs -o reconnect,idmap=user'` <sup>3</sup> | custom SSHFS cmd |
 | `NNN_RCLONE='rclone mount --read-only'` <sup>3</sup> | custom rclone cmd |
 | `NNN_TRASH=1` | use desktop Trash [default: delete] |
-| `NNN_LOCKER='saidar -c'` | terminal locker |
-| `NNN_MCLICK='^R'` <sup>4</sup> | key emulated by middle mouse click |
 | `NNN_SEL=/tmp/.sel` | custom selection file |
-| `NO_COLOR=1` <sup>5</sup> | disable ANSI color output |
+| `NNN_FIFO='/tmp/nnn.fifo'` <sup>4</sup> | FIFO to write hovered file path |
+| `NNN_LOCKER='saidar -c'` | terminal locker |
+| `NNN_MCLICK='^R'` <sup>5</sup> | key emulated by middle mouse click |
+| `NO_COLOR=1` <sup>6</sup> | disable ANSI color output |
 
 1. Key-bookmark and key-plugin pairs are listed in the help and config screen (key <kbd>?</kbd>).
 2. With `atool` or `bsdtar` installed you can have:
@@ -93,8 +94,11 @@ There is no config file. Associated files are at
        export NNN_ARCHIVE="\\.(7z|a|ace|alz|arc|arj|bz|bz2|cab|cpio|deb|gz|jar|lha|lz|lzh|lzma|lzo|rar|rpm|rz|t7z|tar|tbz|tbz2|tgz|tlz|txz|tZ|tzo|war|xpi|xz|Z|zip)$"
 
 3. `nnn` v2.9 and below have `NNN_CONTEXT_COLORS`, `NNN_SSHFS_OPTS` and `NNN_RCLONE_OPTS`.
-4. Only the first character is considered if _not_ a `Ctrl-key` combo.
-5. Overridden by `NNN_COLORS`.
+4. Notes:
+   - If the FIFO file doesn't exist it will be created, but it will never be removed.
+   - A persistent tog is generated if it's a path to a regular file.
+5. Only the first character is considered if _not_ a `Ctrl-key` combo.
+6. Overridden by `NNN_COLORS`.
 
 ## Program options
 
