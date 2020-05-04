@@ -94,9 +94,7 @@ There is no config file. Associated files are at
        export NNN_ARCHIVE="\\.(7z|a|ace|alz|arc|arj|bz|bz2|cab|cpio|deb|gz|jar|lha|lz|lzh|lzma|lzo|rar|rpm|rz|t7z|tar|tbz|tbz2|tgz|tlz|txz|tZ|tzo|war|xpi|xz|Z|zip)$"
 
 3. `nnn` v2.9 and below have `NNN_CONTEXT_COLORS`, `NNN_SSHFS_OPTS` and `NNN_RCLONE_OPTS`.
-4. Notes:
-   - If the FIFO file doesn't exist it will be created, but it will never be removed.
-   - A persistent tog is generated if it's a path to a regular file.
+4. If the FIFO file doesn't exist it will be created, but it will never be removed.
 5. Only the first character is considered if _not_ a `Ctrl-key` combo.
 6. Overridden by `NNN_COLORS`.
 
