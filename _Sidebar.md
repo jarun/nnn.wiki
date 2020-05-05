@@ -50,9 +50,10 @@
 1. [Batch rename limits](https://github.com/jarun/nnn/wiki/Troubleshooting#batch-rename-limits)
 2. [Tmux configuration](https://github.com/jarun/nnn/wiki/Troubleshooting#tmux-configuration)
 3. [Broken control key](https://github.com/jarun/nnn/wiki/Troubleshooting#broken-control-key)
-4. [BSD terminal issue](https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue)
-5. [Help not showing](https://github.com/jarun/nnn/wiki/Troubleshooting#help-not-showing)
-6. [Amethyst WM](https://github.com/jarun/nnn/wiki/Troubleshooting#amethyst-wm)
+4. [Cannot list within list](https://github.com/jarun/nnn/wiki/Troubleshooting#cannot-list-within-list)
+5. [BSD terminal issue](https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue)
+6. [Help not showing](https://github.com/jarun/nnn/wiki/Troubleshooting#help-not-showing)
+7. [Amethyst WM](https://github.com/jarun/nnn/wiki/Troubleshooting#amethyst-wm)
 
 ##### Stats, info
 1. [Performance](https://github.com/jarun/nnn/wiki/Performance)
