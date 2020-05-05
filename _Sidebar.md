@@ -36,16 +36,16 @@
 16. [Disable bold fonts](https://github.com/jarun/nnn/wiki/Basic-use-cases#disable-bold-fonts)
 
 ##### Advanced
-1. [Custom keybinds](https://github.com/jarun/nnn/wiki/Advanced-use-cases#custom-keybinds)
-2. [CLI-only opener](https://github.com/jarun/nnn/wiki/Advanced-use-cases#cli-only-opener)
-3. [Desktop integration](https://github.com/jarun/nnn/wiki/Advanced-use-cases#desktop-integration)
-4. [cp mv progress](https://github.com/jarun/nnn/wiki/Advanced-use-cases#cp-mv-progress)
-5. [Control active dir](https://github.com/jarun/nnn/wiki/Advanced-use-cases#control-active-dir)
-6. [Termux tips](https://github.com/jarun/nnn/wiki/Advanced-use-cases#termux-tips)
-7. [Pager as opener](https://github.com/jarun/nnn/wiki/Advanced-use-cases#pager-as-opener)
-8. [Working with lftp](https://github.com/jarun/nnn/wiki/Advanced-use-cases#working-with-lftp)
-9. [Power toys](https://github.com/jarun/nnn/wiki/Power-toys)
-10. [Live previews](https://github.com/jarun/nnn/wiki/Live-Previews)
+1. [Live previews](https://github.com/jarun/nnn/wiki/Live-Previews)
+2. [Custom keybinds](https://github.com/jarun/nnn/wiki/Advanced-use-cases#custom-keybinds)
+3. [CLI-only opener](https://github.com/jarun/nnn/wiki/Advanced-use-cases#cli-only-opener)
+4. [Desktop integration](https://github.com/jarun/nnn/wiki/Advanced-use-cases#desktop-integration)
+5. [cp mv progress](https://github.com/jarun/nnn/wiki/Advanced-use-cases#cp-mv-progress)
+6. [Control active dir](https://github.com/jarun/nnn/wiki/Advanced-use-cases#control-active-dir)
+7. [Termux tips](https://github.com/jarun/nnn/wiki/Advanced-use-cases#termux-tips)
+8. [Pager as opener](https://github.com/jarun/nnn/wiki/Advanced-use-cases#pager-as-opener)
+9. [Working with lftp](https://github.com/jarun/nnn/wiki/Advanced-use-cases#working-with-lftp)
+10. [Power toys](https://github.com/jarun/nnn/wiki/Power-toys)
 
 ##### Troubleshooting
 1. [Batch rename limits](https://github.com/jarun/nnn/wiki/Troubleshooting#batch-rename-limits)
