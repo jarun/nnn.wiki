@@ -28,7 +28,7 @@ Mount status external storage devices can be toggled in a REPL using the plugin 
 
 For auto-mounting external storage drives use udev rules or udisks wrappers.
 
-## Previews
+## Image, video, pdf
 
 ![](https://i.imgur.com/14iPDIq.png)
 
