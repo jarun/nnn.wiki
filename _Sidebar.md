@@ -45,6 +45,7 @@
 7. [Pager as opener](https://github.com/jarun/nnn/wiki/Advanced-use-cases#pager-as-opener)
 8. [Working with lftp](https://github.com/jarun/nnn/wiki/Advanced-use-cases#working-with-lftp)
 9. [Power toys](https://github.com/jarun/nnn/wiki/Power-toys)
+10. [Live previews](https://github.com/jarun/nnn/wiki/Live-Previews)
 
 ##### Troubleshooting
 1. [Batch rename limits](https://github.com/jarun/nnn/wiki/Troubleshooting#batch-rename-limits)
