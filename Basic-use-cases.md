@@ -28,13 +28,13 @@ Mount status external storage devices can be toggled in a REPL using the plugin 
 
 For auto-mounting external storage drives use udev rules or udisks wrappers.
 
-## Image, video, pdf
+## Previews
 
 ![](https://i.imgur.com/14iPDIq.png)
 
-#### Previews
+The `preview-tabbed` plugin can preview a number of mime types on hover in `nnn`.
 
-There are several plugins to preview images and videos in the terminal:
+In addition, there are several plugins to preview images and videos in the terminal:
 
 - `imgthumb` - show image thumbnails in the terminal (single image or dir)
 - `vidthumb` - show video thumbnails in the terminal (videos in dir)
@@ -44,7 +44,7 @@ In addition, the plugin `imgsxiv` (opens its own window) is particularly useful 
 
 #### Browse, rename images
 
-The following procedure uses `imgsxiv` plugin and `dmenu` (`zenity` can replace `dmenu`).
+While the user can preview the hovered image in `preview-tabbed` and rename it, the following procedure is an alternative approach. It requires `imgsxiv` plugin and `dmenu` (`zenity` can replace `dmenu`).
 
 Save `sxiv` key-handler `~/.config/sxiv/exec/key-handler` with the following content:
 
