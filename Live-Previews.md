@@ -14,6 +14,7 @@ There are two aspects to creating a live preview:
 ```sh
 #!/usr/bin/env sh
 # #############################################################################
+# File: preview_cmd.sh
 # Description: Minimal example to preview files and directories
 #              No external dependencies
 #              Can be easily extended
