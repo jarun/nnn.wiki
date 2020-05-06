@@ -36,7 +36,7 @@
 16. [Disable bold fonts](https://github.com/jarun/nnn/wiki/Basic-use-cases#disable-bold-fonts)
 
 ##### Advanced
-1. [Live previews](https://github.com/jarun/nnn/wiki/Live-Previews)
+1. [Live previews](https://github.com/jarun/nnn/wiki/Live-previews)
 2. [Custom keybinds](https://github.com/jarun/nnn/wiki/Advanced-use-cases#custom-keybinds)
 3. [CLI-only opener](https://github.com/jarun/nnn/wiki/Advanced-use-cases#cli-only-opener)
 4. [Desktop integration](https://github.com/jarun/nnn/wiki/Advanced-use-cases#desktop-integration)
