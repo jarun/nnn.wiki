@@ -1,5 +1,5 @@
 
-# Live Previews
+# Live previews
 
 A live preview is a window that shows information about whatever file or directory `nnn` has highlighted. As the cursor moves, the live preview window will automatically update.
 
