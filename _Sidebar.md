@@ -52,7 +52,7 @@
 2. [Tmux configuration](https://github.com/jarun/nnn/wiki/Troubleshooting#tmux-configuration)
 3. [Broken control key](https://github.com/jarun/nnn/wiki/Troubleshooting#broken-control-key)
 4. [Cannot list within list](https://github.com/jarun/nnn/wiki/Troubleshooting#cannot-list-within-list)
-5. [List load blocking](https://github.com/jarun/nnn/wiki/Troubleshooting#list-load-blocking)
+5. [List load blocks](https://github.com/jarun/nnn/wiki/Troubleshooting#list-load-blocks)
 6. [BSD terminal issue](https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue)
 7. [Help not showing](https://github.com/jarun/nnn/wiki/Troubleshooting#help-not-showing)
 8. [Amethyst WM](https://github.com/jarun/nnn/wiki/Troubleshooting#amethyst-wm)
