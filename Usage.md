@@ -120,6 +120,7 @@ optional args:
  -g      regex filters [default: string]
  -H      show hidden files
  -K      detect key collision
+ -l val  set scroll lines
  -n      type-to-nav mode
  -o      open files only on Enter
  -p file selection file [stdout if '-']
