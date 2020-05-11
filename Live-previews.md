@@ -1,3 +1,6 @@
+<p align="center"><a href="https://asciinema.org/a/329162"><img src="https://asciinema.org/a/329162.png" alt="Asciicast" width="734"/></a></p>
+<p align="center"><i>Project dir in preview</i></p>
+
 # Live previews
 
 A live preview is a window that shows information about whatever file or directory `nnn` has highlighted. As the cursor moves, the live preview window will automatically update.
