@@ -215,6 +215,8 @@ list ()
 
 A temporary directory will be created containing symlinks to the given paths. Any action performed on these symlinks will be performed _only_ on their targets, after which they might become invalid.
 
+<kbd>Right</kbd> or <kbd>l</kbd> on a symlink inside the listing dir will take to the target file. Press <kbd>-</kbd> to return to the listing dir. Press <kbd>Enter</kbd> to open the symlink.
+
 **Invalid paths in the input are ignored.**
 
 ## Prompts
