@@ -124,7 +124,7 @@ optional args:
  -n      type-to-nav mode
  -o      open files only on Enter
  -p file selection file [stdout if '-']
- -P key  run plugin by key
+ -P key  run plugin key
  -Q      no quit confirmation
  -r      use advcpmv patched cp, mv
  -R      no rollover at edges
