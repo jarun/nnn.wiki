@@ -93,7 +93,7 @@ As an example, to compile `nnn` v3.1 for a Raspberry Pi, get `nnn-v3.1.tar.gz` f
 
 #### Extract the tarball ready for compilation
 
-`tar -zxvf nnn-v3.1.tar.gz`
+`tar -zxvf nnn-v3.1.tar.gz` \
 `cd nnn-3.1`
 
 #### Compile and install to default directory (/usr/local/bin)
