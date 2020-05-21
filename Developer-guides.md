@@ -89,16 +89,16 @@ As an example, to compile `nnn` v3.1 for a Raspberry Pi, get `nnn-v3.1.tar.gz` f
 
 #### Install the required dependencies
 
-`sudo apt install pkg-config libncursesw5-dev libreadline-dev`
+    sudo apt install pkg-config libncursesw5-dev libreadline-dev
 
 #### Extract the tarball ready for compilation
 
-`tar -zxvf nnn-v3.1.tar.gz` \
-`cd nnn-3.1`
+    tar -zxvf nnn-v3.1.tar.gz
+    cd nnn-3.1
 
 #### Compile and install to default directory (/usr/local/bin)
 
-`sudo make strip install`
+    sudo make strip install
 
 The above was tested on a Raspberry Pi Zero W running Buster and worked with no problems.
 
