@@ -12,7 +12,7 @@ Both ways use the `NNN_FIFO` feature to get updated on cursor move.
 
 ### Setting up `NNN_FIFO`
 
-Previewer plugins use `NNN_FIFO`, so it needs to be exported. You can either:
+Previewer plugins use `NNN_FIFO`. There are 2 ways to export it:
 
 1. Globally export a FIFO path in, e.g., `.profile`:
 
