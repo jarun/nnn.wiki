@@ -85,7 +85,7 @@ This option may truncate file names with unsupported character(s). Operations on
 
 The `nnn` version available as a stable Raspbian package is very out of date (v2.2), which means that the only way to get a recent version of `nnn` is to compile from source.
 
-As an example, to compile `nnn` v3.1 for a Raspberry Pi, get `nnn-v3.1.tar.gz` from the [release assets](https://github.com/jarun/nnn/releases/tag/v3.1), put the tarball file on the Pi, and then do the following:
+As an example, to compile `nnn` v3.1 for a Raspberry Pi running Raspbian Buster, get `nnn-v3.1.tar.gz` from the [release assets](https://github.com/jarun/nnn/releases/tag/v3.1), put the tarball file on the Pi, and then do the following:
 
 #### Install the required dependencies
 
