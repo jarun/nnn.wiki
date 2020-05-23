@@ -106,7 +106,7 @@ usage: nnn [OPTIONS] [PATH]
 The missing terminal file manager for X.
 
 positional args:
-  PATH   start dir [default: .]
+  PATH   start dir/file [default: .]
 
 optional args:
  -a      auto NNN_FIFO
