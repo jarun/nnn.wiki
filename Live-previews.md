@@ -28,7 +28,7 @@ There are 2 ways to export it based on the use case:
    ```
 
    `nnn` will create the per-instance FIFO files.
-
+   As an alternative, use the option `-a` which has the same effect.
 ### Using the plugin
 
 Follow the instructions in the `nnn` plugins' [README](https://github.com/jarun/nnn/tree/master/plugins) page on how to install and use plugins.
