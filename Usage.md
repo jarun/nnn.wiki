@@ -109,6 +109,7 @@ positional args:
   PATH   start dir [default: .]
 
 optional args:
+ -a      auto NNN_FIFO
  -A      no dir auto-select
  -b key  open bookmark key
  -c      cli-only opener (overrides -e)
