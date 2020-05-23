@@ -33,7 +33,7 @@ There are 2 ways to export it based on the use case:
 
 ### Using the plugin
 
-Follow the instructions in the `nnn` plugins' [README](https://github.com/jarun/nnn/tree/master/plugins) page on how to install and use plugins.
+Follow the instructions in the plugin [documentation](https://github.com/jarun/nnn/tree/master/plugins) on how to install and use plugins.
 
 There are 3 previewer plugins for `nnn`, using various mechanisms to display the preview window:
 
