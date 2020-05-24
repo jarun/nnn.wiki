@@ -1,4 +1,4 @@
-<p align="center"><a href="https://asciinema.org/a/329162?loop=1&autoplay=1"><img src="https://asciinema.org/a/329162.png" alt="Asciicast" width="734"/></a></p>
+<p align="center"><a href="https://asciinema.org/a/329162?loop=1&autoplay=1&size=medium"><img src="https://asciinema.org/a/329162.png" alt="Asciicast" width="734"/></a></p>
 <p align="center"><i>Project dir in preview</i></p>
 
 <img align="left" src="https://github.com/jarun/nnn/blob/master/misc/logo/logo-128x128.png">
