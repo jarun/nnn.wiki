@@ -61,7 +61,7 @@ stty start undef
 stty stop undef
 
 # Start nnn with your preferred options
-nnn -n "$@"
+nnn "$@"
 ```
 
 Call it, e.g., `nwrap`, make it executable with `chmod +x nwrap` and drop it in your `PATH`.
