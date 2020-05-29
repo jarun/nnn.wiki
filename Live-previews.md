@@ -1,3 +1,7 @@
+![2020-05-29_15-23-58](https://user-images.githubusercontent.com/1482942/83264997-6c35c280-a1b0-11ea-9f5f-5517f153c4f7.gif)
+
+<p align="center"><i>Video preview with nnn</i></p>
+
 # Live previews
 
 A live preview is a window that renders or shows information on the hovered file or directory. As the cursor moves, the live preview window will automatically update.
