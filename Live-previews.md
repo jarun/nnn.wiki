@@ -1,5 +1,4 @@
-![2020-05-29_15-23-58](https://user-images.githubusercontent.com/1482942/83264997-6c35c280-a1b0-11ea-9f5f-5517f153c4f7.gif)
-
+<p align="center"><a href="https://user-images.githubusercontent.com/1482942/83264997-6c35c280-a1b0-11ea-9f5f-5517f153c4f7.gif"><img src="https://user-images.githubusercontent.com/1482942/83264997-6c35c280-a1b0-11ea-9f5f-5517f153c4f7.gif" alt="Video preview" width="734"/></a></p>
 <p align="center"><i>Video preview with nnn</i></p>
 
 # Live previews
