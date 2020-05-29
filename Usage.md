@@ -149,14 +149,14 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
          Lt h  Parent            ~ ` @ -  HOME, /, start, last
      Ret Rt l  Open                    '  First file/match
          g ^A  Top                  . F5  Toggle hidden
-         G ^E  End                     0  Lock terminal
+         G ^E  End                     +  Toggle auto-advance
          b ^/  Bookmark key            ,  Pin CWD
           1-4  Context 1-4       (Sh)Tab  Cycle context
             /  Filter                 ^N  Toggle type-to-nav
           Esc  Exit prompt            ^L  Redraw/clear prompt
-            ?  Help, conf              +  Toggle auto-advance
-            q  Quit context           ^G  QuitCD
-           ^Q  Quit                    Q  Quit with err
+            0  Lock              Alt+Esc  Clear filter, redraw
+            ?  Help, conf             ^G  QuitCD
+            q  Quit context       ^Q (Q)  Quit (with err)
  FILES
          o ^O  Open with...            n  Create new/link
          f ^F  File details            d  Detail mode toggle
@@ -164,7 +164,7 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
             z  Archive                 e  Edit in EDITOR
      Space ^J  (Un)select           m ^K  Mark range/clear
          p ^P  Copy sel here           a  Select all
-         v ^V  Move sel here        w ^W  Copy/move sel as
+         v ^V  Move sel here        w ^W  Cp/mv sel as
          x ^X  Delete                  E  Edit sel
             *  Toggle exe              >  Export list
  MISC
