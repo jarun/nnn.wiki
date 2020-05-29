@@ -154,7 +154,7 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
           1-4  Context 1-4       (Sh)Tab  Cycle context
             /  Filter                 ^N  Toggle type-to-nav
           Esc  Exit prompt            ^L  Redraw/clear prompt
-            0  Lock              Alt+Esc  Clear filter, redraw
+            0  Lock              Alt+Ret  Clear filter, redraw
             ?  Help, conf             ^G  QuitCD
             q  Quit context       ^Q (Q)  Quit (with err)
  FILES
