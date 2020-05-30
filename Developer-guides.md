@@ -81,6 +81,10 @@ Verify the binary.
 
 This option may truncate file names with unsupported character(s). Operations on files work.
 
+#### Compile in 8 contexts
+
+    make O_CTX8=1 strip
+
 ## Compile for Pi
 
 The `nnn` version available as a stable Raspbian package is very out of date (v2.2), which means that the only way to get a recent version of `nnn` is to compile from source.
