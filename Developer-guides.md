@@ -58,6 +58,18 @@ Use it if you have plugin `.nmv` (bash script).
 
     make O_NOFIFO=1 strip
 
+#### Compile out locale
+
+    make O_NOLOC=1 strip
+
+Unsupported characters in file names will be replaced by `?`. Operations on files work.
+
+#### Compile-in 8 contexts
+
+    make O_CTX8=1 strip
+
+Warning: Saved sessions may no longer be usable when the number of contexts is switched.
+
 #### Compile statically
 
 Install the GPM development library and set the Makefile variable `O_STATIC`.
@@ -74,18 +86,6 @@ Verify the binary.
 
     file nnn
     nnn: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), statically linked, for GNU/Linux 2.6.32, BuildID[sha1]=1be54d27687f83cf42393dd59dba2723798956de, stripped
-
-#### Compile out locale
-
-    make O_NOLOC=1 strip
-
-Unsupported characters in file names will be replaced by `?`. Operations on files work.
-
-#### Compile in 8 contexts
-
-    make O_CTX8=1 strip
-
-Warning: Saved sessions may no longer be usable when the number of contexts is switched.
 
 ## Compile for Pi
 
