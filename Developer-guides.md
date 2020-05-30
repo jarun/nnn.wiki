@@ -85,6 +85,8 @@ This option may truncate file names with unsupported character(s). Operations on
 
     make O_CTX8=1 strip
 
+Saved sessions may not be usable anymore when the number of contexts is switched.
+
 ## Compile for Pi
 
 The `nnn` version available as a stable Raspbian package is very out of date (v2.2), which means that the only way to get a recent version of `nnn` is to compile from source.
