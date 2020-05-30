@@ -168,7 +168,7 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
          x ^X  Delete                  E  Edit sel
             *  Toggle exe              >  Export list
  MISC
-     Alt ; ^S  Select plugin           =  Launch app
+        Alt ;  Select plugin           =  Launch app
          ! ^]  Shell                   ]  Cmd prompt
             c  Connect remote          u  Unmount
          t ^T  Sort toggles            s  Manage session
