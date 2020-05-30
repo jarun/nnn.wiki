@@ -79,13 +79,13 @@ Verify the binary.
 
     make O_NOLOC=1 strip
 
-This option may truncate file names with unsupported character(s). Operations on files work.
+Unsupported characters in file names will be replaced by `?`. Operations on files work.
 
 #### Compile in 8 contexts
 
     make O_CTX8=1 strip
 
-Saved sessions may not be usable anymore when the number of contexts is switched.
+Warning: Saved sessions may no longer be usable when the number of contexts is switched.
 
 ## Compile for Pi
 
