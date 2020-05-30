@@ -8,7 +8,7 @@ A curses library with wide char support (e.g. ncursesw), libc and libreadline (o
 
 | Utility deps | Install? | Operation |
 | --- | --- | --- |
-| xdg-open (Linux), open(1) (macOS), cygstart (Cygwin), open (Haiku) | base | desktop opener |
+| xdg-open (Linux), open(1) (macOS), cygstart (Cygwin), open (Haiku) | base | default opener |
 | file, coreutils (cp, mv, rm), xargs | base | file type, copy, (re)move |
 | tar, (un)zip [atool/bsdtar for more formats] | base | create, list, extract bzip2, (g)zip, tar |
 | archivemount, fusermount(3)/umount (macOS) | optional | (un)mount archives |
