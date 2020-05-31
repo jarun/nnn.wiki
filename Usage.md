@@ -148,7 +148,7 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
          Dn j  Down              PgDn ^D  Scroll down
          Lt h  Parent            ~ ` @ -  HOME, /, start, last
      Ret Rt l  Open                    '  First file/match
-         g ^A  Top                  . F5  Toggle hidden
+         g ^A  Top                     .  Toggle hidden
          G ^E  End                     +  Toggle auto-advance
          b ^/  Bookmark key            ,  Pin CWD
           1-4  Context 1-4       (Sh)Tab  Cycle context
