@@ -154,7 +154,6 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
           1-4  Context 1-4       (Sh)Tab  Cycle context
             /  Filter                 ^N  Toggle type-to-nav
           Esc  Exit prompt            ^L  Redraw/clear prompt
-            0  Lock                   F5  Redraw
             ?  Help, conf             ^G  QuitCD
             q  Quit context       ^Q (Q)  Quit (with err)
  FILES
@@ -172,7 +171,7 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
          ! ^]  Shell                   ]  Cmd prompt
             c  Connect remote          u  Unmount
          t ^T  Sort toggles            s  Manage session
-            T  Set time type
+            T  Set time type           0  Lock
 ```
 
 Notes:
