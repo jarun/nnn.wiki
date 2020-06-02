@@ -172,6 +172,7 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
             c  Connect remote          u  Unmount
          t ^T  Sort toggles            s  Manage session
             T  Set time type           0  Lock
+            |  Send to FIFO
 ```
 
 Notes:
