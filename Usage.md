@@ -153,27 +153,28 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
          G ^E  End                     +  Toggle auto-advance
          b ^/  Bookmark key            ,  Pin CWD
           1-4  Context 1-4       (Sh)Tab  Cycle context
-            /  Filter                 ^N  Toggle type-to-nav
-          Esc  Exit prompt            ^L  Redraw/clear prompt
+          Esc  Send to FIFO           ^L  Redraw
             ?  Help, conf             ^G  QuitCD
             q  Quit context       ^Q (Q)  Quit (with err)
+ FILTER & PROMPT
+            /  Filter                 ^N  Toggle type-to-nav
+          Esc  Exit prompt            ^L  Clear prompt/last filter
  FILES
          o ^O  Open with...            n  Create new/link
          f ^F  File details            d  Detail mode toggle
            ^R  Rename/dup              r  Batch rename
             z  Archive                 e  Edit in EDITOR
+            *  Toggle exe              >  Export list
      Space ^J  (Un)select           m ^K  Mark range/clear
          p ^P  Copy sel here           a  Select all
          v ^V  Move sel here        w ^W  Cp/mv sel as
          x ^X  Delete                  E  Edit sel
-            *  Toggle exe              >  Export list
  MISC
         Alt ;  Select plugin           =  Launch app
          ! ^]  Shell                   ]  Cmd prompt
             c  Connect remote          u  Unmount
          t ^T  Sort toggles            s  Manage session
             T  Set time type           0  Lock
-            |  Send to FIFO
 ```
 
 Notes:
