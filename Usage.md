@@ -39,7 +39,7 @@ Unlisted packagers:
 ● <a href="https://notabug.org/milislinux/milis/src/master/talimatname/genel/n/nnn/talimat">Milis Linux</a> (<code>mps kur nnn</code>)<br>
 ● <a href="https://www.nutyx.org/en/?type=pkg&branch=rolling&arch=x86_64&searchpkg=nnn">NuTyX</a> (<code>cards install nnn</code>)<br>
 ● <a href="http://codex.sourcemage.org/test/shell-term-fm/nnn/">Source Mage</a> (<code>cast nnn</code>)<br>
-● <a href="https://openrepos.net/content/kabouik/nnn">Sailfish OS</a> (<code>devel-su zypper install nnn</code> after adding the repo, or just use Storeman app manager for Openrepos.net)<br>
+● <a href="https://openrepos.net/content/kabouik/nnn">Sailfish OS</a> (<code>devel-su zypper install nnn</code>, or use Storeman Openrepos.net app)<br>
 </p>
 </details>
 
