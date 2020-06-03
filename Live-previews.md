@@ -3,7 +3,7 @@
 
 # Live previews
 
-A live preview is a window that renders or shows information on the hovered file or directory. As the cursor moves, the live preview window will automatically update.
+A live preview is a window that renders or shows information on the hovered entry. As the cursor moves, the live preview window will automatically update.
 
 There are two ways to enable live previews in `nnn`:
 1. using a previewer plugin,
