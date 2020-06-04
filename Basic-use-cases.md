@@ -32,9 +32,7 @@ For auto-mounting external storage drives use udev rules or udisks wrappers.
 
 ![](https://i.imgur.com/14iPDIq.png)
 
-The `preview-tabbed` plugin can preview different mime types on hover in `nnn`. It's also possible to use an [external live previewer](https://github.com/jarun/nnn/wiki/Live-previews) that reads file paths from `NNN_FIFO`.
-
-In addition, there are several plugins to preview images and videos in the terminal:
+In addition to [Live Previews](https://github.com/jarun/nnn/wiki/Live-previews), there are several plugins to preview images and videos in the terminal:
 
 - `imgthumb` - show image thumbnails in the terminal (single image or dir)
 - `vidthumb` - show video thumbnails in the terminal (videos in dir)
