@@ -252,8 +252,7 @@ The unmount option (which also unmounts mounted archives BTW) works in 2 ways:
 **Notes:**
 
 1. `nnn` takes you to the mount point after successful mounts. To jump back to the last directory, press the usual <kbd>-</kbd>.
-2. `nnn` doesn't delete the mount point on unmount to prevent accidental data loss. **Please ensure the mount point is not mounted if you are deleting it manually.**
-3. More information on [SSHFS](https://wiki.archlinux.org/index.php/SSHFS).
+2. More information on [SSHFS](https://wiki.archlinux.org/index.php/SSHFS).
 
 ## Synced quick notes
 Open your note file OR directory (if your editor supports opening a dir like `vim`) in your favourite editor like a plugin (see plugin docs for more info):
