@@ -240,9 +240,7 @@ export NNN_RCLONE='rclone mount --read-only --no-checksum'
 
 A maximum of 5 flags can be passed.
 
-**Tip:**
-
-To list all the remotes in the rclone config file: `rclone listremotes`
+Tip: To list all the remotes in the rclone config file: `rclone listremotes`
 
 #### Unmount remotes
 
