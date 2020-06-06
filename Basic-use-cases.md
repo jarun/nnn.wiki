@@ -196,6 +196,10 @@ mocp -a $(nnn -p -)
 
 ## Remote mounts
 
+`nnn` integrates with SSHFS and rclone to support remote mounts. Remotes (as well as archives) are mounted within:
+
+    ${XDG_CONFIG_HOME:-$HOME/.config}/nnn
+
 #### SSHFS
 
 Example primary setup: [connect to SSH sever from desktop](https://gist.github.com/jarun/660fd1d5e79e1a4038de8ba5f2e1a513).
