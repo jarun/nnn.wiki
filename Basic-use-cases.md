@@ -196,9 +196,11 @@ mocp -a $(nnn -p -)
 
 ## Remote mounts
 
-`nnn` integrates with SSHFS and rclone to support remote mounts. Remotes (as well as archives) are mounted within:
+`nnn` integrates with SSHFS and rclone to support remote mounts. The mountpoints (for remotes as well as archives) are created within:
 
     ${XDG_CONFIG_HOME:-$HOME/.config}/nnn
+
+Upon successful unmount, the mountpoints are removed.
 
 #### SSHFS
 
@@ -222,7 +224,7 @@ Host phone
     ProxyJump jumphost
 ```
 
-The above host `phone` will be mounted at `${XDG_CONFIG_HOME:-$HOME/.config}/nnn/phone`. `nnn` creates the directory `phone` if it doesn't exist.
+The above host `phone` will be mounted at `${XDG_CONFIG_HOME:-$HOME/.config}/nnn/phone`.
 
 If you need to pass options to the `sshfs` command, you can do so:
 
@@ -251,7 +253,7 @@ Tip: To list all the remotes in the rclone config file: `rclone listremotes`
 The unmount option (which also unmounts mounted archives BTW) works in 2 ways:
 
 1. hover on the mountpoint, press the key to unmount (this works for both remotes and archives)
-2. if the current entry is not a mount point, it prompts for the remote host name
+2. if the current entry is not a mount point, `nnn` prompts for the remote host name
 
 **Notes:**
 
