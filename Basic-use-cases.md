@@ -252,7 +252,7 @@ Tip: To list all the remotes in the rclone config file: `rclone listremotes`
 
 The unmount option (which also unmounts mounted archives BTW) works in 2 ways:
 
-1. hover on the mountpoint, press the key to unmount (this works for both remotes and archives)
+1. hover on the mountpoint, press <kbd>u</kbd> (this works for both remotes and archives)
 2. if the current entry is not a mount point, `nnn` prompts for the remote host name
 
 **Notes:**
