@@ -198,7 +198,7 @@ mocp -a $(nnn -p -)
 
 `nnn` integrates with SSHFS and rclone to support remote mounts. The mountpoints (for remotes as well as archives) are created within:
 
-    ${XDG_CONFIG_HOME:-$HOME/.config}/nnn
+    ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/mounts
 
 Upon successful unmount, the mountpoints are removed.
 
@@ -224,7 +224,7 @@ Host phone
     ProxyJump jumphost
 ```
 
-The above host `phone` will be mounted at `${XDG_CONFIG_HOME:-$HOME/.config}/nnn/phone`.
+The above host `phone` will be mounted at `${XDG_CONFIG_HOME:-$HOME/.config}/nnn/mounts/phone`.
 
 If you need to pass options to the `sshfs` command, you can do so:
 
