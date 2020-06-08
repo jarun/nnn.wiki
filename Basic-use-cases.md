@@ -224,7 +224,7 @@ Host phone
     ProxyJump jumphost
 ```
 
-The above host `phone` will be mounted at `${XDG_CONFIG_HOME:-$HOME/.config}/nnn/mounts/phone`.
+Host `phone` will be mounted at `${XDG_CONFIG_HOME:-$HOME/.config}/nnn/mounts/phone`.
 
 If you need to pass options to the `sshfs` command, you can do so:
 
@@ -232,7 +232,7 @@ If you need to pass options to the `sshfs` command, you can do so:
 export NNN_SSHFS='sshfs -o reconnect,idmap=user,cache_timeout=3600'
 ```
 
-The options must be preceded by `sshfs` and comma-separated without any space between them.
+Options must be preceded by `sshfs` and comma-separated without any space between them.
 
 #### rclone
 
