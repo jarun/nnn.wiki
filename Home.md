@@ -184,7 +184,7 @@ xargs -0 ls -l < $sel // compare 2 selected files
 
 ## Find and list
 
-There are two ways to search and list with `nnn`:
+There are two ways to search and list:
 
 - feed a list of file paths as input
 - search using a plugin (e.g. `finder`) and list the results
