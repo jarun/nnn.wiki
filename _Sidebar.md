@@ -4,7 +4,7 @@
 3. [Filters](https://github.com/jarun/nnn/wiki#filters)
 4. [Type-to-nav](https://github.com/jarun/nnn/wiki#type-to-nav)
 5. [Selection](https://github.com/jarun/nnn/wiki#selection)
-6. [Find & list](https://github.com/jarun/nnn/wiki#find-list)
+6. [Find and list](https://github.com/jarun/nnn/wiki#find-and-list)
 7. [Prompts](https://github.com/jarun/nnn/wiki#prompts)
 8. [Design](https://github.com/jarun/nnn/wiki#design)
 
