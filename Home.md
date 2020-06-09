@@ -182,13 +182,16 @@ xargs -0 ls -l < $sel // compare 2 selected files
 2. If an already selected file doesn't have the `+` symbol before it (say, on a directory refresh or after navigating away and back to the dir), the selection toggle key will add it again.
 3. Window managers like i3/sway re-dimensions window and forces redraw when opening a file. So the `+` symbol disappears. To get rid of this use a CLI opener like `nuke`. For example, when opening and renaming files with `nuke`, the images are opened in the terminal in `viu` and there is no window-manager redraw involved. See issue [#464](https://github.com/jarun/nnn/issues/464).
 
-## List input
+## Find and list
 
-`nnn` can receive a list of NUL-separated ('\0') file paths as input. Paths and can be relative to the current directory or absolute.
+There are two ways to search and list with `nnn`:
 
-Input is limited by 65,536 paths or 256 MiB of input.
+- feed a list of file paths as input
+- search using a plugin (e.g. `finder`) and list the results
 
-Start `nnn` in this mode by writing to its standard input. E.g., to list files in current directory larger than 1M:
+File paths must be NUL-separated ('\0'). Paths can be relative to the current directory or absolute. Input is limited by 65,536 paths or 256 MiB of input.
+
+To list the input stream, start `nnn` by writing to its standard input. E.g., to list files in current directory larger than 1M:
 
 ```sh
 find -maxdepth 1 -size +1M -print0 | nnn
