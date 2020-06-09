@@ -189,7 +189,7 @@ There are two ways to search and list with `nnn`:
 - feed a list of file paths as input
 - search using a plugin (e.g. `finder`) and list the results
 
-File paths must be NUL-separated ('\0'). Paths can be relative to the current directory or absolute. Input is limited by 65,536 paths or 256 MiB of input.
+File paths must be NUL-separated ('\0'). Paths can be relative to the current directory or absolute. Invalid paths in the input are ignored. Input is limited by 65,536 paths or 256 MiB of data.
 
 To list the input stream, start `nnn` by writing to its standard input. E.g., to list files in current directory larger than 1M:
 
@@ -219,8 +219,6 @@ list ()
 A temporary directory will be created containing symlinks to the given paths. Any action performed on these symlinks will be performed _only_ on their targets, after which they might become invalid.
 
 <kbd>Right</kbd> or <kbd>l</kbd> on a symlink inside the listing dir takes to the target file. Press <kbd>-</kbd> to return to the listing dir. Press <kbd>Enter</kbd> to open the symlink.
-
-**Invalid paths in the input are ignored.**
 
 ## Prompts
 
