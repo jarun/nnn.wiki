@@ -43,7 +43,7 @@ There are 2 previewer plugins for `nnn`, using various mechanisms to display the
 
 There are two aspects to creating a live preview:
 1. A preview command
-1. A setup command
+2. A setup command
 
 ### Preview command example
 
