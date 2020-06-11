@@ -10,7 +10,8 @@ Welcome to the `nnn` Wiki! It's editable. Feel free to add to the knowledge base
 Looking for a list of features or quickstart guide? Visit the [project home](https://github.com/jarun/nnn).
 
 ## Contexts
-Explore multiple directories simultaneously with 4 contexts. The status is shown in the top left corner:
+
+Open multiple locations with 4 contexts. The status is shown in the top left corner:
 
 - the current context is in reverse video
 - other active contexts are underlined
