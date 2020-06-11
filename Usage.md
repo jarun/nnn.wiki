@@ -114,6 +114,7 @@ optional args:
  -A      no dir auto-select
  -b key  open bookmark key
  -c      cli-only opener (overrides -e)
+ -C      place HW cursor on hovered
  -d      detail mode
  -e      text in $VISUAL/$EDITOR/vi
  -E      use EDITOR for undetached edits
