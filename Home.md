@@ -31,7 +31,7 @@ Each context can have its own color specified in `NNN_COLORS`. The color codes a
 
 The `nnn` way is to work with multiple contexts using <kbd>Tab</kbd> or <kbd>Shift+Tab</kbd>.
 
-For dual pane, use a terminal multiplexer. For example, to open 2 instances or a dual pane mode in [`dvtm`](https://github.com/martanne/dvtm), run:
+For dual pane, use a terminal multiplexer e.g., to open 2 instances in [`dvtm`](https://github.com/martanne/dvtm), run:
 
 ```sh
 dvtm n n
