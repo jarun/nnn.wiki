@@ -249,7 +249,7 @@ stty lnext undef
 | Symbol | Meaning |
 |:---:| --- |
 | `x/y` | current file num / total |
-| `[(s):(n/*)]` | selection mode on:selected count/range selection on |
+| `[(+):(n/*)]` | selection mode on:selected count/range selection on |
 | `M` | modification time sorted |
 | `A` | access time sorted |
 | `C` | change time sorted |
