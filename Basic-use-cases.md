@@ -236,7 +236,7 @@ Options must be preceded by `sshfs` and comma-separated without any space betwee
 
 #### rclone
 
-The remote needs to be [configured and authenticated](https://rclone.org/docs/) beforehand. The name used to configure is all `nnn` needs to connect and mount (as well as unmount) the remote service locally.
+The remote needs to be [configured and authenticated](https://rclone.org/docs/) beforehand (one-time activity). The name used to configure is all `nnn` needs to connect and mount (as well as unmount) the remote service locally.
 
 Like SSHFS, if you need to pass options, use the dedicated environment variable:
 
