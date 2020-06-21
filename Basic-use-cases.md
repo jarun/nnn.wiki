@@ -301,6 +301,8 @@ To show all files starting with dot (`.`, hidden files on Linux):
 export LC_COLLATE="C"
 ```
 
+Further [reading](https://unix.stackexchange.com/questions/288333/how-can-i-make-ls-show-dotfiles-first-while-staying-case-insensitive).
+
 ## Disable bold fonts
 
 Most modern terminal emulators have the option to disable bold fonts.
