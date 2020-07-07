@@ -15,7 +15,7 @@ To jump back and forth a specific directory during a session, you can ***pin the
 The current directory is pinned automatically when
 
 - mounting archives and remotes
-- navigating to the target file in _find and list_ mode using <kbd>Right</kbd> or <kbd>l</kbd>
+- navigating to the target file in _find and list_ mode using <kbd>Right</kbd> or <kbd>l</kbd> on a symlink
 
 ## Configure cd on quit
 
