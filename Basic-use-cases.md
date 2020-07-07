@@ -8,11 +8,11 @@ export NNN_BMS='d:~/Documents;u:/home/user/Cam Uploads;D:~/Downloads/'
 
 The bookmarks are listed in the help and config screen (key <kbd>?</kbd>).
 
-#### Pinned directories
+#### Mark directory
 
-To jump back and forth a specific directory during a session, you can ***pin the directory*** (key <kbd>,</kbd>). Visit it anytime using the Bookmark key followed by <kbd>,</kbd>. If a directory is pinned, the Bookmark key lists `,` as well.
+To jump back and forth a specific directory during a session, you can ***mark*** the directory (key <kbd>,</kbd>). Visit it anytime using the Bookmark key followed by <kbd>,</kbd>. If a directory is marked, the Bookmark key lists `,` as well.
 
-The current directory is pinned automatically when
+The current directory is marked automatically when
 
 - mounting archives and remotes
 - navigating to the target file in _find and list_ mode using <kbd>Right</kbd> or <kbd>l</kbd> on a symlink
