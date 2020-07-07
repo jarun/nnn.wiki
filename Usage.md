@@ -154,7 +154,7 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
      Ret Rt l  Open                    '  First file/match
          g ^A  Top                     .  Toggle hidden
          G ^E  End                     +  Toggle auto-advance
-         b ^/  Bookmark key            ,  Pin CWD
+         b ^/  Bookmark key            ,  Mark CWD
           1-4  Context 1-4       (Sh)Tab  Cycle context
           Esc  Send to FIFO           ^L  Redraw
             ?  Help, conf             ^G  QuitCD
