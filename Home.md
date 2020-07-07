@@ -90,7 +90,7 @@ Additional special keys at **_empty filter prompt_** in **_type-to-nav_** mode:
 |:---:| --- |
 | <kbd>'</kbd> | Go to first file/match |
 | <kbd>+</kbd> | Toggle auto-advance |
-| <kbd>,</kbd> | Pin CWD |
+| <kbd>,</kbd> | Mark CWD |
 | <kbd>-</kbd> | Go to last visited dir |
 | <kbd>.</kbd> | Show hidden files |
 | <kbd>;</kbd> | Run a plugin by its key |
