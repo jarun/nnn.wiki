@@ -46,7 +46,7 @@ alias n2="dvtm n n"
 or a Bash function to handle arguments:
 
 ```sh
-n2()
+n2 ()
 {
     dvtm "nnn -nr $@" "nnn -nr $@"
 }
