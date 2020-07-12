@@ -70,6 +70,7 @@ Filters are strings (or regex patterns) to find matching entries in the current 
 |:---:| --- |
 | <kbd>^char</kbd> | Usual keybind functionality |
 | <kbd>Esc</kbd> | Exit filter prompt but skip dir refresh |
+| <kbd>Alt+Esc</kbd> | Exit filter prompt and refresh dir (same as <kbd>Esc</kbd><kbd>^L</kbd>) |
 
 Special keys at **_empty filter prompt_**:
 
