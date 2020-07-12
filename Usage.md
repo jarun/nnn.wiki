@@ -160,8 +160,9 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
             ?  Help, conf             ^G  QuitCD
             q  Quit context       ^Q (Q)  Quit (with err)
  FILTER & PROMPT
-            /  Filter                 ^N  Toggle type-to-nav
+            /  Filter            Alt+Esc  Clear filter & redraw
           Esc  Exit prompt            ^L  Clear prompt/last filter
+           ^N  Toggle type-to-nav 
  FILES
          o ^O  Open with...            n  Create new/link
          f ^F  File details            d  Detail mode toggle
