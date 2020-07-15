@@ -188,7 +188,7 @@ Notes:
 
 #### Graphical map
 
-[![nnn QWERTY map](http://vgx.fr/nnn-cheatsheet.png)](https://camo.githubusercontent.com/4e48642e051960d7e05b8eb44a3dd355c2e3d28f/687474703a2f2f7667782e66722f6e6e6e2d636865617473686565742e706e67)
+[![nnn QWERTY map](http://vgx.fr/nnn-cheatsheet.3.3.png)](https://camo.githubusercontent.com/43b6ae50b45e204e8accc64ae17d57857694e827/687474703a2f2f7667782e66722f6e6e6e2d636865617473686565742e332e332e706e67)
 
 ([![CC BY-SA](https://i.creativecommons.org/l/by-sa/3.0/80x15.png)](https://creativecommons.org/licenses/by-sa/3.0/)
 Léo Villeveygoux, based on [Qwerty.svg](https://commons.wikimedia.org/wiki/File:Qwerty.svg))
