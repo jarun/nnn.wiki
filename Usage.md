@@ -79,15 +79,15 @@ There is no config file. Associated files are at
 | `NNN_BMS='d:~/Documents;D:~/Docs archive/'` <sup>1</sup> | key-bookmark pairs |
 | `NNN_PLUG='o:fzopen;m:nmount;x:_chmod +x $nnn'` <sup>1</sup> | key-plugin (or cmd) pairs |
 | `NNN_ARCHIVE="\\.(7z\|bz2\|gz\|tar\|tgz\|zip)$"` <sup>2</sup> | archives [default: bzip2, (g)zip, tar]
-| `NNN_COLORS='1234'` <sup>3</sup> | context colors [default: '4444' (blue)] |
+| `NNN_COLORS='1234'` (or `'#0a1b2c3d'`) <sup>3</sup> <sup>4</sup>| context colors [default: '4444' (blue)] |
 | `NNN_SSHFS='sshfs -o reconnect,idmap=user'` <sup>3</sup> | custom SSHFS cmd |
 | `NNN_RCLONE='rclone mount --read-only'` <sup>3</sup> | custom rclone cmd |
 | `NNN_TRASH=1` | use desktop Trash [default: delete] |
 | `NNN_SEL='/tmp/.sel'` | custom selection file |
-| `NNN_FIFO='/tmp/nnn.fifo'` <sup>4</sup> | FIFO to write hovered file path to |
+| `NNN_FIFO='/tmp/nnn.fifo'` <sup>5</sup> | FIFO to write hovered file path to |
 | `NNN_LOCKER='saidar -c'` | terminal locker |
-| `NNN_MCLICK='^R'` <sup>5</sup> | key emulated by middle mouse click |
-| `NO_COLOR=1` <sup>6</sup> | disable ANSI color output |
+| `NNN_MCLICK='^R'` <sup>6</sup> | key emulated by middle mouse click |
+| `NO_COLOR=1` <sup>7</sup> | disable ANSI color output |
 
 1. Key-bookmark and key-plugin pairs are listed in the help and config screen (key <kbd>?</kbd>).
 2. With `atool` or `bsdtar` installed you can have:
@@ -96,9 +96,10 @@ There is no config file. Associated files are at
 
    `bsdtar` can extract, list and `archivemount` can mount ISO 9660 cdrom images (extn: iso).
 3. `nnn` v2.9 and below have `NNN_CONTEXT_COLORS`, `NNN_SSHFS_OPTS` and `NNN_RCLONE_OPTS`.
-4. If the FIFO file doesn't exist it will be created, but it will never be removed.
-5. Only the first character is considered if _not_ a `Ctrl-key` combo.
-6. Overridden by `NNN_COLORS`.
+4. 
+5. If the FIFO file doesn't exist it will be created, but it will never be removed.
+6. Only the first character is considered if _not_ a `Ctrl-key` combo.
+7. Overridden by `NNN_COLORS`.
 
 ## Program options
 
