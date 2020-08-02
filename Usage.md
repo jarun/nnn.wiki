@@ -101,7 +101,7 @@ There is no config file. Associated files are at
 
    To specify [xterm 256 color codes](https://upload.wikimedia.org/wikipedia/commons/1/15/Xterm_256color_chart.svg), prefix with `#` and use the hex values.
 
-   To specify both, export 256 color code followed by 8 color code as fallback, separated by ';'.
+   To specify both, export 256 color code followed by 8 color code as fallback, separated by `;`.
 4. `nnn` v2.9 and below have `NNN_CONTEXT_COLORS`, `NNN_SSHFS_OPTS` and `NNN_RCLONE_OPTS`.
 5. If the FIFO file doesn't exist it will be created, but it will never be removed.
 6. Only the first character is considered if _not_ a `Ctrl-key` combo.
