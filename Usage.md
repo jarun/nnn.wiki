@@ -106,7 +106,18 @@ There is no config file. Associated files are at
 4. Redefine default file specific colors with xterm 256 color codes (2 hex symbols per color). Defaults:
    | Order | Code (hex) |
    | --- | --- |
-   | Block device | DarkSeaGreen1 (c1) |
+   | Block device | `c1` DarkSeaGreen1 |
+   | Char device | `e2` Yellow1 |
+   | Directory |  `27` DeepSkyBlue1 |
+   | Exe | `2e` Green1 |
+   | Regular |  `00` Normal |
+   | Hard link | `60` Plum4 |
+   | Symlink | `33` Cyan1 |
+   | Missing | `f9` Grey70 |
+   | Orphaned symlink | `c6` DeepPink1 |
+   | FIFO | `d6` Orange1 |
+   | Socket | `ab` MediumOrchid1 |
+   | Unknown OR 0B regular/exe | `c4` Red1 |
 5. `nnn` v2.9 and below have `NNN_CONTEXT_COLORS`, `NNN_SSHFS_OPTS` and `NNN_RCLONE_OPTS`.
 6. If the FIFO file doesn't exist it will be created, but it will never be removed.
 7. Only the first character is considered if _not_ a `Ctrl-key` combo.
