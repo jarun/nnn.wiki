@@ -105,7 +105,7 @@ There is no config file. Associated files are at
    To specify both, export 256 color code followed by 8 color code as fallback, separated by `;`.
 4. Redefine default file specific colors with xterm 256 color codes (2 hex symbols per color).
 
-   The following file types can be colored. Order is strict, use `00` to omit/use default terminal color. Defaults:
+   Order is strict, use `00` to omit/use default terminal color. Defaults:
 
    | Order | Hex | Color |
    | --- | --- | --- |
