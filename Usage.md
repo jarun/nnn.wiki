@@ -107,7 +107,7 @@ There is no config file. Associated files are at
 
    The following file types can be colored. Order is strict, use `00` to omit/use default terminal color. Defaults:
 
-   |:Order:|:Hex:|:Color:|
+   | Order | Hex | Color |
    | --- | --- | --- |
    | Block device | `c1` | DarkSeaGreen1 |
    | Char device | `e2` | Yellow1 |
