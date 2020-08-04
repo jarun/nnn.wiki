@@ -79,15 +79,16 @@ There is no config file. Associated files are at
 | `NNN_BMS='d:~/Documents;D:~/Docs archive/'` <sup>1</sup> | key-bookmark pairs |
 | `NNN_PLUG='o:fzopen;m:nmount;x:_chmod +x $nnn'` <sup>1</sup> | key-plugin (or cmd) pairs |
 | `NNN_ARCHIVE="\\.(7z\|bz2\|gz\|tar\|tgz\|zip)$"` <sup>2</sup> | archives [default: bzip2, (g)zip, tar]
-| `NNN_COLORS='1234'` (/`'#0a1b2c3d'`/`'#0a1b2c3d;1234'`) <sup>3</sup> <sup>4</sup>| context colors [default: '4444' (blue)] |
-| `NNN_SSHFS='sshfs -o reconnect,idmap=user'` <sup>4</sup> | custom SSHFS cmd |
-| `NNN_RCLONE='rclone mount --read-only'` <sup>4</sup> | custom rclone cmd |
+| `NNN_COLORS='1234'` (/`'#0a1b2c3d'`/`'#0a1b2c3d;1234'`) <sup>3</sup> <sup>5</sup>| context colors [default: '4444' (blue)] |
+| `NNN_FCOLROS=`c1e2272e006033f9c6d6abc4` <sup>4</sup> | file specific colors |
+| `NNN_SSHFS='sshfs -o reconnect,idmap=user'` <sup>5</sup> | custom SSHFS cmd |
+| `NNN_RCLONE='rclone mount --read-only'` <sup>5</sup> | custom rclone cmd |
 | `NNN_TRASH=1` | use desktop Trash [default: delete] |
 | `NNN_SEL='/tmp/.sel'` | custom selection file |
-| `NNN_FIFO='/tmp/nnn.fifo'` <sup>5</sup> | FIFO to write hovered file path to |
+| `NNN_FIFO='/tmp/nnn.fifo'` <sup>6</sup> | FIFO to write hovered file path to |
 | `NNN_LOCKER='saidar -c'` | terminal locker |
-| `NNN_MCLICK='^R'` <sup>6</sup> | key emulated by middle mouse click |
-| `NO_COLOR=1` <sup>7</sup> | disable ANSI color output |
+| `NNN_MCLICK='^R'` <sup>7</sup> | key emulated by middle mouse click |
+| `NO_COLOR=1` <sup>8</sup> | disable ANSI color output |
 
 1. Key-bookmark and key-plugin pairs are listed in the help and config screen (key <kbd>?</kbd>).
 2. With `atool` or `bsdtar` installed you can have:
@@ -102,10 +103,14 @@ There is no config file. Associated files are at
    To specify [xterm 256 color codes](https://upload.wikimedia.org/wikipedia/commons/1/15/Xterm_256color_chart.svg), prefix with `#` and use the hex values (2 symbols per context).
 
    To specify both, export 256 color code followed by 8 color code as fallback, separated by `;`.
-4. `nnn` v2.9 and below have `NNN_CONTEXT_COLORS`, `NNN_SSHFS_OPTS` and `NNN_RCLONE_OPTS`.
-5. If the FIFO file doesn't exist it will be created, but it will never be removed.
-6. Only the first character is considered if _not_ a `Ctrl-key` combo.
-7. Overridden by `NNN_COLORS`.
+4. Redefine default file specific colors with xterm 256 color codes (2 hex symbols per color). Defaults:
+   | Order | Code (hex) |
+   | --- | --- |
+   | Block device | DarkSeaGreen1 (c1) |
+5. `nnn` v2.9 and below have `NNN_CONTEXT_COLORS`, `NNN_SSHFS_OPTS` and `NNN_RCLONE_OPTS`.
+6. If the FIFO file doesn't exist it will be created, but it will never be removed.
+7. Only the first character is considered if _not_ a `Ctrl-key` combo.
+8. Overridden by `NNN_COLORS`.
 
 ## Program options
 
@@ -120,13 +125,12 @@ positional args:
 optional args:
  -a      auto NNN_FIFO
  -A      no dir auto-select
- -b key  open bookmark key
- -c      cli-only opener (overrides -e)
- -C      place HW cursor on hovered
+ -b key  open bookmark key (trumps -s/S)
+ -c      cli-only NNN_OPENER (trumps -e)
+ -C      color by context
  -d      detail mode
  -e      text in $VISUAL/$EDITOR/vi
  -E      use EDITOR for undetached edits
- -f      use readline history file
  -F      show fortune
  -g      regex filters [default: string]
  -H      show hidden files
@@ -145,6 +149,7 @@ optional args:
  -T key  sort order [a/d/e/r/s/t/v]
  -u      use selection (no prompt)
  -V      show version
+ -w      place HW cursor on hovered
  -x      notis, sel to system clipboard
  -h      show help
 ```
