@@ -116,7 +116,7 @@ There is no config file. Associated files are at
    | Regular | `00` | Normal |
    | Hard link | `60` | Plum4 |
    | Symbolic link | `33` | Cyan1 |
-   | Missing | `f9` | Grey70 |
+   | Missing OR file details | `f9` | Grey62 |
    | Orphaned symbolic link | `c6` | DeepPink1 |
    | FIFO | `d6` | Orange1 |
    | Socket | `ab` | MediumOrchid1 |
