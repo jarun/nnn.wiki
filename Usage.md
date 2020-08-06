@@ -147,7 +147,7 @@ optional args:
  -A      no dir auto-select
  -b key  open bookmark key (trumps -s/S)
  -c      cli-only NNN_OPENER (trumps -e)
- -C      color by context
+ -C      earlier colorscheme
  -d      detail mode
  -e      text in $VISUAL/$EDITOR/vi
  -E      use EDITOR for undetached edits
