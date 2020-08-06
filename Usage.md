@@ -103,7 +103,7 @@ There is no config file. Associated files are at
    To specify [xterm 256 color codes](https://upload.wikimedia.org/wikipedia/commons/1/15/Xterm_256color_chart.svg), prefix with `#` and use the hex values (2 symbols per context).
 
    To specify both, export 256 color code followed by 8 color code as fallback, separated by `;`.
-4. Redefine default file specific colors with xterm 256 color codes (2 hex symbols per color).
+4. Specify file-specific colors with xterm 256 color codes (2 hex symbols per color).
 
    Order is strict, use `00` to omit/use default terminal color. Defaults ([color listing](https://jonasjacek.github.io/colors/)):
 
@@ -121,6 +121,12 @@ There is no config file. Associated files are at
    | FIFO | `d6` | Orange1 |
    | Socket | `ab` | MediumOrchid1 |
    | Unknown OR 0B regular/exe | `c4` | Red1 |
+
+   If the terminal supports xterm 256 colors or more, file-specific colors will be rendered.
+
+   To force the earlier colorscheme (dirs follow context color) use option `-C`.
+
+   If xterm 256 colors aren't supported, earlier colorscheme will be used.
 5. `nnn` v2.9 and below have `NNN_CONTEXT_COLORS`, `NNN_SSHFS_OPTS` and `NNN_RCLONE_OPTS`.
 6. If the FIFO file doesn't exist it will be created, but it will never be removed.
 7. Only the first character is considered if _not_ a `Ctrl-key` combo.
