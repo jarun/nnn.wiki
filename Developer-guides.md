@@ -42,15 +42,17 @@ On macOS:
     sudo port install pcre  # if you're using MacPorts
     make O_PCRE=1 strip
 
+Note: POSIX regex is the default.
+
 #### Compile out readline
 
     make O_NORL=1 strip
 
-#### Compile out mouse
+#### Compile out mouse support
 
     make O_NOMOUSE=1 strip
 
-#### Compile out batch renamer
+#### Compile out built-in feature-limited batch renamer
 
     make O_NOBATCH=1 strip
 
