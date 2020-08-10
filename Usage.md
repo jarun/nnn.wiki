@@ -1,5 +1,5 @@
 <p align="center"><a href="https://i.imgur.com/1dihy8O.png"><img src="https://i.imgur.com/1dihy8O.png" /></a></p>
-<p align="center"><i>New colorscheme</i></p>
+<p align="center"><i>The new colorscheme - a feast for your eyes</i></p>
 
 ## Installation
 
