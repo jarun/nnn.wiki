@@ -25,7 +25,7 @@ Primary key fingerprint: BBAD 0B2F 3093 A7C3 377A  8F6B A759 79F3 5C08 0412
 
 ## make options
 
-`nnn` provides several make options to customize the features to include or exclude. These can also be used to reduce the binary size for tiny distros.
+`nnn` provides several make options to customize the features to include or exclude. This also helps in reducing the binary size further.
 
 #### Compile with PCRE
 
