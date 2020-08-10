@@ -1,6 +1,3 @@
-<p align="center"><a href="https://i.imgur.com/1dihy8O.png"><img src="https://i.imgur.com/1dihy8O.png" /></a></p>
-<p align="center"><i>The new colorscheme - a feast for your eyes!</i></p>
-
 ## Installation
 
 **TL;DR:** Can't install packages? Get the statically linked binary from the [latest release](https://github.com/jarun/nnn/releases/latest).
@@ -72,6 +69,9 @@ Completion scripts for Bash, Fish and Zsh are [available](https://github.com/jar
 There is no config file. Associated files are at
 
     ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/
+
+<p align="center"><a href="https://i.imgur.com/1dihy8O.png"><img src="https://i.imgur.com/1dihy8O.png" /></a></p>
+<p align="center"><i>The new colorscheme (config NNN_FCOLORS) - a feast for your eyes!</i></p>
 
 `nnn` supports a few optional (set if you need) environment variables.
 
