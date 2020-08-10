@@ -1,3 +1,6 @@
+<p align="center"><a href="https://i.imgur.com/1dihy8O.png"><img src="https://i.imgur.com/1dihy8O.png" /></a></p>
+<p align="center"><i>New colorscheme</i></p>
+
 ## Installation
 
 **TL;DR:** Can't install packages? Get the statically linked binary from the [latest release](https://github.com/jarun/nnn/releases/latest).
