@@ -99,7 +99,8 @@ There is no config file. Associated files are at
        export NNN_ARCHIVE="7z|a|ace|alz|arc|arj|bz|bz2|cab|cpio|deb|gz|jar|lha|lz|lzh|lzma|lzo|rar|rpm|rz|t7z|tar|tbz|tbz2|tgz|tlz|txz|tZ|tzo|war|xpi|xz|Z|zip)$"
 
    `bsdtar` can extract, list and `archivemount` can mount ISO 9660 cdrom images (extn: iso).
-   NOTE: Pattern changed after `nnn` v3.3. Doesn't start with `\\.` anymore.
+
+   **NOTE:** Pattern prefix `\\.` (e.g. `\\."(7z\|bz2\|gz\|tar\|tgz\|zip)$"`) is dropped after `nnn` v3.3.
 3. Understands 8 color, xterm 256 color or both.
 
    - 8 colors codes: 0-black, 1-red, 2-green, 3-yellow, 4-blue (default), 5-magenta, 6-cyan, 7-white.
