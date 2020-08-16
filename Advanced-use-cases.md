@@ -1,3 +1,12 @@
+## File icons
+
+`nnn` supports [icons-in-terminal](https://github.com/sebastiencs/icons-in-terminal). Icons are not compiled-in by default to avoid shipping third-party resources.
+
+To enable file icons follow the steps below:
+
+- [install](https://github.com/sebastiencs/icons-in-terminal#installation) icons-in-terminal
+- compile `nnn` with the make option `O_ICONS=1`
+
 ## Custom keybinds
 
 The keybinds are defined in the `bindings` structure in `nnn.h`. Users can modify these to set their preferred shortcuts. After modifying, `nnn` needs to be compiled ([instructions](https://github.com/jarun/nnn#from-source)).
