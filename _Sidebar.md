@@ -37,15 +37,16 @@
 
 ##### Advanced
 1. [Live previews](https://github.com/jarun/nnn/wiki/Live-previews)
-2. [Custom keybinds](https://github.com/jarun/nnn/wiki/Advanced-use-cases#custom-keybinds)
-3. [CLI-only opener](https://github.com/jarun/nnn/wiki/Advanced-use-cases#cli-only-opener)
-4. [Desktop integration](https://github.com/jarun/nnn/wiki/Advanced-use-cases#desktop-integration)
-5. [cp mv progress](https://github.com/jarun/nnn/wiki/Advanced-use-cases#cp-mv-progress)
-6. [Control active dir](https://github.com/jarun/nnn/wiki/Advanced-use-cases#control-active-dir)
-7. [Termux tips](https://github.com/jarun/nnn/wiki/Advanced-use-cases#termux-tips)
-8. [Pager as opener](https://github.com/jarun/nnn/wiki/Advanced-use-cases#pager-as-opener)
-9. [Working with lftp](https://github.com/jarun/nnn/wiki/Advanced-use-cases#working-with-lftp)
-10. [Power toys](https://github.com/jarun/nnn/wiki/Power-toys)
+2. [File icons](https://github.com/jarun/nnn/wiki/Advanced-use-cases#file-icons)
+3. [Custom keybinds](https://github.com/jarun/nnn/wiki/Advanced-use-cases#custom-keybinds)
+4. [CLI-only opener](https://github.com/jarun/nnn/wiki/Advanced-use-cases#cli-only-opener)
+5. [Desktop integration](https://github.com/jarun/nnn/wiki/Advanced-use-cases#desktop-integration)
+6. [cp mv progress](https://github.com/jarun/nnn/wiki/Advanced-use-cases#cp-mv-progress)
+7. [Control active dir](https://github.com/jarun/nnn/wiki/Advanced-use-cases#control-active-dir)
+8. [Termux tips](https://github.com/jarun/nnn/wiki/Advanced-use-cases#termux-tips)
+9. [Pager as opener](https://github.com/jarun/nnn/wiki/Advanced-use-cases#pager-as-opener)
+10. [Working with lftp](https://github.com/jarun/nnn/wiki/Advanced-use-cases#working-with-lftp)
+11. [Power toys](https://github.com/jarun/nnn/wiki/Power-toys)
 
 ##### Troubleshooting
 1. [Wrong file opener](https://github.com/jarun/nnn/wiki/Troubleshooting#wrong-file-opener)
