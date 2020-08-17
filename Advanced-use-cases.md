@@ -4,8 +4,8 @@
 
 To enable file icons follow the steps below:
 
-- [install](https://github.com/sebastiencs/icons-in-terminal#installation) icons-in-terminal
-- compile `nnn` with the make option `O_ICONS=1`
+- [Install](https://github.com/sebastiencs/icons-in-terminal#installation) icons-in-terminal
+- Compile `nnn` with the make option `O_ICONS=1`
 
 ## Custom keybinds
 
