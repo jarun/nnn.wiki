@@ -11,7 +11,7 @@
 9. Create signed tag and push to GitHub
 10. Run `make upload-local` to upload source package signature and static binary
 11. Create a GitHub release and populate the release notes from `CHANGELOG`
-12. Raise PR for Homebrew update
+12. Update package on Homebrew
 
 ## Verify sources
 
