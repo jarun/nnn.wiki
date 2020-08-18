@@ -26,7 +26,7 @@ Primary key fingerprint: BBAD 0B2F 3093 A7C3 377A  8F6B A759 79F3 5C08 0412
 
 ## make options
 
-`nnn` provides several make options to customize the features to include or exclude. This also helps in reducing the binary size further.
+`nnn` provides several make variables to customize the features to include or exclude. This also helps in reducing the binary size further.
 
 #### Compile with PCRE
 
@@ -79,7 +79,7 @@ Warning: Saved sessions may no longer be usable when the number of contexts is s
 
     make O_ICONS=1
 
-More details [here](https://github.com/jarun/nnn/wiki/Advanced-use-cases#file-icons). This option is not compatible with `O_LOC=1`.
+More details [here](https://github.com/jarun/nnn/wiki/Advanced-use-cases#file-icons). This variable is not compatible with `O_LOC=1`.
 
 ## Static compilation
 
