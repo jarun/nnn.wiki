@@ -129,7 +129,7 @@ Install the packages `libncurses-devel` and `libreadline-devel` and compile `nnn
 
 #### Copy to Windows clipboard from Cygwin
 
-Use the program option `-x`.
+Install plugins and use the program option `-x`.
 
 ## Cross-compile for Android
 
