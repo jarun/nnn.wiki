@@ -154,6 +154,7 @@ optional args:
  -F      show fortune
  -g      regex filters [default: string]
  -H      show hidden files
+ -J      no auto-proceed on select
  -K      detect key collision
  -l val  set scroll lines
  -n      type-to-nav mode
