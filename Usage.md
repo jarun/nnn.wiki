@@ -124,7 +124,7 @@ There is no config file. Associated files are at
    | Unknown OR 0B regular/exe | `c4` | Red1 |
 
    - If the terminal supports xterm 256 colors or more, file-specific colors will be rendered.
-   - To force the earlier colorscheme (dirs follow context color) use option `-C`.
+   - To force the earlier colorscheme use option `-C`.
    - If xterm 256 colors aren't supported, earlier colorscheme will be used.
 5. `nnn` v2.9 and below have `NNN_CONTEXT_COLORS`, `NNN_SSHFS_OPTS` and `NNN_RCLONE_OPTS`.
 6. If the FIFO file doesn't exist it will be created, but it will never be removed.
