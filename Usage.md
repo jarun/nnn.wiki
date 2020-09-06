@@ -73,7 +73,7 @@ There is no config file. Associated files are at
 
     ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/
 
-Use plugin [nbak](https://github.com/jarun/nnn/blob/master/plugins/nbak) to backup configuration.
+Use plugin `nbak` to backup configuration.
 
 `nnn` supports a few optional (set if you need) environment variables.
 
