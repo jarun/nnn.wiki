@@ -67,7 +67,7 @@ do
     case "$1" in
         "C-r")
                 name="$(dmenu -p "rename $file to: ")" 2> /dev/null
-                if ! [ -z "$name" ]; then
+                if [ -n "$name" ]; then
                     mv "$file" "$name"
                 fi
                 ;;
