@@ -37,7 +37,7 @@ You can also have an alias:
 alias n2="dvtm n n"
 ```
 
-or a Bash function (with <kbd>^\</kbd> as dvtm modifier) to handle arguments:
+or a Bash function (with <kbd>^\\</kbd> as dvtm modifier) to handle arguments:
 
 ```sh
 n2 ()
