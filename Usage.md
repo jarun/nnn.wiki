@@ -106,7 +106,7 @@ Use plugin `nbak` to backup configuration.
    - 8 colors numbers: 0-black, 1-red, 2-green, 3-yellow, 4-blue (default), 5-magenta, 6-cyan, 7-white.
    - To specify [xterm 256 color numbers](https://jonasjacek.github.io/colors/), prefix with `#` and use the hex values (2 symbols per context).
    - To specify both, export 256 color number followed by 8 color number as fallback, separated by `;`.
-4. Specify file-specific colors with xterm 256 color numbers (2 hex symbols per color).
+4. Specify file-specific colors with decimal xterm 256 color numbers converted to 2 hex symbols per color.
 
    Order is strict, use `00` to omit/use default terminal color. Defaults:
 
