@@ -77,11 +77,17 @@ Unsupported characters in file names will be replaced by `?`. Operations on file
 
 Warning: Saved sessions may no longer be usable when the number of contexts is switched.
 
-#### Compile-in icons
+#### Compile-in icons-in-terminal
 
     make O_ICONS=1
 
-More details [here](https://github.com/jarun/nnn/wiki/Advanced-use-cases#file-icons). This variable is not compatible with `O_LOC=1`.
+More details [here](https://github.com/jarun/nnn/wiki/Advanced-use-cases#file-icons). This variable is not compatible with `O_NERD=1` and `O_LOC=1`.
+
+#### Compile-in icons-nerdfont
+
+    make O_NERD=1
+
+More details [here](https://github.com/jarun/nnn/wiki/Advanced-use-cases#file-icons). This variable is not compatible with `O_ICONS=1` and `O_LOC=1`.
 
 ## Static compilation
 
