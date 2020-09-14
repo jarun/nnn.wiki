@@ -103,8 +103,6 @@ Use plugin `nbak` to backup configuration.
    `bsdtar` can extract, list and `archivemount` can mount ISO 9660 cdrom images (extn: iso).
 3. Understands 8 color, xterm 256 color or both.
 
-![hex-color-codes]()
-
 <p align="center"><img src="https://user-images.githubusercontent.com/1482942/93023823-46a6ba80-f5e1-11ea-9ea3-6a3c757704f4.png" /></p>
 <p align="center"><i>Table of hexadecimal numbers representing numbers, note that the width has to be 2, e.g. "5" becomes "05"</i></p>
 
