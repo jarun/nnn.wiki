@@ -37,43 +37,47 @@ Install the PCRE development library and set the Makefile variable `O_PCRE`.
 On Ubuntu 18.04:
 
     sudo apt install libpcre3-dev
-    make O_PCRE=1 strip
+    make O_PCRE=1
 
 On macOS:
 
     brew install pcre  # if you're using Homebrew
     sudo port install pcre  # if you're using MacPorts
-    make O_PCRE=1 strip
+    make O_PCRE=1
 
 Note: POSIX regex is the default.
 
 #### Compile out readline
 
-    make O_NORL=1 strip
+    make O_NORL=1
 
 #### Compile out mouse support
 
-    make O_NOMOUSE=1 strip
+    make O_NOMOUSE=1
 
 #### Compile out built-in feature-limited batch renamer
 
-    make O_NOBATCH=1 strip
+    make O_NOBATCH=1
 
 Use it if you have plugin `.nmv` (bash script).
 
 #### Compile out FIFO
 
-    make O_NOFIFO=1 strip
+    make O_NOFIFO=1
+
+#### Compile out session support
+
+    make O_NOSSN=1
 
 #### Compile out locale
 
-    make O_NOLOC=1 strip
+    make O_NOLOC=1
 
 Unsupported characters in file names will be replaced by `?`. Operations on files work.
 
 #### Compile-in 8 contexts
 
-    make O_CTX8=1 strip
+    make O_CTX8=1
 
 Warning: Saved sessions may no longer be usable when the number of contexts is switched.
 
