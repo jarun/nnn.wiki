@@ -208,7 +208,7 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
            ^R  Rename/dup              r  Batch rename
             z  Archive                 e  Edit in EDITOR
             *  Toggle exe              >  Export list
-     Space ^J  (Un)select           m ^K  Mark range/clear
+     Space ^J  (Un)select       m ^Space  Mark range/clear
          p ^P  Copy sel here           a  Select all
          v ^V  Move sel here        w ^W  Cp/mv sel as
          x ^X  Delete                  E  Edit sel
