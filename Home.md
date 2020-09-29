@@ -21,7 +21,9 @@ Cycle contexts using <kbd>Tab</kbd> or <kbd>Shift+Tab</kbd>. A new context copie
 
 Use **context-specific colors** (see configuration `NNN_COLORS`) to identify each context easily.
 
-#### Dual pane
+### Dual pane
+
+<p align="center"><img src="https://i.imgur.com/MPWpmos.png" /></p>
 
 The `nnn` way is to work with multiple contexts using <kbd>Tab</kbd> or <kbd>Shift+Tab</kbd>.
 
