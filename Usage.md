@@ -215,7 +215,7 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
  MISC
         Alt ;  Select plugin           =  Launch app
          ! ^]  Shell                   ]  Cmd prompt
-            c  Connect remote          u  Unmount
+            c  Connect remote          u  Unmount remote/archive
          t ^T  Sort toggles            s  Manage session
             T  Set time type           0  Lock
 ```
