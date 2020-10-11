@@ -21,7 +21,7 @@ _**TL;DR:** Can't install packages? Get the statically linked binary from the [l
 
 #### From a package manager
 
-<details><summary>Packaging status (_expand_)
+<details><summary>Packaging status <i>(expand)</i>
 <sub>
       <a href="https://repology.org/metapackage/nnn/versions">
         <img src="https://repology.org/badge/tiny-repos/nnn.svg" alt="Packaging status">
