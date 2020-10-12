@@ -8,7 +8,7 @@
 7. [Prompts](https://github.com/jarun/nnn/wiki#prompts)
 8. [Design](https://github.com/jarun/nnn/wiki#design)
 
-##### Usage
+##### Get, Set, Go!
 1. [Dependencies](https://github.com/jarun/nnn/wiki/Usage#dependencies)
 2. [Installation](https://github.com/jarun/nnn/wiki/Usage#installation)
 3. [Configuration](https://github.com/jarun/nnn/wiki/Usage#configuration)
