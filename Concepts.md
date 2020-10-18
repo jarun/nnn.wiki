@@ -1,14 +1,6 @@
 <p align="center"><a href="https://asciinema.org/a/329162?loop=1&autoplay=1&size=medium"><img src="https://asciinema.org/a/329162.svg" alt="Asciicast" width="734"/></a></p>
 <p align="center"><i>Project dir in preview</i></p>
 
-<img align="right" src="https://github.com/jarun/nnn/blob/master/misc/logo/logo-128x128.png">
-
-Welcome to the `nnn` Wiki! It's editable. Feel free to add to the knowledge base.
-
-`nnn` (or _n³_) is a recursive acronym from _Nnn's Not Noice!_
-
-Looking for a list of features or quickstart guide? Visit the [project home](https://github.com/jarun/nnn).
-
 ## Contexts
 
 Open multiple locations with 4 contexts. The status is shown in the top left corner:
