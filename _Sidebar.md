@@ -1,4 +1,4 @@
-##### [Home](https://github.com/jarun/nnn/wiki)
+##### [Wiki Home](https://github.com/jarun/nnn/wiki)
 
 ##### Concepts
 1. [Contexts](https://github.com/jarun/nnn/wiki/concepts#contexts)
