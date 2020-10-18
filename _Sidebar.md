@@ -1,15 +1,5 @@
 ##### [Wiki Home](https://github.com/jarun/nnn/wiki)
 
-##### Concepts
-1. [Contexts](https://github.com/jarun/nnn/wiki/concepts#contexts)
-2. [Sessions](https://github.com/jarun/nnn/wiki/concepts#sessions)
-3. [Filters](https://github.com/jarun/nnn/wiki/concepts#filters)
-4. [Type-to-nav](https://github.com/jarun/nnn/wiki/concepts#type-to-nav)
-5. [Selection](https://github.com/jarun/nnn/wiki/concepts#selection)
-6. [Find and list](https://github.com/jarun/nnn/wiki/concepts#find-and-list)
-7. [Prompts](https://github.com/jarun/nnn/wiki/concepts#prompts)
-8. [Design](https://github.com/jarun/nnn/wiki/concepts#design)
-
 ##### Get, Set, Go!
 1. [Dependencies](https://github.com/jarun/nnn/wiki/Usage#dependencies)
 2. [Installation](https://github.com/jarun/nnn/wiki/Usage#installation)
@@ -19,6 +9,16 @@
 6. [Symbols](https://github.com/jarun/nnn/wiki/Usage#symbols)
 7. [File size](https://github.com/jarun/nnn/wiki/Usage#file-size)
 8. [Help](https://github.com/jarun/nnn/wiki/Usage#help)
+
+##### Concepts
+1. [Contexts](https://github.com/jarun/nnn/wiki/concepts#contexts)
+2. [Sessions](https://github.com/jarun/nnn/wiki/concepts#sessions)
+3. [Filters](https://github.com/jarun/nnn/wiki/concepts#filters)
+4. [Type-to-nav](https://github.com/jarun/nnn/wiki/concepts#type-to-nav)
+5. [Selection](https://github.com/jarun/nnn/wiki/concepts#selection)
+6. [Find and list](https://github.com/jarun/nnn/wiki/concepts#find-and-list)
+7. [Prompts](https://github.com/jarun/nnn/wiki/concepts#prompts)
+8. [Design](https://github.com/jarun/nnn/wiki/concepts#design)
 
 ##### How to
 1. [Add bookmarks](https://github.com/jarun/nnn/wiki/Basic-use-cases#add-bookmarks)
