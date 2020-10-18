@@ -1,3 +1,5 @@
+##### [Home](https://github.com/jarun/nnn/wiki)
+
 ##### Concepts
 1. [Contexts](https://github.com/jarun/nnn/wiki/concepts#contexts)
 2. [Sessions](https://github.com/jarun/nnn/wiki/concepts#sessions)
