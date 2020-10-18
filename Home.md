@@ -9,14 +9,14 @@ Looking for a list of features or quickstart guide? Visit the [project home](htt
 ### Index
 
 ##### Concepts
-1. [Contexts](https://github.com/jarun/nnn/wiki#contexts)
-2. [Sessions](https://github.com/jarun/nnn/wiki#sessions)
-3. [Filters](https://github.com/jarun/nnn/wiki#filters)
-4. [Type-to-nav](https://github.com/jarun/nnn/wiki#type-to-nav)
-5. [Selection](https://github.com/jarun/nnn/wiki#selection)
-6. [Find and list](https://github.com/jarun/nnn/wiki#find-and-list)
-7. [Prompts](https://github.com/jarun/nnn/wiki#prompts)
-8. [Design](https://github.com/jarun/nnn/wiki#design)
+1. [Contexts](https://github.com/jarun/nnn/wiki/concepts#contexts)
+2. [Sessions](https://github.com/jarun/nnn/wiki/concepts#sessions)
+3. [Filters](https://github.com/jarun/nnn/wiki/concepts#filters)
+4. [Type-to-nav](https://github.com/jarun/nnn/wiki/concepts#type-to-nav)
+5. [Selection](https://github.com/jarun/nnn/wiki/concepts#selection)
+6. [Find and list](https://github.com/jarun/nnn/wiki/concepts#find-and-list)
+7. [Prompts](https://github.com/jarun/nnn/wiki/concepts#prompts)
+8. [Design](https://github.com/jarun/nnn/wiki/concepts#design)
 
 ##### Get, Set, Go!
 1. [Dependencies](https://github.com/jarun/nnn/wiki/Usage#dependencies)
