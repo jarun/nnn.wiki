@@ -6,7 +6,7 @@ Welcome to the `nnn` Wiki! It's editable. Feel free to add to the knowledge base
 
 Looking for a list of features or quickstart guide? Visit the [project home](https://github.com/jarun/nnn).
 
-## Index
+# Table of Contents
 
 - Concepts
   - [Contexts](https://github.com/jarun/nnn/wiki/concepts#contexts)
