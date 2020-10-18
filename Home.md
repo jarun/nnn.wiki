@@ -8,7 +8,7 @@ Looking for a list of features or quickstart guide? Visit the [project home](htt
 
 # Table of Contents
 
-- **Concepts**
+- [**Concepts**](https://github.com/jarun/nnn/wiki/concepts)
   - [Contexts](https://github.com/jarun/nnn/wiki/concepts#contexts)
   - [Sessions](https://github.com/jarun/nnn/wiki/concepts#sessions)
   - [Filters](https://github.com/jarun/nnn/wiki/concepts#filters)
