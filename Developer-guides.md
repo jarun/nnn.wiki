@@ -12,7 +12,7 @@
 10. Run `make upload-local` to upload source package signature and static binary
 11. Create a GitHub release and populate the release notes from `CHANGELOG`
 12. Update package on Homebrew
-13. Reset `B_APPV_DEVELOPMENT` to `B_APPV_FINAL` in `/misc/haiku/nnn.rdef`
+13. Revert the 'variety' back to `B_APPV_DEVELOPMENT` in `/misc/haiku/nnn.rdef`
 
 ## Verify sources
 
