@@ -69,6 +69,12 @@ Use it if you have plugin `.nmv` (bash script).
 
     make O_NOSSN=1
 
+### Compile out user, group details in status bar
+
+    make O_NOUG=1
+
+Storing and decoding user and group info adds significantly to resident memory usage.
+
 #### Compile out locale
 
     make O_NOLOC=1
