@@ -2,7 +2,7 @@
 
 Welcome to the `nnn` Wiki! It's editable. Feel free to add to the knowledge base.
 
-`nnn` (or _n³_) is a recursive acronym from _Nnn's Not Noice!_
+`nnn` (or _n³_) is a recursive acronym for _Nnn's Not Noice!_ v1.0 was released on 13 Apr 2017.
 
 Looking for a list of features or quickstart guide? Visit the [project home](https://github.com/jarun/nnn).
 
