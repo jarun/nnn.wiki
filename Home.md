@@ -72,6 +72,7 @@ Looking for a list of features or quickstart guide? Visit the [project home](htt
   - [Verify sources](https://github.com/jarun/nnn/wiki/Developer-guides#verify-sources)
   - [make options](https://github.com/jarun/nnn/wiki/Developer-guides#make-options)
   - [Static compilation](https://github.com/jarun/nnn/wiki/Developer-guides#static-compilation)
+  - [Optimization tips](https://github.com/jarun/nnn/wiki/Developer-guides#optimization-tips)
   - [Compile for Pi](https://github.com/jarun/nnn/wiki/Developer-guides#compile-for-pi)
   - [Compile on Cygwin](https://github.com/jarun/nnn/wiki/Developer-guides#compile-on-cygwin)
   - [Cross-compile for Android](https://github.com/jarun/nnn/wiki/Developer-guides#cross-compile-for-android)
