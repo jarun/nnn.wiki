@@ -36,6 +36,7 @@ Unlisted packagers:
 <p>
 <br>
 ● CentOS (<code>yum --enablerepo=epel install nnn</code>)<br>
+● iSH (<code>apk add nnn</code>)<br>
 ● <a href="https://notabug.org/milislinux/milis/src/master/talimatname/genel/n/nnn/talimat">Milis Linux</a> (<code>mps kur nnn</code>)<br>
 ● <a href="https://www.nutyx.org/en/?type=pkg&branch=rolling&arch=x86_64&searchpkg=nnn">NuTyX</a> (<code>cards install nnn</code>)<br>
 ● <a href="https://openrepos.net/content/kabouik/nnn">Sailfish OS</a> (<code>devel-su zypper install nnn</code>)<br>
