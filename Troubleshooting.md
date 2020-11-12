@@ -37,11 +37,13 @@ If that's the case, clear (`undef`) the setting. E.g.:
 
 You can do this when starting `nnn`. See the [quitcd scripts](https://github.com/jarun/nnn/tree/master/misc/quitcd).
 
-## List input stream with persistent session
+## Listing issues
+
+### List input stream with persistent session
 
 Listing input stream conflicts with persistent sessions. With persistent session enabled, find and list at runtime.
 
-## Can't list within list
+### Can't list within list
 
 List view is a temporary view of symlinks. To avoid remembering the temporary paths to all listed views the current path is removed when the next list is loaded. This is also inline with the fact that `find` doesn't look within symlinks to directories. If you need to search the entries within a loaded list, visit the original directory and run the refined search.
 
