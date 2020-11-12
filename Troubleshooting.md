@@ -37,7 +37,7 @@ If that's the case, clear (`undef`) the setting. E.g.:
 
 You can do this when starting `nnn`. See the [quitcd scripts](https://github.com/jarun/nnn/tree/master/misc/quitcd).
 
-## Listing issues
+## Find & list issues
 
 ### List input stream with persistent session
 
