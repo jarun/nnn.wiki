@@ -225,7 +225,7 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
 
 Notes:
 
-1. <kbd>Q</kbd> quits the program with status `EXIT_FAILURE`.
+1. <kbd>Q</kbd> quits with `EXIT_FAILURE` if no selection, else prints the selection to stdout and quits with `EXIT_SUCCESS`.
 2. Help & settings, file details and archive listing are shown in the `$PAGER`.
 3. To change shortcuts modify key bindings in `nnn.h` and compile. Option `-K` detects collisions.
 
