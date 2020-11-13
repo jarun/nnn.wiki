@@ -49,7 +49,7 @@ Sessions can be loaded dynamically at runtime or with a [program option](https:/
 **Notes:**
 
 1. When a session is loaded dynamically, the last working session is saved automatically to a dedicated -- "last session" -- session file. The "last session" is also used in persistent session mode.
-2. Listing input stream is given a higher priority to persistent sessions. Use session option _restore_ to restore the persistent session at runtime.
+2. Listing input stream has a higher priority to session options (`-s`/`-S`). Sessions can be loaded explicitly at runtime. Session option _restore_ would restore the persistent session at runtime.
 
 ## Filters
 
@@ -214,6 +214,8 @@ list ()
 A temporary directory will be created containing symlinks to the given paths. Any action performed on these symlinks will be performed _only_ on their targets, after which they might become invalid.
 
 <kbd>Right</kbd> or <kbd>l</kbd> on a symlink inside the listing dir takes to the target file. Press <kbd>-</kbd> to return to the listing dir. Press <kbd>Enter</kbd> to open the symlink.
+
+Listing input stream can be scripted. It can be extended to pick (option `-p`) selected entries from the listed results.
 
 ## Prompts
 
