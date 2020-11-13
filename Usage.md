@@ -200,6 +200,7 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
           Esc  Send to FIFO           ^L  Redraw
             ?  Help, conf             ^G  QuitCD
             q  Quit context      ^Q 2Esc  Quit
+            Q  Pick sel/err & quit
  FILTER & PROMPT
             /  Filter            Alt+Esc  Clear filter & redraw
           Esc  Exit prompt            ^L  Clear prompt/last filter
