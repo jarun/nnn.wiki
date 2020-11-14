@@ -198,9 +198,9 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
          b ^/  Bookmark key            ,  Mark CWD
           1-4  Context 1-4       (Sh)Tab  Cycle context
           Esc  Send to FIFO           ^L  Redraw
-            ?  Help, conf             ^G  QuitCD
-            q  Quit context      ^Q 2Esc  Quit
-            Q  Pick sel/err & quit
+            Q  Pick/err, quit         ^G  QuitCD
+            q  Quit context      2Esc ^Q  Quit
+            ?  Help, conf
  FILTER & PROMPT
             /  Filter            Alt+Esc  Clear filter & redraw
           Esc  Exit prompt            ^L  Clear prompt/last filter
@@ -209,7 +209,7 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
          o ^O  Open with...            n  Create new/link
          f ^F  File details            d  Detail mode toggle
            ^R  Rename/dup              r  Batch rename
-            z  Archive                 e  Edit in EDITOR
+            z  Archive                 e  Edit file
             *  Toggle exe              >  Export list
      Space ^J  (Un)select       m ^Space  Mark range/clear sel
          p ^P  Copy sel here           a  Select all
