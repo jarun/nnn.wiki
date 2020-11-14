@@ -288,7 +288,7 @@ stty lnext undef
 
 </td></tr> </table>
 
-**Note:** All links (hard/sym) are dimmed.
+Note: All links (hard/sym) are dimmed.
 
 #### Status bar symbols
 
