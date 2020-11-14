@@ -35,7 +35,7 @@ There are 2 previewer plugins for `nnn`, using various mechanisms to display the
 
 To run a previewer (or any plugin in general) when you start `nnn`, use the option `-P`
 
-**Notes:**
+Notes:
 
 1. `nnn` does not watch the hovered file and update the path if it's modified while under preview. Press <kbd>Esc</kbd> or click on the entry to update the preview without changing the hovered entry.
 2. To close the `preview-tui` and `preview-kitty` preview windows, press <kbd>^C</kbd> on the preview window. Run the plugin again if you want to preview.
