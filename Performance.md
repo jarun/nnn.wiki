@@ -68,7 +68,7 @@ $ time ls -l /usr/bin
 784inputs+0outputs (0major+303minor)pagefaults 0swaps
 ```
 
-`nnn` roughly makes one-third the system calls made by `ls`.
+`nnn` roughly makes one-third the system calls made by `ls` (all readings taken at cold boot).
 
 ```
 $ time strace -c nnn -d /usr/bin | wc -l
@@ -143,8 +143,6 @@ $ time strace -c ls -l /usr/bin | wc -l
 3752inputs+0outputs (7major+526minor)pagefaults 0swaps
 1989
 ```
-
-**Note:** Each reading is taken at cold boot.
 
 ## C vs. other languages
 
