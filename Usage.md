@@ -290,7 +290,7 @@ stty lnext undef
 
 Note:
 
-1. All links (hard/sym) are dimmed.
+- All links (hard/sym) are dimmed.
 
 #### Status bar symbols
 
