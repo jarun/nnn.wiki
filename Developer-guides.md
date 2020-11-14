@@ -32,7 +32,7 @@ Primary key fingerprint: BBAD 0B2F 3093 A7C3 377A  8F6B A759 79F3 5C08 0412
 
 #### Compile with PCRE
 
-Install the PCRE development library and set the Makefile variable `O_PCRE`.
+POSIX regex is the default. To enable PCRE, install the PCRE development library and set `O_PCRE`.
 
 On Ubuntu 18.04:
 
@@ -44,8 +44,6 @@ On macOS:
     brew install pcre  # if you're using Homebrew
     sudo port install pcre  # if you're using MacPorts
     make O_PCRE=1
-
-Note: POSIX regex is the default.
 
 #### Compile out readline
 
