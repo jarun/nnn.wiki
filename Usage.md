@@ -212,9 +212,10 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
             z  Archive                 e  Edit file
             *  Toggle exe              >  Export list
      Space ^J  (Un)select       m ^Space  Mark range/clear sel
-         p ^P  Copy sel here           a  Select all
-         v ^V  Move sel here        w ^W  Cp/mv sel as
-         x ^X  Delete                  E  Edit sel
+            a  Select all              A  Invert sel
+         p ^P  Copy sel here        w ^W  Cp/mv sel as
+         v ^V  Move sel here           E  Edit sel
+         x ^X  Delete
  MISC
         Alt ;  Select plugin           =  Launch app
          ! ^]  Shell                   ]  Cmd prompt
