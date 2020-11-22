@@ -19,6 +19,7 @@ Looking for a list of features or quickstart guide? Visit the [project home](htt
   - [Help](https://github.com/jarun/nnn/wiki/Usage#help)
 - [**Concepts**](https://github.com/jarun/nnn/wiki/concepts)
   - [Contexts](https://github.com/jarun/nnn/wiki/concepts#contexts)
+    - [Dual pane](https://github.com/jarun/nnn/wiki/Concepts#dual-pane)
   - [Sessions](https://github.com/jarun/nnn/wiki/concepts#sessions)
   - [Filters](https://github.com/jarun/nnn/wiki/concepts#filters)
   - [Type-to-nav](https://github.com/jarun/nnn/wiki/concepts#type-to-nav)
