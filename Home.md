@@ -1,4 +1,4 @@
-<img align="right" src="https://github.com/jarun/nnn/blob/master/misc/logo/logo-128x128.png">
+<img align="left" src="https://github.com/jarun/nnn/blob/master/misc/logo/logo-128x128.png">
 
 Welcome to the `nnn` Wiki! It's editable. Feel free to add to the knowledge base.
 
