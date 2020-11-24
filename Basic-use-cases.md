@@ -150,7 +150,7 @@ This together with [cd on quit](#configure-cd-on-quit) becomes a powerful combin
 
 ## Launch applications
 
-GUI applications can be launched using a drop-down menu using plugin `launch`. `nnn` picks it up from the plugin location. If `launch` is not found, `nnn` shows a regular prompt for the application executable name.
+GUI applications can be launched using a drop-down menu using plugin [`launch`](https://github.com/jarun/nnn/blob/master/plugins/launch). `nnn` picks it up from the plugin location. If `launch` is not found, `nnn` shows a regular prompt for the application executable name.
 
 To configure `launch` as an independent app launcher add a keybind to open launch in a terminal e.g.,
 
