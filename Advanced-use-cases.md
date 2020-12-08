@@ -23,7 +23,7 @@ s
 
 Note:
 
-- Arch Linux users can check out the packages [nnn-icons](https://aur.archlinux.org/packages/nnn-icons/) and [nnn-nerd](https://aur.archlinux.org/packages/nnn-nerd/).
+- Arch Linux users can check out the AUR packages [nnn-icons](https://aur.archlinux.org/packages/nnn-icons/) and [nnn-nerd](https://aur.archlinux.org/packages/nnn-nerd/).
 
 ### Move the newly compiled nnn to where your programs normally go
 
