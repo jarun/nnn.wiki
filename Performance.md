@@ -58,8 +58,8 @@ $ make O_NORL=1 O_NOMOUSE=1 O_NOLOC=1 O_NOBATCH=1 O_NOSSN=1 O_NOFIFO=1 O_QSORT=1
 $ upx nnn-static
 $ top
 <b> BINSZ</b>    VIRT  <b>  RES</b>    SHR S  %MEM   COMMAND
-<b>  579K</b>    3136  <b> 3056</b>      4 S   0.0   nnn-static -cdDEnQrux -t d ~/images // 11K files
-<b>  579K</b>    2428  <b> 2240</b>      4 S   0.0   nnn-static -cdDEnQrux -t d /usr/bin // 1.5K files
+<b>  582K</b>    3136  <b> 3056</b>      4 S   0.0   nnn-static -cdDEnQrux -t d ~/images // 11K files
+<b>  582K</b>    2428  <b> 2240</b>      4 S   0.0   nnn-static -cdDEnQrux -t d /usr/bin // 1.5K files
 </pre>
 
 ## nnn vs. ls
