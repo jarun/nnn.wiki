@@ -131,11 +131,11 @@ $ ls -l nnn-static
   31953 user      20   0    2428   2244      4 S   0.0   0.0   0:00.02 ./nnn-static -cdDEnQrux /usr/bin
 ```
 
-## Compile for Pi
+## Compile for Raspberry Pi
 
 The `nnn` version available as a stable Raspbian package is very out of date (v2.2), which means that the only way to get a recent version of `nnn` is to compile from source.
 
-As an example, to compile `nnn` v3.1 for a Raspberry Pi running Raspbian Buster, get `nnn-v3.1.tar.gz` from the [release assets](https://github.com/jarun/nnn/releases/tag/v3.1), put the tarball file on the Pi, and then do the following:
+As an example, to compile `nnn` v3.5 for a Raspberry Pi running Raspbian Buster, get `nnn-v3.5.tar.gz` from the [release assets](https://github.com/jarun/nnn/releases/tag/v3.5), put the tarball file on the Pi, and then do the following:
 
 #### Install the required dependencies
 
@@ -143,8 +143,8 @@ As an example, to compile `nnn` v3.1 for a Raspberry Pi running Raspbian Buster,
 
 #### Extract the tarball ready for compilation
 
-    tar -zxvf nnn-v3.1.tar.gz
-    cd nnn-3.1
+    tar -zxvf nnn-v3.5.tar.gz
+    cd nnn-3.5
 
 #### Compile and install to default directory (/usr/local/bin)
 
