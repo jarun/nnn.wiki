@@ -131,7 +131,7 @@ $ ls -l nnn-static
   31953 user      20   0    2428   2244      4 S   0.0   0.0   0:00.02 ./nnn-static -cdDEnQrux /usr/bin
 ```
 
-## Compile for Raspberry Pi
+## Compile for Pi
 
 The `nnn` version available as a stable Raspbian package is very out of date (v2.2), which means that the only way to get a recent version of `nnn` is to compile from source.
 
