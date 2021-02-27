@@ -60,7 +60,7 @@ bash -i
 
 You can also use the _run cmd as plugin_ method:
 
-`s:-bash -i*`
+`s:_bash -i*`
 
 ## Hot-plugged drives
 
