@@ -31,6 +31,37 @@ Note:
 
 - The extra key <kbd>^G</kbd> to _cd on quit_ is to avoid writing to a file every time `nnn` quits. This also gives the user the flexibility to choose which directory (s)he wants to land into after starting `nnn` rather than having it decided beforehand.
 
+## Sync subshell $PWD
+
+To configure `nnn` to cd to the `$PWD` of the exited `bash` subshell, add the following in `.bashrc`:
+
+```bash
+nnn_cd()                                                                                                   
+{
+    if ! [ -z "$NNN_PIPE" ]; then
+        printf "%s\0" "0c${PWD}" > "${NNN_PIPE}" !&
+    fi  
+}
+
+trap nnn_cd EXIT
+```
+
+Add a plugin with the following contents:
+
+```sh
+#!/usr/bin/env sh
+
+# Description: Start an interactive bash shell.
+
+export nnn="$1"
+
+bash -i
+```
+
+You can also use the _run cmd as plugin_ method:
+
+`s:-bash -i*`
+
 ## Hot-plugged drives
 
 Mount status external storage devices can be toggled in a REPL using the plugin [`nmount`](https://github.com/jarun/nnn/blob/master/plugins/nmount).
