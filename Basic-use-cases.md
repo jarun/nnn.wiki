@@ -49,7 +49,7 @@ trap nnn_cd EXIT
 Add a plugin with the following contents:
 
 ```sh
-#!/usr/bin/env sh
+#!/usr/bin/env bash
 
 # Description: Start an interactive bash shell.
 
