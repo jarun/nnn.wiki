@@ -31,7 +31,7 @@ Note:
 
 - The extra key <kbd>^G</kbd> to _cd on quit_ is to avoid writing to a file every time `nnn` quits. This also gives the user the flexibility to choose which directory (s)he wants to land into after starting `nnn` rather than having it decided beforehand.
 
-## Sync subshell $PWD
+## Sync subshell `$PWD`
 
 To configure `nnn` to cd to the `$PWD` of the exited `bash` subshell, add the following in `.bashrc`:
 
