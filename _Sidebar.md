@@ -24,7 +24,7 @@
 ##### How to
 1. [Add bookmarks](https://github.com/jarun/nnn/wiki/Basic-use-cases#add-bookmarks)
 2. [Configure cd on quit](https://github.com/jarun/nnn/wiki/Basic-use-cases#configure-cd-on-quit)
-3. [Sync subshell $PWD](https://github.com/jarun/nnn/wiki/Basic-use-cases#sync-subshell-pwd)
+3. [Sync subshell `$PWD`](https://github.com/jarun/nnn/wiki/Basic-use-cases#sync-subshell-pwd)
 4. [Hot-plugged drives](https://github.com/jarun/nnn/wiki/Basic-use-cases#hot-plugged-drives)
 5. [Image, video, pdf](https://github.com/jarun/nnn/wiki/Basic-use-cases#image-video-pdf)
 6. [Detached text](https://github.com/jarun/nnn/wiki/Basic-use-cases#detached-text)
