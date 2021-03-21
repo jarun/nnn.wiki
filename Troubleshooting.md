@@ -31,7 +31,8 @@ To start `nnn` within tmux use a shell function:
 ```bash
 n ()
 {
-    tmux new-session nnn -acdDEnQrux $@
+    # use option -a for previews
+    tmux new-session nnn -a $@
 }
 ```
 
