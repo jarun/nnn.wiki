@@ -310,6 +310,8 @@ Note:
 | `R` | reverse sorted |
 | `du` | disk usage |
 | `au` | apparent disk usage |
+| `->` | symbolic link target |
+| `n-n` | num hard links - inode number |
 
 ## File size
 
