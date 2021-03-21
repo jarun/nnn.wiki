@@ -22,9 +22,18 @@ By default tmux advertises 8-color support. To show icons in tmux add the follow
 
     set -g default-terminal "screen-256color"
 
-If the <kbd>Ecs</kbd> key isn't working as expected, add the following in `.tmux.conf`:
+If the <kbd>Esc</kbd> key isn't working as expected, add the following in `.tmux.conf`:
 
     set -g escape-time 0
+
+To start `nnn` within tmux use a shell function:
+
+```bash
+n ()
+{
+    tmux new-session nnn -acdDEnQrux $@
+}
+```
 
 ## Broken control key
 
