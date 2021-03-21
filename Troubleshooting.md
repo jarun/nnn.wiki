@@ -22,6 +22,10 @@ By default tmux advertises 8-color support. To show icons in tmux add the follow
 
     set -g default-terminal "screen-256color"
 
+If the <kbd>Ecs</kbd> key isn't working as expected, add the following in `.tmux.conf`:
+
+    set -g escape-time 0
+
 ## Broken control key
 
 If a Ctrl-key combination is not working, check if it's masked due to terminal line settings:
