@@ -58,7 +58,7 @@
 2. [Tmux configuration](https://github.com/jarun/nnn/wiki/Troubleshooting#tmux-configuration)
 3. [Broken control key](https://github.com/jarun/nnn/wiki/Troubleshooting#broken-control-key)
 4. [Help not showing](https://github.com/jarun/nnn/wiki/Troubleshooting#help-not-showing)
-5. [In-built batch rename limits](https://github.com/jarun/nnn/wiki/Troubleshooting#in-built-batch-rename-limits)
+5. [Default batch rename limits](https://github.com/jarun/nnn/wiki/Troubleshooting#default-batch-rename-limits)
 6. [Can't list within list](https://github.com/jarun/nnn/wiki/Troubleshooting#cant-list-within-list)
 7. [BSD terminal issue](https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue)
 8. [Amethyst WM](https://github.com/jarun/nnn/wiki/Troubleshooting#amethyst-wm)
