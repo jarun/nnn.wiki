@@ -52,7 +52,7 @@ If your PAGER is `less`, remove the option `-F` (automatically exit if the entir
 Note that the `less` command takes its default parameters from the `$LESS` environment variable, so you may need to remove `-F` from your shell
 initialization.
 
-## In-built batch rename limits
+## Default batch rename limits
 
 **TL;DR:** If you need a full-featured batch-renamer, install plugins. `nnn` auto-detects and invokes the internal plugin `.nmv` (a bash script) which is feature-complete.
 
