@@ -59,9 +59,10 @@
 3. [Broken control key](https://github.com/jarun/nnn/wiki/Troubleshooting#broken-control-key)
 4. [Help not showing](https://github.com/jarun/nnn/wiki/Troubleshooting#help-not-showing)
 5. [Default batch rename limits](https://github.com/jarun/nnn/wiki/Troubleshooting#default-batch-rename-limits)
-6. [Can't list within list](https://github.com/jarun/nnn/wiki/Troubleshooting#cant-list-within-list)
-7. [BSD terminal issue](https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue)
-8. [Amethyst WM](https://github.com/jarun/nnn/wiki/Troubleshooting#amethyst-wm)
+6. [Misaligned size column](https://github.com/jarun/nnn/wiki/Troubleshooting#misaligned-size-column)
+7. [Can't list within list](https://github.com/jarun/nnn/wiki/Troubleshooting#cant-list-within-list)
+8. [BSD terminal issue](https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue)
+9. [Amethyst WM](https://github.com/jarun/nnn/wiki/Troubleshooting#amethyst-wm)
 
 ##### Stats, info
 1. [Performance](https://github.com/jarun/nnn/wiki/Performance)
