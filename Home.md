@@ -63,6 +63,7 @@ Looking for a list of features or quickstart guide? Visit the [project home](htt
   - [Broken control key](https://github.com/jarun/nnn/wiki/Troubleshooting#broken-control-key)
   - [Help not showing](https://github.com/jarun/nnn/wiki/Troubleshooting#help-not-showing)
   - [Default batch rename limits](https://github.com/jarun/nnn/wiki/Troubleshooting#default-batch-rename-limits)
+  - [Misaligned size column](https://github.com/jarun/nnn/wiki/Troubleshooting#misaligned-size-column)
   - [Can't list within list](https://github.com/jarun/nnn/wiki/Troubleshooting#cant-list-within-list)
   - [BSD terminal issue](https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue)
   - [Amethyst WM](https://github.com/jarun/nnn/wiki/Troubleshooting#amethyst-wm)
