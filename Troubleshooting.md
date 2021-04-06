@@ -60,7 +60,9 @@ The in-built batch-renamer implemented in `nnn` is a very simplified one. It's s
 
 ## Misaligned size column
 
-We have seen this issue in WSL where sometimes repeated space characters are not printed. To fix this:
+We have seen this issue with WSL and Putty where sometimes repeated space characters are not printed correctly.
+
+To fix this:
 
     export TERM=rxvt-unicode
 
