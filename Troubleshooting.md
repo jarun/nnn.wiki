@@ -65,6 +65,8 @@ We have seen this issue with WSL and Putty where sometimes repeated space charac
 To fix this:
 
     export TERM=rxvt-unicode
+    // OR
+    export TERM=rxvt-unicode-256color
 
 Detailed [explanation](https://stackoverflow.com/questions/46507473/ncurses-in-urxvt-does-not-print-repeating-characters).
 
