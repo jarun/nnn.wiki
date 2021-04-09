@@ -84,7 +84,7 @@ Unsupported characters in file names will be replaced by `?`. Operations on file
 
     make O_CKBOARD=1
 
-Use checker board (stipple) instead of `>` as indicator in detail mode.
+Use checker board (stipple `▒`) instead of `>` as indicator in detail mode.
 
 #### Compile-in 8 contexts
 
