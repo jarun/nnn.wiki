@@ -179,7 +179,7 @@ optional args:
  -U      show user and group
  -V      show version
  -w      place HW cursor on hovered
- -x      notis, sel to system clipboard
+ -x      notis, sel to clipboard, xterm title
  -h      show help
 ```
 
