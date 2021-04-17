@@ -92,7 +92,7 @@ More details [here](https://github.com/jarun/nnn/wiki/Advanced-use-cases#file-ic
 
 Unsupported characters in file names will be replaced by `?`. Operations on files work.
 
-#### Compile-out X11 integration
+#### Compile out X11 integration
 
     make O_NOX11=1
 
