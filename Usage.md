@@ -152,7 +152,7 @@ optional args:
  -A      no dir auto-select
  -b key  open bookmark key (trumps -s/S)
  -c      cli-only NNN_OPENER (trumps -e)
- -C      earlier colorscheme
+ -C      8-color scheme
  -d      detail mode
  -D      dirs in context color
  -e      text in $VISUAL/$EDITOR/vi
