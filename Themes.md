@@ -1,5 +1,5 @@
 # Nord
-Based on [nord-dircolors](https://github.com/arcticicestudio/nord-dircolors)
+Tested with [nord-dircolors](https://github.com/arcticicestudio/nord-dircolors) and [nord-kitty](https://github.com/connorholyday/nord-kitty)
 
 ```
 BLK="0B"
