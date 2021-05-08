@@ -17,6 +17,7 @@ Looking for a list of features or quickstart guide? Visit the [project home](htt
   - [Symbols](https://github.com/jarun/nnn/wiki/Usage#symbols)
   - [File size](https://github.com/jarun/nnn/wiki/Usage#file-size)
   - [Help](https://github.com/jarun/nnn/wiki/Usage#help)
+  - [Themes](https://github.com/jarun/nnn/wiki/Themes)
 - [**Concepts**](https://github.com/jarun/nnn/wiki/concepts)
   - [Contexts](https://github.com/jarun/nnn/wiki/concepts#contexts)
     - [Dual pane](https://github.com/jarun/nnn/wiki/Concepts#dual-pane)
