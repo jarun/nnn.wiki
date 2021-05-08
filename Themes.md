@@ -16,9 +16,11 @@ SOCK="0B"
 OTHER="06"
 export NNN_FCOLORS="$BLK$CHR$DIR$EXEC$FILE$MULTIHARDLINK$LINK$MISSING$ORPHAN$FIFO$SOCK$OTHER"
 ```
+
 # OneDark
 Tested with [One Dark dircolors](https://github.com/r3tex/one-dark) and [One for GNOME Terminal](https://github.com/denysdovhan/one-gnome-terminal)
-```
+
+```sh
 BLK="04"
 CHR="04"
 DIR="04"
