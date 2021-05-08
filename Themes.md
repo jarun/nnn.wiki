@@ -1,7 +1,7 @@
 # Nord
 Tested with [nord-dircolors](https://github.com/arcticicestudio/nord-dircolors) and [nord-kitty](https://github.com/connorholyday/nord-kitty)
 
-```
+```sh
 BLK="0B"
 CHR="0B"
 DIR="04"
