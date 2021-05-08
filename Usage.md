@@ -108,9 +108,9 @@ Use plugin `nbak` to backup configuration.
 <p align="center"><i>Hexadecimal numbers representing xterm 256 colors, note that the width has to be 2, e.g. "5" becomes "05"</i></p>
 
    - 8 colors numbers: 0-black, 1-red, 2-green, 3-yellow, 4-blue (default), 5-magenta, 6-cyan, 7-white.
-   - To specify xterm 256 color hexadecimal numbers in `NNN_COLORS`, prefix with `#` (2 symbols per context).
-   - To specify both, export 256 color number followed by 8 color number as fallback, separated by `;`.
-4. Specify file-specific colors with decimal xterm 256 color numbers converted to 2 hex symbols per color.
+   - To specify xterm 256 color hex numbers, prefix with `#` (2 symbols per context).
+   - To specify both, export 256 color hex numbers followed by 8 color number as fallback, separated by `;`.
+4. Specify file-specific colors in xterm 256 color hex numbers (2 hex symbols per color).
 
    Order is strict, use `00` to omit/use default terminal color. Defaults:
 
@@ -132,6 +132,7 @@ Use plugin `nbak` to backup configuration.
    - If the terminal supports xterm 256 colors or more, file-specific colors will be rendered.
    - To force the 8-color scheme use option `-C`.
    - If xterm 256 colors aren't supported, 8-color scheme will be used.
+   - More [Themes](https://github.com/jarun/nnn/wiki/Themes).
 5. `nnn` v2.9 and below have `NNN_CONTEXT_COLORS`, `NNN_SSHFS_OPTS` and `NNN_RCLONE_OPTS`.
 6. If the FIFO file doesn't exist it will be created, but it will never be removed.
 7. Only the first character is considered if _not_ a `Ctrl-key` combo.
