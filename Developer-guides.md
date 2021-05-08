@@ -98,12 +98,6 @@ Unsupported characters in file names will be replaced by `?`. Operations on file
 
 Disable notifications on `cp`, `mv`, `rm` completion, selection sync to system clipboard and xterm title advertisement on directory change.
 
-#### Show checker board indicator in detail mode
-
-    make O_CKBOARD=1
-
-Use checker board (stipple `▒`) instead of `>` as indicator in detail mode.
-
 #### Compile-in 8 contexts
 
     make O_CTX8=1
