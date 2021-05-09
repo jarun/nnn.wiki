@@ -126,7 +126,7 @@ Verify the binary.
 Careful use of make variables, static compilation and [upx](https://upx.github.io/) compression can do wonders!
 
 ```
-$ make CFLAGS=-march=corei7 O_NORL=1 O_NOMOUSE=1 O_NOLOC=1 O_NOBATCH=1 O_NOSSN=1 O_NOFIFO=1 O_QSORT=1 O_NOUG=1 static
+$ make CFLAGS+=-march=corei7 O_NORL=1 O_NOMOUSE=1 O_NOLOC=1 O_NOBATCH=1 O_NOSSN=1 O_NOFIFO=1 O_QSORT=1 O_NOUG=1 static
 $ upx nnn-static
 $ ls -l nnn-static
 -rwxrwxr-x 1 user user 593808 Nov  2 00:45 nnn-static
