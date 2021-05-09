@@ -90,7 +90,7 @@ More details [here](https://github.com/jarun/nnn/wiki/Advanced-use-cases#file-ic
 
     make O_NOLOC=1
 
-Unsupported characters in file names will be replaced by `?`. Operations on files work.
+Unsupported characters in file names will be replaced by `?`. Operations on files work seamlessly.
 
 #### Compile out X11 integration
 
