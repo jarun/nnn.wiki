@@ -187,7 +187,8 @@ In this example we will compile `nnn` with [netbsd-curses](https://github.com/sa
     sudo cp libcurses/libcurses.so libterminfo/libterminfo.so
     make clean
     make CC=musl-gcc make CFLAGS=-O3 LDFLAGS=-static all-static
-    sudo cp libcurses/libcurses.a libterminfo/libterminfo.a
+    sudo mkdir /opt/netbsd-curses
+    sudo cp libcurses/libcurses.a libterminfo/libterminfo.a /opt/netbsd-curses/
 
 #### Compile `nnn`
 
