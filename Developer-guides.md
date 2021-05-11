@@ -203,11 +203,12 @@ In this example we will compile `nnn` with [netbsd-curses](https://github.com/sa
     # Strip the binary
     strip nnn
 
-#### Results
+#### Run
 
-      PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND       
-    18754 vaio      20   0    2076   1692    976 S   0.0   0.0   0:00.01 ./nnn -dn
-    18952 vaio      20   0    1236    840    356 S   0.0   0.0   0:00.01 ./nnn-static -dn
+    # For shared lib
+    export LD_LIBRARY_PATH=/opt/netbsd-curses:$LD_LIBRARY_PATH
+
+    # ./nnn
 
 ## Cross-compile for Android
 
