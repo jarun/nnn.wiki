@@ -66,7 +66,7 @@ $ top
 <b>  582K</b>    2428  <b> 2240</b>      4 S   0.0   nnn-static -cdDEnQrux -t d /usr/bin // 1.5K files
 </pre>
 
-#### musc libc + netbsd-curses vanilla
+#### musl libc + netbsd-curses vanilla
 
 Results with 1950 files:
 
