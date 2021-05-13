@@ -172,7 +172,7 @@ Install plugins and use the program option `-x`.
 
 In this example we will compile `nnn` with [netbsd-curses](https://github.com/sabotage-linux/netbsd-curses) and [musl libc](https://www.musl-libc.org/) on Ubuntu 20.04.
 
-There are known issues. See https://github.com/sabotage-linux/netbsd-curses/issues/46 before you proceed.
+Discussion thread: https://github.com/sabotage-linux/netbsd-curses/issues/46
 
 #### Install musl
 
