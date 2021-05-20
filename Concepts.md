@@ -58,7 +58,7 @@ Notes:
 
 All the session files are located by session name in the directory
 
-`${XDG_CONFIG_HOME:-$HOME/.config}/nnn/sessions`
+    ${XDG_CONFIG_HOME:-$HOME/.config}/nnn/sessions
 
 "@" is the "auto session" file.
 
