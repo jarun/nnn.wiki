@@ -46,9 +46,7 @@ or a Bash function (with <kbd>^\\</kbd> as dvtm modifier) to handle arguments:
 
 ## Sessions
 
-Sessions are a way to save and restore states of work. A session stores the settings and contexts.
-
-Sessions can be loaded at runtime or with a [program option](https://github.com/jarun/nnn/wiki/Usage#program-options).
+Sessions are a way to save and restore states of work. A session stores the settings and contexts. Sessions can be loaded at runtime or with a [program option](https://github.com/jarun/nnn/wiki/Usage#program-options).
 
 Notes:
 
