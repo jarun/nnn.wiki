@@ -192,12 +192,12 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
  NAVIGATION
          Up k  Up                PgUp ^U  Scroll up
          Dn j  Down              PgDn ^D  Scroll down
-         Lt h  Parent            ~ ` @ -  HOME, /, start, last
+         Lt h  Parent            ~ ` @ -  ~, /, start, prev
      Ret Rt l  Open                    '  First file/match
          g ^A  Top                     .  Toggle hidden
          G ^E  End                     +  Toggle auto-advance
          b ^/  Bookmark key            ,  Mark CWD
-          1-4  Context 1-4       (Sh)Tab  Cycle context
+          1-4  Context 1-4       (Sh)Tab  Cycle/new context
           Esc  Send to FIFO           ^L  Redraw
             Q  Pick/err, quit         ^G  QuitCD
             q  Quit context      2Esc ^Q  Quit
@@ -212,7 +212,7 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
            ^R  Rename/dup              r  Batch rename
             z  Archive                 e  Edit file
             *  Toggle exe              >  Export list
-     Space ^J  (Un)select       m ^Space  Mark range/clear sel
+     Space ^J  (Un)select            m-m  Mark range/clear sel
             a  Select all              A  Invert sel
          p ^P  Copy sel here        w ^W  Cp/mv sel as
          v ^V  Move sel here           E  Edit sel
