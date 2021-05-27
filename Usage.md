@@ -301,7 +301,7 @@ Note:
 | Symbol | Meaning |
 |:---:| --- |
 | `x/y` | current file num / total |
-| `+`/`*`(`n`) (reversed) | selection mode on/range selection on (selected count) |
+| `+`/`*`(`n`) | selection mode on/range selection on (selected count) [reversed] |
 | `H` | hidden files are listed |
 | `M` | modification time sorted |
 | `A` | access time sorted |
