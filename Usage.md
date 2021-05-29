@@ -203,7 +203,7 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
             q  Quit context      2Esc ^Q  Quit
             ?  Help, conf
  FILTER & PROMPT
-            /  Filter            Alt+Esc  Clear filter & redraw
+            /  Filter            Alt+Esc  Unfilter, quit context
           Esc  Exit prompt            ^L  Clear prompt/last filter
            ^N  Toggle type-to-nav 
  FILES
