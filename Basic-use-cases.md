@@ -1,6 +1,6 @@
 ## The`nnn` magic! :dark_sunglasses:
 
-`nnn` unfolds on use. Some exquisite things you can do with it.
+`nnn` unfolds on use. Some exquisite stuff you can do:
 
 - Instantly load, sort, filter thousands of files
 - Type to navigate with automatic dir selection
