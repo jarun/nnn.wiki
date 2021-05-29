@@ -23,6 +23,7 @@
 8. [Design](https://github.com/jarun/nnn/wiki/concepts#design)
 
 ##### How to
+1. [The nnn magic!](https://github.com/jarun/nnn/wiki/Basic-use-cases#the_nnn-magic)
 1. [Add bookmarks](https://github.com/jarun/nnn/wiki/Basic-use-cases#add-bookmarks)
 2. [Configure cd on quit](https://github.com/jarun/nnn/wiki/Basic-use-cases#configure-cd-on-quit)
 3. [Sync subshell `$PWD`](https://github.com/jarun/nnn/wiki/Basic-use-cases#sync-subshell-pwd)
