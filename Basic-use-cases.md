@@ -1,4 +1,4 @@
-## The `nnn` magic! :dark_sunglasses:
+## The `nnn` magic!
 
 `nnn` unfolds on use. Some exquisite stuff you can do:
 
