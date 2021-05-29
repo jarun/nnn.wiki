@@ -29,6 +29,7 @@ Looking for a list of features or quickstart guide? Visit the [project home](htt
   - [Prompts](https://github.com/jarun/nnn/wiki/concepts#prompts)
   - [Design](https://github.com/jarun/nnn/wiki/concepts#design)
 - [**How to**](https://github.com/jarun/nnn/wiki/Basic-use-cases)
+  - [The nnn magic!](https://github.com/jarun/nnn/wiki/Basic-use-cases#the-nnn-magic)
   - [Add bookmarks](https://github.com/jarun/nnn/wiki/Basic-use-cases#add-bookmarks)
   - [Sync subshell `$PWD`](https://github.com/jarun/nnn/wiki/Basic-use-cases#sync-subshell-pwd)
   - [Configure cd on quit](https://github.com/jarun/nnn/wiki/Basic-use-cases#configure-cd-on-quit)
