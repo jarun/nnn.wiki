@@ -1,4 +1,4 @@
-## The `nnn` magic!
+## _The `nnn` magic!_
 
 `nnn` unfolds on use. Some exquisite stuff you can do:
 
