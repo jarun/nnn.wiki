@@ -4,7 +4,7 @@
 
 - [x] Instantly load, sort, filter thousands of files
 - [x] Type to navigate with automatic dir selection
-- [x] List input stream and pick entries to stdout or file
+- [x] List input stream and pick entries to stdout/file as list
 - [x] `find`/`fd`/`grep`/`ripgrep`/`fzf` from `nnn` and list in `nnn`
 - [x] Never lose context - start where you quit
 - [x] Mount any cloud storage service in a few keypresses
