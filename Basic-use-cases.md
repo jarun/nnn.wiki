@@ -15,7 +15,7 @@
 - [x] Open a file and auto-advance to the next
 - [x] Filter filtered entries, export list of visible files
 - [x] Configure the middle mouse click to do anything
-- [x] Multi-location (or subbtree) fuzzy search and visit a file
+- [x] Multi-location (or subtree) fuzzy search and visit a file
 - [x] Load four dirs with custom settings at once
 - [x] Notifications on `cp`, `mv`, `rm` completion
 - [x] Auto-sync selection to system clipboard
