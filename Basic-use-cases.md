@@ -104,7 +104,7 @@ For auto-mounting external storage drives use udev rules or udisks wrappers.
 
 ![](https://i.imgur.com/14iPDIq.png)
 
-In addition to [Live Previews](https://github.com/jarun/nnn/wiki/Live-previews), there is an independent plugin `imgview` to browse images/thumbnails of images, video or audio in the terminal. Among other viewer utilities, it supports `sxiv` (opens its own window) which is particularly useful to browse images in a directory, set the wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts)).
+In addition to [Live Previews](https://github.com/jarun/nnn/wiki/Live-previews), there is an independent plugin `imgview` to browse images/thumbnails of image, video or audio files in the terminal. Among other viewer utilities, it supports `sxiv` (opens its own window) which is particularly useful to browse images in a directory, set the wallpaper or copy image path to clipboard ([instructions](https://wiki.archlinux.org/index.php/Sxiv#Assigning_keyboard_shortcuts)).
 
 #### Browse, rename images
 
