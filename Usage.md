@@ -21,7 +21,7 @@ _**TL;DR:** Can't install packages? Get the statically linked binary from the [l
 
 #### Release packages
 
-Officially maintained RPM distribution + an Arch package is available in [OpenBuildService](https://software.opensuse.org//download.html?project=home%3Astig124%3Annn&package=nnn)  
+Officially maintained RPM distribution + an Arch package is available in [Openbuildservice](https://software.opensuse.org//download.html?project=home%3Astig124%3Annn&package=nnn)  
 Packages for Debian and Ubuntu and a static binary are generated with the [latest release](https://github.com/jarun/nnn/releases/latest).
 
 #### From a package manager
