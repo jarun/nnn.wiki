@@ -46,7 +46,8 @@ Unlisted packagers:
 
 #### Release packages
 
-Packages for Arch Linux, CentOS, Debian, Fedora, Ubuntu and a static binary are generated with the [latest release](https://github.com/jarun/nnn/releases/latest).
+Every RPM packages is available in [OpenBuildService](https://software.opensuse.org//download.html?project=home%3Astig124%3Annn&package=nnn)
+Packages for Arch Linux, Debian and Ubuntu and a static binary are generated with the [latest release](https://github.com/jarun/nnn/releases/latest).
 
 #### From source
 
