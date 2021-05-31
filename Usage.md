@@ -19,6 +19,11 @@ A curses library with wide char support (e.g. ncursesw), libc and libreadline (o
 
 _**TL;DR:** Can't install packages? Get the statically linked binary from the [latest release](https://github.com/jarun/nnn/releases/latest)._
 
+#### Release packages
+
+Officially maintained RPM distribution + an Arch package is available in [OpenBuildService](https://software.opensuse.org//download.html?project=home%3Astig124%3Annn&package=nnn)  
+Packages for Debian and Ubuntu and a static binary are generated with the [latest release](https://github.com/jarun/nnn/releases/latest).
+
 #### From a package manager
 
 <details><summary>Packaging status (<i><b>expand</b></i>)
@@ -43,11 +48,6 @@ Unlisted packagers:
 ● <a href="http://codex.sourcemage.org/test/shell-term-fm/nnn/">Source Mage</a> (<code>cast nnn</code>)<br>
 </p>
 </details>
-
-#### Release packages
-
-Every RPM packages is available in [OpenBuildService](https://software.opensuse.org//download.html?project=home%3Astig124%3Annn&package=nnn)
-Packages for Arch Linux, Debian and Ubuntu and a static binary are generated with the [latest release](https://github.com/jarun/nnn/releases/latest).
 
 #### From source
 
