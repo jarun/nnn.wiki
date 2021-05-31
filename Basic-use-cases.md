@@ -108,7 +108,7 @@ In addition to [Live Previews](https://github.com/jarun/nnn/wiki/Live-previews),
 
 #### Browse, rename images
 
-While the user can preview the hovered image in `preview-tabbed` and rename it, the following procedure is an alternative approach. It requires `imgsxiv` plugin and `dmenu` (`zenity` can replace `dmenu`).
+While the user can preview the hovered image in `preview-tabbed` and rename it, the following procedure is an alternative approach. It requires the `imgview` plugin (with `sxiv`) and `dmenu` (`zenity` can replace `dmenu`).
 
 Save `sxiv` key-handler `~/.config/sxiv/exec/key-handler` with the following content:
 
