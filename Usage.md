@@ -144,7 +144,7 @@ Use plugin `nbak` to backup configuration.
 ```
 usage: nnn [OPTIONS] [PATH]
 
-The missing terminal file manager for X.
+The unorthodox terminal file manager.
 
 positional args:
   PATH   start dir/file [default: .]
