@@ -155,3 +155,6 @@ nnn-preview ()
 }
 ```
 
+### For Kitty
+
+If you're using the [kitty](https://sw.kovidgoyal.net/kitty/) terminal, consider using the [kitty-pistol-previewer](https://github.com/duganchen/kitty-pistol-previewer) previewer, which uses pistol and works well with nnn.
