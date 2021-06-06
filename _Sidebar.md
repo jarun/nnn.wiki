@@ -9,7 +9,6 @@
 6. [Symbols](https://github.com/jarun/nnn/wiki/Usage#symbols)
 7. [File size](https://github.com/jarun/nnn/wiki/Usage#file-size)
 8. [Help](https://github.com/jarun/nnn/wiki/Usage#help)
-9. [Themes](https://github.com/jarun/nnn/wiki/Themes)
 
 ##### Concepts
 1. [Contexts](https://github.com/jarun/nnn/wiki/concepts#contexts)
@@ -41,6 +40,7 @@
 16. [Create batch links](https://github.com/jarun/nnn/wiki/Basic-use-cases#create-batch-links)
 17. [Hidden files on top](https://github.com/jarun/nnn/wiki/Basic-use-cases#hidden-files-on-top)
 18. [Disable bold fonts](https://github.com/jarun/nnn/wiki/Basic-use-cases#disable-bold-fonts)
+19. [Themes](https://github.com/jarun/nnn/wiki/Themes)
 
 ##### Advanced
 1. [Live previews](https://github.com/jarun/nnn/wiki/Live-previews)
