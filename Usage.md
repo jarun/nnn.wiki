@@ -12,7 +12,6 @@ A curses library with wide char support (e.g. ncursesw), libc and libreadline (o
 | gio trash, trash-cli | optional | trash files (default: `rm -rf`) |
 | vlock (Linux), bashlock (macOS), lock(1) (BSD), peaclock (Haiku), `$NNN_LOCKER` | optional | lock terminal |
 | advcpmv (Linux) ([integration](https://github.com/jarun/nnn/wiki/Advanced-use-cases#cp-mv-progress)) | optional | copy, move progress |
-| fortune | optional | random quotes in help |
 | `$VISUAL` (else `$EDITOR`), `$PAGER`, `$SHELL` | optional | fallback vi, less, sh |
 
 ## Installation
@@ -94,6 +93,7 @@ Use plugin `nbak` to backup configuration.
 | `NNN_SEL='/tmp/.sel'` | custom selection file |
 | `NNN_FIFO='/tmp/nnn.fifo'` <sup>6</sup> | FIFO to write hovered file path to |
 | `NNN_LOCKER='saidar -c'` | terminal locker |
+| `NNN_HELP='pwy paris'` | run command and show output on top of help screen |
 | `NNN_MCLICK='^R'` <sup>7</sup> | key emulated by middle mouse click |
 | `NO_COLOR=1` <sup>8</sup> | disable ANSI color output |
 
@@ -160,7 +160,6 @@ optional args:
  -e      text in $VISUAL/$EDITOR/vi
  -E      internal edits in EDITOR
  -f      use readline history file
- -F      show fortune
  -g      regex filters
  -H      show hidden files
  -J      no auto-proceed on select
