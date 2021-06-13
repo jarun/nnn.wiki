@@ -46,7 +46,7 @@ To jump back and forth a specific directory during a session, you can ***mark***
 
 The current directory is marked automatically when
 
-- mounting archives and remotes
+- the smart context can't find a new context when extracting archive to or mounting archives and remotes
 - navigating to the target file in _find and list_ mode using <kbd>Right</kbd> or <kbd>l</kbd> on a symlink
 
 ## Configure cd on quit
