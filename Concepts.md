@@ -9,7 +9,7 @@ Open multiple locations with 4 contexts. The status is shown in the top left cor
 - other active contexts are underlined
 - rest are inactive
 
-Cycle contexts using <kbd>Tab</kbd> or <kbd>Shift+Tab</kbd>. A new context copies the state of the previous context.
+Create and cycle contexts using <kbd>Tab</kbd> or <kbd>Shift+Tab</kbd>. A new context copies the state of the previous context.
 
 Use **context-specific colors** (see configuration `NNN_COLORS`) to identify each context easily.
 
