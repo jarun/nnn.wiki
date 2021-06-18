@@ -181,6 +181,7 @@ optional args:
  -V      show version
  -w      place HW cursor on hovered
  -x      notis, selection sync, xterm title
+ -X fifo explorer mode
  -h      show help
 ```
 
