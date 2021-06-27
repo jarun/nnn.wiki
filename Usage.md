@@ -213,10 +213,10 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
            ^R  Rename/dup              r  Batch rename
             z  Archive                 e  Edit file
             *  Toggle exe              >  Export list
-     Space ^J  (Un)select            m-m  Mark range/clear sel
+     Space ^J  (Un)select            m-m  Select range/clear
             a  Select all              A  Invert sel
-         p ^P  Copy sel here        w ^W  Cp/mv sel as
-         v ^V  Move sel here           E  Edit sel
+         p ^P  Copy here            w ^W  Cp/mv sel as
+         v ^V  Move here               E  Edit sel list
          x ^X  Delete                Esc  Send to FIFO
  
  MISC
