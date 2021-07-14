@@ -224,7 +224,7 @@ Discussion [thread](https://github.com/sabotage-linux/netbsd-curses/issues/46).
 #### Run
 
     # For shared lib
-    export LD_LIBRARY_PATH=/opt/netbsd-curses:$LD_LIBRARY_PATH
+    export LD_LIBRARY_PATH=/opt/nnn-libs:$LD_LIBRARY_PATH
 
     # ./nnn
 
