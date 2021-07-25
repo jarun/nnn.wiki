@@ -93,6 +93,7 @@ Use plugin `nbak` to backup configuration.
 | `NNN_SEL='/tmp/.sel'` | custom selection file |
 | `NNN_FIFO='/tmp/nnn.fifo'` <sup>6</sup> | FIFO to write hovered file path to |
 | `NNN_LOCKER='saidar -c'` | terminal locker |
+| `NNN_TMPFILE='/tmp/.lastd'` | always _cd on quit_ |
 | `NNN_HELP='pwy paris'` | run cmd, show o/p on help page |
 | `NNN_MCLICK='^R'` <sup>7</sup> | key emulated by middle mouse click |
 | `NO_COLOR=1` <sup>8</sup> | disable ANSI color output |
