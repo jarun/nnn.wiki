@@ -59,9 +59,7 @@ By default, when <kbd>^G</kbd> is pressed, `nnn` writes the last working directo
 
 To _cd on quit_ **always**, export the environment variable `NNN_TMPFILE` set to your preferred file path.
 
-Note:
-
-- The extra key <kbd>^G</kbd> to _cd on quit_ is to avoid writing to a file every time `nnn` quits and allows on-demand _cd on quit_.
+The extra key <kbd>^G</kbd> to _cd on quit_ is to avoid writing to a file every time `nnn` quits and allows on-demand _cd on quit_.
 
 ## Sync subshell `$PWD`
 
