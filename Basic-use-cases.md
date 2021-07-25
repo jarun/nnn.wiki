@@ -61,7 +61,7 @@ To _cd on quit_ **always**, export the environment variable `NNN_TMPFILE` set to
 
 Note:
 
-- The extra key <kbd>^G</kbd> to _cd on quit_ is to avoid writing to a file every time `nnn` quits. This also gives the user the flexibility to _cd on quit_ on-demand.
+- The extra key <kbd>^G</kbd> to _cd on quit_ is to avoid writing to a file every time `nnn` quits and allows on-demand _cd on quit_.
 
 ## Sync subshell `$PWD`
 
