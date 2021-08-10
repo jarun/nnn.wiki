@@ -95,7 +95,7 @@ Use plugin `nbak` to backup configuration.
 | `NNN_LOCKER='saidar -c'` | terminal locker |
 | `NNN_TMPFILE='/tmp/.lastd'` | always _cd on quit_ |
 | `NNN_HELP='pwy paris'` | run cmd, show o/p on help page |
-| `NNN_MCLICK='^R'` (/`m`) <sup>7</sup> | key emulated by middle mouse click |
+| `NNN_MCLICK='^R'` (/`'m'`) <sup>7</sup> | key emulated by middle mouse click |
 | `NO_COLOR=1` <sup>8</sup> | disable ANSI color output |
 
 1. Key-bookmark and key-plugin pairs are listed in the help and config screen (key <kbd>?</kbd>).
