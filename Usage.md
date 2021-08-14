@@ -4,13 +4,13 @@ A curses library with wide char support (e.g. ncursesw), libc and libreadline (o
 
 | Utility deps | Install? | Operation |
 | --- | --- | --- |
-| xdg-open (Linux), open(1) (macOS), cygstart (Cygwin), open (Haiku) | base | default opener |
+| xdg-open (Linux)/open(1) (macOS)/cygstart (Cygwin)/open (Haiku) | base | default opener |
 | file, coreutils (cp, mv, rm), xargs, sed (gnu-sed on macOS) | base | file type, copy, (re)move |
 | tar, (un)zip [atool/bsdtar/(un)rar for more formats] | base | manage archives |
 | archivemount, fusermount(3)/umount (macOS) | optional | (un)mount archives |
 | sshfs/[rclone](https://rclone.org/), fusermount(3)/umount (macOS) | optional | (un)mount remotes |
 | gio trash/trash-cli | optional | trash [default: `rm -rf`] |
-| vlock (Linux), bashlock (macOS), lock(1) (BSD), peaclock (Haiku) | optional | lock terminal |
+| vlock (Linux)/bashlock (macOS)/lock(1) (BSD)/peaclock (Haiku) | optional | lock terminal |
 | advcpmv (Linux) ([integration](https://github.com/jarun/nnn/wiki/Advanced-use-cases#cp-mv-progress)) | optional | copy, move progress |
 | `$VISUAL`/`$EDITOR`, `$PAGER`, `$SHELL` | optional | fallback vi, less, sh |
 
