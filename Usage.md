@@ -12,7 +12,7 @@ A curses library with wide char support (e.g. ncursesw), libc and libreadline (o
 | gio trash / trash-cli | optional | trash [default: `rm -rf`] |
 | vlock (Linux), bashlock (macOS), lock(1) (BSD), peaclock (Haiku), `$NNN_LOCKER` | optional | lock terminal |
 | advcpmv (Linux) ([integration](https://github.com/jarun/nnn/wiki/Advanced-use-cases#cp-mv-progress)) | optional | copy, move progress |
-| `$VISUAL` (else `$EDITOR`), `$PAGER`, `$SHELL` | optional | fallback vi, less, sh |
+| `$VISUAL` / `$EDITOR`, `$PAGER`, `$SHELL` | optional | fallback vi, less, sh |
 
 ## Installation
 
