@@ -32,13 +32,21 @@
 
 ## Add bookmarks
 
-Set environment variable `NNN_BMS` as a string of `key_char:location` pairs separated by semicolons (`;`):
+There are 2 ways (can be used together) to manage bookmarks:
+
+1. Set environment variable `NNN_BMS` as a string of `key_char:location` pairs separated by semicolons (`;`):
 
 ```sh
 export NNN_BMS="d:$HOME/Documents;u:/home/user/Cam Uploads;D:$HOME/Downloads/"
 ```
 
 The bookmarks are listed in the help and config screen (key <kbd>?</kbd>).
+
+2. Create symlinks to bookmarked locations within the `bookmarks` directory in the `nnn` config directory.
+
+Pressing <kbd>Enter</kbd> at the bookmarks prompt takes to this directory. If `NNN_BMS` is not set, it happens directly on bookmarks key press.
+
+To add a new bookmark on the fly, select the directory, go to the `bookmarks` directory and create a symlink by pressing <kbd>n</kbd>.
 
 #### Mark directory
 
