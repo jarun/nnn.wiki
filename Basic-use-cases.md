@@ -50,7 +50,7 @@ Create symlinks to bookmarked locations within the `bookmarks` directory in the 
 
 <kbd>Enter</kbd> at the bookmarks prompt takes to this directory. If `NNN_BMS` is not set, it happens directly on bookmarks key.
 
-To add a new bookmark on the fly, select the directory, go to `bookmarks` and create a symlink by pressing <kbd>n</kbd>.
+To add a new bookmark, visit the directory and press <kbd>B</kbd>. Note that <kbd>,</kbd> only remembers a location in memory.
 
 #### Mark directory
 
