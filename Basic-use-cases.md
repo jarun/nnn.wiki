@@ -44,7 +44,7 @@ export NNN_BMS="d:$HOME/Documents;u:/home/user/Cam Uploads;D:$HOME/Downloads/"
 
 The bookmarks are listed in the help and config screen (key <kbd>?</kbd>).
 
-#### symlinked bookmarks
+#### Symlinked bookmarks
 
 Create symlinks to bookmarked locations within the `bookmarks` directory in the `nnn` config directory.
 
