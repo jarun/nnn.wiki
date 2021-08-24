@@ -239,7 +239,7 @@ The following special variables can be accessed from the command prompt or a spa
 
 | Variable | Description |
 |:---:| --- |
-| `$nnn` | Hovered file name in current context |
+| `$nnn` | Hovered file _name_ in current context |
 | `$dn` | Path open in context n [n=1/2/3/4] |
 | `$fn` | File path hovered in context n [n=1/2/3/4] |
 
