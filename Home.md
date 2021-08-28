@@ -61,7 +61,7 @@ Looking for a list of features or quickstart guide? Visit the [project home](htt
   - [Power toys](https://github.com/jarun/nnn/wiki/Power-toys)
 - [**Troubleshooting**](https://github.com/jarun/nnn/wiki/Troubleshooting)
   - [Wrong file opener](https://github.com/jarun/nnn/wiki/Troubleshooting#wrong-file-opener)
-  - [Selection marks lost](https://github.com/jarun/nnn/wiki/Troubleshooting#selection-marks-lost)
+  - [Broken file names](https://github.com/jarun/nnn/wiki/Troubleshooting#broken-name-names)
   - [Tmux configuration](https://github.com/jarun/nnn/wiki/Troubleshooting#tmux-configuration)
   - [Broken control key](https://github.com/jarun/nnn/wiki/Troubleshooting#broken-control-key)
   - [Help not showing](https://github.com/jarun/nnn/wiki/Troubleshooting#help-not-showing)
