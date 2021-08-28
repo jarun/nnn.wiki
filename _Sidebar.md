@@ -57,7 +57,7 @@
 
 ##### Troubleshooting
 1. [Wrong file opener](https://github.com/jarun/nnn/wiki/Troubleshooting#wrong-file-opener)
-2. [Selection marks lost](https://github.com/jarun/nnn/wiki/Troubleshooting#selection-marks-lost)
+2. [Broken file names](https://github.com/jarun/nnn/wiki/Troubleshooting#broken-name-names)
 3. [Tmux configuration](https://github.com/jarun/nnn/wiki/Troubleshooting#tmux-configuration)
 4. [Broken control key](https://github.com/jarun/nnn/wiki/Troubleshooting#broken-control-key)
 5. [Help not showing](https://github.com/jarun/nnn/wiki/Troubleshooting#help-not-showing)
