@@ -240,7 +240,7 @@ h ()
 }
 ```
 
-Then paste the selected command at the prompt using <kbd>Ctrl-Shift-V</kbd>, optionally edit and run.
+Paste the selected command at the prompt using <kbd>Ctrl-Shift-V</kbd>, optionally edit and run.
 
 All binary questions are confirmed by <kbd>y</kbd> or <kbd>Y</kbd>.
 
