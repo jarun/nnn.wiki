@@ -171,7 +171,7 @@ else
 fi
 ```
 
-Make `ewrap` executable and drop it somewhere in your `$PATH`.
+**Make `ewrap` executable and drop it somewhere in your `$PATH`.**
 
 Set `$VISUAL` (or `$EDITOR` if you don't have `$VISUAL`) to `ewrap`:
 
