@@ -109,6 +109,12 @@ Warning: Saved sessions may no longer be usable when the number of contexts is s
 
 Discard filter key when there's no match.
 
+#### Show file information
+
+    make O_FILEINFO=1
+
+Show file information using `file -b` in the information bar.
+
 ## Static compilation
 
 Install the GPM development library and set the Makefile variable `O_STATIC`.
