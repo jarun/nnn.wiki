@@ -166,6 +166,7 @@ optional args:
  -F val  fifo mode [0:preview 1:explore]
  -g      regex filters
  -H      show hidden files
+ -i      show file info on hover
  -J      no auto-proceed on select
  -K      detect key collision
  -l val  set scroll lines
