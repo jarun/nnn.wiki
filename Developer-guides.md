@@ -175,7 +175,7 @@ Install plugins and use the program option `-x`.
 
 #### External editor on Cygwin
 
-See jarun/nnn#1200.
+See @jarun/nnn#1200.
 
 ## Compile with musl libc
 
