@@ -398,7 +398,7 @@ To create symbolic or hard links in batch:
 
 The reasons only prefix is allowed (and not full name):
 
-- avoid accepting link names one by one in this flow
+- avoid prompting for link names one by one for a selection
 - having the same prefix groups the newly created links together
 
 ## Hidden files on top
