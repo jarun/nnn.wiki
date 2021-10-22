@@ -184,7 +184,6 @@ optional args:
  -u      use selection (no prompt)
  -U      show user and group
  -V      show version
- -w      place HW cursor on hovered
  -x      notis, selection sync, xterm title
  -h      show help
 ```
