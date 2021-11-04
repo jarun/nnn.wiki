@@ -153,6 +153,13 @@ Chromium will now open `nnn` in picker mode for "Save as/Upload file" operations
 * Select a directory(<kbd>Space</kbd>) and quit(<kbd>q</kbd>) to save the file with its given name in the target directory.
 * Create a new file(<kbd>n</kbd>) and select it(<kbd>Enter</kbd>) to save the file with a different name.
 
+To restore `xdg-open` functionality inside chromium, you will need a `xdg-open` wrapper that restores `XDG_CURRENT_DESKTOP` to the correct value for your environment:
+
+```sh
+#!/bin/sh
+XDG_CURRENT_DESKTOP='' /usr/bin/xdg-open "$@"
+```
+
 ## Launch `nnn` with a keyboard shortcut
 
 ### On a Desktop Environment (KDE, GNOME, XFCE)
