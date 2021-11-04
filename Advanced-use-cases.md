@@ -149,7 +149,7 @@ XDG_CURRENT_DESKTOP=KDE <browser binary> "$@"
 
 This will cause chromium to look for `kdialog` to open files, make sure the `kdialog` script comes in your `PATH` before the `kdialog` package binary if you have this installed.
 
-Chromium will now open `nnn` in picker mode, allowing you to:
+Chromium will now open `nnn` in picker mode for "Save as/Upload file" operations, allowing you to:
 * Select a directory(<kbd>Space</kbd>) and quit(<kbd>q</kbd>) to save the file with its given name in the target directory.
 * Create a new file(<kbd>n</kbd>) and select it(<kbd>Enter</kbd>) to save the file with a different name.
 
