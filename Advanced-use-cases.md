@@ -137,7 +137,7 @@ while :; do case $1 in
     *) break ;;
 esac done
 file="${file##/*/}"
-st -c picker sh -c "nnn -JS -s picker -p - | awk '{ print system(\"[ -d \" \$0 \" ]\") ? \$0: \$0\"/${file##/*/}\" }' > /proc/$$/fd/1"
+st -c picker sh -c "nnn -JS -s picker -p - | awk '{ print system(\"[ -d \" '\$0' \" ]\") ? \$0: \$0\"/${file##/*/}\" }' > /proc/$$/fd/1"
 
 ```
 
