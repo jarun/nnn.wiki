@@ -243,6 +243,7 @@ Notes:
 5. Help & settings, file details and archive listing are shown in the `$PAGER`.
 6. To change shortcuts modify key bindings in `nnn.h` and compile. Option `-K` detects collisions.
 7. Repeat sort order key <kbd>^T</kbd> to apply sort by time, size and default in the same order.
+8. Colemak users should check out [nnn-colemak](https://gitlab.com/Queer_Bird/nnn-colemak).
 
 #### Graphical map
 
