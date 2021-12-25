@@ -202,7 +202,7 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
          Lt h  Parent            ~ ` @ -  ~, /, start, prev
      Ret Rt l  Open                    '  First file/match
          g ^A  Top                     .  Toggle hidden
-         G ^E  End                     +  Toggle auto-advance
+         G ^E  End                     +  Toggle auto-proceed on open
         B (,)  Book(mark)           b ^/  Select bookmark
           1-4  Context           (Sh)Tab  Cycle/new context
       2Esc ^Q  Quit                    q  Quit context
