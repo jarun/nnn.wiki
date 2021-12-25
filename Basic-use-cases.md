@@ -3,7 +3,7 @@
 `nnn` unfolds on use. Some exquisite stuff you can do:
 
 - [x] Instantly load, sort, filter thousands of files
-- [x] Type to navigate with automatic dir entry
+- [x] Type to navigate with automatic matching dir entry
 - [x] List input stream and pick entries to stdout or file as list
 - [x] Write a plugin in any language and _talk_ to `nnn`
 - [x] `find`/`fd`/`grep`/`ripgrep`/`fzf` from `nnn` and list in `nnn`
