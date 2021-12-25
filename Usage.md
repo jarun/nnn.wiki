@@ -155,7 +155,7 @@ positional args:
 
 optional args:
  -a      auto NNN_FIFO
- -A      no dir auto-enter
+ -A      no dir auto-enter in type-to-nav
  -b key  open bookmark key (trumps -s/S)
  -c      cli-only NNN_OPENER (trumps -e)
  -C      8-color scheme
