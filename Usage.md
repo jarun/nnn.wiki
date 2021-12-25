@@ -168,7 +168,7 @@ optional args:
  -g      regex filters
  -H      show hidden files
  -i      show current file info
- -J      no auto-proceed on select
+ -J      no auto-proceed on selection
  -K      detect key collision
  -l val  set scroll lines
  -n      type-to-nav mode
