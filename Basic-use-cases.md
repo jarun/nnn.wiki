@@ -233,8 +233,7 @@ alias N='sudo -E nnn -dH'
 
 ## File picker
 
-To use `nnn` as a file picker and redirect the output to other programs, use option `-p`.
-The option takes an output file as argument (use `-` to print the list to stdout).
+To use `nnn` as a file picker and redirect the output to other programs, use option `-p`. The option takes an output file as argument (use `-` to print the list to stdout).
 
 Ways to pick files:
 
