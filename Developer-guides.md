@@ -194,7 +194,7 @@ In this example we will compile `nnn` on Ubuntu 20.04 with
 - [netbsd-curses](https://github.com/sabotage-linux/netbsd-curses)
 - [musl-fts](https://github.com/void-linux/musl-fts)
 - [musl libc](https://www.musl-libc.org/)
-- [pcre](https://www.pcre.org/)
+- [pcre](https://www.pcre.org/) (optional)
 
 Discussion [thread](https://github.com/sabotage-linux/netbsd-curses/issues/46). 
 See this [patch](https://github.com/jarun/nnn/issues/1081#issuecomment-868181380) to save some more on `terminfo`.
