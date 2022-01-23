@@ -113,7 +113,7 @@ Warning: Saved sessions may no longer be usable when the number of contexts is s
 
 Discard filter key when there's no match.
 
-#### Disable sorting on directory load
+#### Load directories unsorted
 
     make O_NOSORT=1
 
