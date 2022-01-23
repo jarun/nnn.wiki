@@ -117,7 +117,7 @@ Discard filter key when there's no match.
 
     make O_NOSORT=1
 
-This option is useful in _type-to-nav_ mode. Loads dirs faster on initial entry. Any filter sorts the listing.
+This option is useful in _type-to-nav_ mode. Loads dirs faster on initial entry. Any filter sorts the listing. Usable with xterm 256 colors only.
 
 ## Static compilation
 
