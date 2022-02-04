@@ -208,7 +208,7 @@ To enable the feature, copy the avdcpmv-patched binaries in your PATH. Note that
     sudo cp src/cp /usr/local/bin/cpg
     sudo cp src/mv /usr/local/bin/mvg
 
-Use the relevant program option to show the progress of the operations.
+Use the program option `-r` to show the progress of the operations.
 
 ## Control active dir
 
