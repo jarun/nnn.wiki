@@ -291,8 +291,8 @@ Host phone
     User u0_a117
     Port 8022
     Compression no
-    Ciphers chacha20-poly1305@openssh.com
-    ProxyJump jumphost
+    # Ciphers chacha20-poly1305@openssh.com
+    # ProxyJump jumphost
 ```
 
 Host `phone` will be mounted at `${XDG_CONFIG_HOME:-$HOME/.config}/nnn/mounts/phone`.
