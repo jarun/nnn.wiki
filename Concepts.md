@@ -93,7 +93,7 @@ Additional special keys at **_empty filter prompt_** in **_type-to-nav_** mode:
 | Key | Function |
 |:---:| --- |
 | <kbd>'</kbd> | Go to first file/match |
-| <kbd>+</kbd> | Toggle auto-advance on file open |
+| <kbd>+</kbd> | Toggle file selection |
 | <kbd>,</kbd> | Mark CWD |
 | <kbd>-</kbd> | Go to last visited dir |
 | <kbd>.</kbd> | Show hidden files |
