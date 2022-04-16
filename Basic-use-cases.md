@@ -12,7 +12,7 @@
 - [x] Select files from anywhere (not just a single dir)
 - [x] Unlimited bookmarks, plugins, cmds with custom hotkeys
 - [x] Edit and preview markdown, man page, HTML
-- [x] Open a file and auto-proceed to the next
+- [x] Open a file and auto-jump to the next
 - [x] Filter filtered entries, export list of visible files
 - [x] Configure the middle mouse click to do anything
 - [x] Multi-location (or subtree) fuzzy search and visit a file
