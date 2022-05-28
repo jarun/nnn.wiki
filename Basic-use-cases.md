@@ -48,7 +48,7 @@ The bookmarks are listed in the help and config screen (key <kbd>?</kbd>).
 
 A symlinked bookmark to the current directory can be created with the <kbd>B</kbd> key.
 
-Add prefix `n_` to the names to open the targets instead of the symlinks. Press <kbd>-</kbd> to return to the original directory.
+Add prefix `n_` to the name to open the target of the symlink. Press <kbd>-</kbd> to return to the original directory.
 
 Symlinks can also be created manually under the "bookmarks" directory in the nnn config directory (`~/.config/nnn/bookmarks`).
 
