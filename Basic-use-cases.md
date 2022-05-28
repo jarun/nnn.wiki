@@ -52,7 +52,7 @@ Add prefix `n_` to the names to open the targets instead of the symlinks.
 
 Symlinks can also be created manually under the "bookmarks" directory in the nnn config directory (`~/.config/nnn/bookmarks`).
 
-Pressing <kbd>Enter</kbd> at the bookmarks prompt takes to this directory. If `NNN_BMS` is not set, it happens directly on bookmarks key.
+Pressing <kbd>Enter</kbd> at the bookmarks prompt takes to this directory. If `NNN_BMS` is not set, it happens directly on select bookmark key.
 
 #### Mark directory
 
