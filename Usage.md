@@ -170,7 +170,7 @@ optional args:
  -g      regex filters
  -H      show hidden files
  -i      show current file info
- -J      no auto-jump on selection
+ -J      no auto-advance on selection
  -K      detect key collision
  -l val  set scroll lines
  -n      type-to-nav mode
@@ -204,7 +204,7 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
          Lt h  Parent            ~ ` @ -  ~, /, start, prev
      Ret Rt l  Open                    '  First file/match
          g ^A  Top                     .  Toggle hidden
-         G ^E  End                    ^J  Toggle auto-jump on open
+         G ^E  End                    ^J  Toggle auto-advance on open
         B (,)  Book(mark)           b ^/  Select bookmark
           1-4  Context           (Sh)Tab  Cycle/new context
       2Esc ^Q  Quit                    q  Quit context
