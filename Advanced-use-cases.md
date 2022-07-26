@@ -172,7 +172,7 @@ To restore `xdg-open` functionality inside chromium, you will need a `xdg-open` 
 XDG_CURRENT_DESKTOP='' /usr/bin/xdg-open "$@"
 ```
 
-### Firefox
+#### Firefox
 
 Install [xdg-desktop-portal-termfilechooser](https://github.com/GermainZ/xdg-desktop-portal-termfilechooser) and create its config file in `$XDG_CONFIG_HOME/xdg-desktop-portal-termfilechooser/config`:
 
