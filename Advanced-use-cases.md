@@ -131,9 +131,11 @@ StartupWMClass=NNN
 
 ### Browser Integration
 
+To use `nnn` as the file picker dialog for your browser follow the instructions for your browser of choice.
+
 #### Chromium
 
-To use `nnn` as the file picker dialog for chromium browsers, create a script `kdialog` in your `PATH` along the lines of:
+Create a script `kdialog` in your `PATH` along the lines of:
 
 ```sh
 #!/bin/sh
@@ -143,9 +145,10 @@ while :; do case $1 in
     --*) shift ;;
     *) break ;;
 esac done
-file="${file##/*/}"
-st -c picker sh -c "nnn -JS -s picker -p - | awk '{ print system(\"[ -d \" '\$0' \" ]\") ? \$0: \$0\"/${file##/*/}\" }' > /proc/$$/fd/1"
 
+file="${file##/*/}"
+
+st -c picker sh -c "nnn -J -p - '$file' | awk '{ print system(\"[ -d '\''\"\$0\"'\'' ]\") ? \$0 : \$0\"/$file\" }' > /proc/$$/fd/1"
 ```
 
 This example sets the class for `st` to `picker` and `nnn` uses a named session `picker`. This allows you to for example have the picker window float by default in your window manager and `nnn` remembers where your previous "Save as..." target was. The `-J` option makes sure that the saved session saves the cursor position on the selected file/directory. Replace with your preferred terminal and `nnn` options if applicable.
@@ -168,6 +171,58 @@ To restore `xdg-open` functionality inside chromium, you will need a `xdg-open` 
 #!/bin/sh
 XDG_CURRENT_DESKTOP='' /usr/bin/xdg-open "$@"
 ```
+
+### Firefox
+
+Install [xdg-desktop-portal-termfilechooser](https://github.com/GermainZ/xdg-desktop-portal-termfilechooser) and create its config file in `$XDG_CONFIG_HOME/xdg-desktop-portal-termfilechooser/config`:
+
+```ini
+[filechooser]
+cmd=/home/<user>/.local/bin/ffnnn
+```
+
+Create the specified wrapper script `ffnnn` (name and location does not matter) in your `PATH` along the lines of:
+
+```sh
+#!/bin/sh
+save="$3"
+suggest="$4"
+out="$5"
+file="${suggest##/*/}"
+
+if [ "$save" = 1 ]; then
+    touch "$suggest"
+fi
+
+st -c picker sh -c "nnn -p - '$suggest' | awk '{ print system(\"[ -d '\''\"\$0\"'\'' ]\") ? \$0 : \$0\"/$file\" }' > '$out'"
+
+if [ "$save" = 1 ]; then
+    if [ ! -s "$out" ] || [ ! -s "$suggest" ]; then
+        rm "$suggest" 
+    fi
+fi
+```
+
+Then make sure #!/bin/sh
+save="$3"
+suggest="$4"
+out="$5"
+file="${suggest##/*/}"
+
+if [ "$save" = 1 ]; then
+    touch "$suggest"
+fi
+
+st -c picker sh -c "nnn -J -p - '$suggest' | awk '{ print system(\"[ -d '\''\"\$0\"'\'' ]\") ? \$0 : \$0\"/$file\" }' > '$out'"
+
+if [ "$save" = 1 ]; then
+    if [ ! -s "$out" ] || [ ! -s "$suggest" ]; then
+        rm "$suggest" 
+    fi
+fi
+```
+
+Then make sure `widget.use-xdg-desktop-portal.file-picker == 1` in `about:config` firefox should use `nnn` as filechooser.
 
 ## Launch `nnn` with a keyboard shortcut
 
