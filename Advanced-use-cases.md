@@ -203,7 +203,7 @@ if [ "$save" = 1 ]; then
 fi
 ```
 
-Then make sure `widget.use-xdg-desktop-portal.file-picker == 1` in `about:config` firefox and should use `nnn` as filechooser.
+Then make sure `widget.use-xdg-desktop-portal.file-picker == 1` in `about:config` and firefox  should use `nnn` as file picker dialog.
 
 ## Launch `nnn` with a keyboard shortcut
 
