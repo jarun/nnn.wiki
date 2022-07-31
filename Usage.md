@@ -204,7 +204,7 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
          Dn j  Down              PgDn ^D  Page down
          Lt h  Parent            ~ ` @ -  ~, /, start, prev
      Ret Rt l  Open                    '  First file/match
-         g ^A  Top                     .  Toggle hidden
+         g ^A  Top                     J  Jump to entry/offset
          G ^E  End                    ^J  Toggle auto-advance on open
         B (,)  Book(mark)           b ^/  Select bookmark
           1-4  Context           (Sh)Tab  Cycle/new context
@@ -214,7 +214,7 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
  FILTER & PROMPT
             /  Filter                 ^N  Toggle type-to-nav
           Esc  Exit prompt            ^L  Toggle last filter
-                                 Alt+Esc  Unfilter, quit context
+            .  Toggle hidden     Alt+Esc  Unfilter, quit context
  
  FILES
          o ^O  Open with...            n  Create new/link
