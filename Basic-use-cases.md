@@ -277,6 +277,8 @@ Upon successful unmount, the mount points are removed.
 
 The key to mount a remote folder is <kbd>c</kbd> (for *c*onnect).
 
+Note: The `mounts` directory can be a symbolic link too. The target directory should have permissions to mount.
+
 #### sshfs
 
 Example primary setup: [connect to SSH sever from desktop](https://gist.github.com/jarun/660fd1d5e79e1a4038de8ba5f2e1a513).
