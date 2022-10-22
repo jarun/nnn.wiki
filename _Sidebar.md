@@ -78,7 +78,7 @@
 4. [Static compilation](https://github.com/jarun/nnn/wiki/Developer-guides#static-compilation)
 5. [Optimization tips](https://github.com/jarun/nnn/wiki/Developer-guides#optimization-tips)
 6. [Compile for Pi](https://github.com/jarun/nnn/wiki/Developer-guides#compile-for-pi)
-7. [Compile on Cygwin](https://github.com/jarun/nnn/wiki/Developer-guides#compile-on-cygwin)
+7. [Cygwin instructions](https://github.com/jarun/nnn/wiki/Developer-guides#cygwin-instructions)
 8. [Compile with musl libc](https://github.com/jarun/nnn/wiki/Developer-guides#compile-with-musl-libc)
 9. [Cross-compile for Android](https://github.com/jarun/nnn/wiki/Developer-guides#cross-compile-for-android)
 10. [Debugging nnn](https://github.com/jarun/nnn/wiki/Developer-guides#debugging-nnn)
