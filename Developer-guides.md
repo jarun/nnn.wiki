@@ -185,11 +185,7 @@ As an example, to compile `nnn` v3.5 for a Raspberry Pi running Raspbian Buster,
 
 The above was tested on a Raspberry Pi Zero W running Buster and worked with no problems.
 
-## Compile on Cygwin
-
-Install the packages `libncurses-devel` and `libreadline-devel` and compile `nnn`:
-
-    make strip install
+## Cygwin instructions
 
 #### Copy to Windows clipboard from Cygwin
 
