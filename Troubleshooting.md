@@ -144,3 +144,7 @@ There's a known issue with Amethyst window manager on macOS - redraws do not wor
 ## Truncated icons in st
 
 When using `O_NERD/O_ICONS`, some `nnn` file icons in simple terminal may appear truncated. A `st` patch fixing this issue is available in a reddit thread [here](https://www.reddit.com/r/suckless/comments/jt90ai/update_support_for_proper_glyph_rendering_in_st/).
+
+## Running inside docker containers
+
+When run inside docker container nnn exits instantly. The solution is to create the container with the flag `--init`.
