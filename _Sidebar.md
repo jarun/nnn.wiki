@@ -67,6 +67,7 @@
 9. [BSD terminal issue](https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue)
 10. [Amethyst WM](https://github.com/jarun/nnn/wiki/Troubleshooting#amethyst-wm)
 11. [Running inside docker containers](https://github.com/jarun/nnn/wiki/Troubleshooting#running-inside-docker-containers)
+12. [Icons not working properly](https://github.com/jarun/nnn/wiki/Troubleshooting#icons-not-working-properly)
 
 ##### Stats, info
 1. [Performance](https://github.com/jarun/nnn/wiki/Performance)
