@@ -66,6 +66,7 @@
 8. [Can't list within list](https://github.com/jarun/nnn/wiki/Troubleshooting#cant-list-within-list)
 9. [BSD terminal issue](https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue)
 10. [Amethyst WM](https://github.com/jarun/nnn/wiki/Troubleshooting#amethyst-wm)
+11. [Running inside docker containers](https://github.com/jarun/nnn/wiki/Troubleshooting#running-inside-docker-containers)
 
 ##### Stats, info
 1. [Performance](https://github.com/jarun/nnn/wiki/Performance)
