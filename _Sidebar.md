@@ -1,6 +1,6 @@
 ##### [Wiki Home](https://github.com/jarun/nnn/wiki)
 
-##### Get, Set, Go!
+##### Usage
 1. [Dependencies](https://github.com/jarun/nnn/wiki/Usage#dependencies)
 2. [Installation](https://github.com/jarun/nnn/wiki/Usage#installation)
 3. [Configuration](https://github.com/jarun/nnn/wiki/Usage#configuration)
