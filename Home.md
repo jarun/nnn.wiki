@@ -8,7 +8,7 @@ Looking for a list of features or quickstart guide? Visit the [project home](htt
 
 # Table of Contents
 
-- [**Get, Set, Go!**](https://github.com/jarun/nnn/wiki/Usage)
+- [**Usage**](https://github.com/jarun/nnn/wiki/Usage)
   - [Dependencies](https://github.com/jarun/nnn/wiki/Usage#dependencies)
   - [Installation](https://github.com/jarun/nnn/wiki/Usage#installation)
   - [Configuration](https://github.com/jarun/nnn/wiki/Usage#configuration)
