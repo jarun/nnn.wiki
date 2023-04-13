@@ -91,7 +91,7 @@ Use plugin `nbak` to backup configuration.
 | `NNN_PLUG='o:fzopen;m:nmount;x:!chmod +x $nnn'` <sup>1</sup> | key-plugin (or cmd) pairs |
 | `NNN_ORDER='t:/home/user/Downloads;S:/usr/bin'` <sup>2</sup> | directory-specific ordering |
 | `NNN_ARCHIVE="\\.(7z\|bz2\|gz\|tar\|tgz\|zip)$"` <sup>3</sup> | archives [default: bzip2, (g)zip, tar] |
-| `NNN_ARCHMNT='fuse-archive' | archive mounter utility [default: archivemount] |
+| `NNN_ARCHMNT='fuse-archive'` | archive mounter [default: archivemount] |
 | `NNN_COLORS='1234'` (/`'#0a1b2c3d'`/`'#0a1b2c3d;1234'`) <sup>4</sup> <sup>6</sup>| context colors [default: '4444' (blue)] |
 | `NNN_FCOLORS='c1e2272e006033f7c6d6abc4'` <sup>5</sup> | file-specific colors |
 | `NNN_SSHFS='sshfs -o reconnect,idmap=user'` <sup>6</sup> | custom SSHFS cmd |
