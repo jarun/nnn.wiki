@@ -18,7 +18,7 @@ Note that your `$TERM` must support 256 colors for the icons to show.
 
 ### To enable Nerdfont icons
 
-- [Download and install](https://www.nerdfonts.com/) a patched Nerdfont.
+- [Download and install](https://www.nerdfonts.com/) a patched Nerdfont (`v3.0.0` or later).
 - Apply that font as your terminal emulator's font. This will vary from emulator to emulator, but usually involves editing a config file or changing a setting within a GUI menu system.
 - Clone the `nnn` repo
 - Compile `nnn` with `make O_NERD=1`
