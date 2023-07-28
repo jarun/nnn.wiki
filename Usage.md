@@ -220,6 +220,7 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
           1-4  Context           (Sh)Tab  Cycle/new context
       2Esc ^Q  Quit                    q  Quit context
            ^G  QuitCD                  Q  Pick/err, quit
+           ^y  Next young file
  
  FILTER & PROMPT
             /  Filter                 ^N  Toggle type-to-nav
