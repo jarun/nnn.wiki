@@ -237,7 +237,7 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
             a  Select all              A  Invert sel
          p ^P  Copy here            w ^W  Cp/mv sel as
          v ^V  Move here               E  Edit sel list
-         x ^X  Delete                  S Listed sel size
+         x ^X  Delete                  S  Listed sel size
           Esc  Send to FIFO
  
  MISC
