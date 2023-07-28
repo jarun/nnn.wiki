@@ -218,7 +218,7 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
          G ^E  End                    ^J  Toggle auto-advance on open
         B (,)  Book(mark)           b ^/  Select bookmark
           1-4  Context           (Sh)Tab  Cycle/new context
-      2Esc ^Q  Quit                    ^y  Next young
+      2Esc ^Q  Quit                   ^y  Next young
            ^G  QuitCD                  Q  Pick/err, quit
             q  Quit context
  
