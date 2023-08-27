@@ -5,6 +5,7 @@
 3. Update auto-completion scripts, if required
 4. Update `VERSION` in source
 5. Update the `app_version` section within `misc/haiku/nnn.rdef`.
+
    Change the `variety` from `B_APPV_DEVELOPMENT` to `B_APPV_FINAL`.
 6. Update date in man page
 7. Review list of auto-generated packages
