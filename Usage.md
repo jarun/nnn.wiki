@@ -180,6 +180,7 @@ optional args:
  -K      detect key collision
  -l val  set scroll lines
  -n      type-to-nav mode
+ -N      use native prompt
  -o      open files only on Enter
  -p file selection file [-:stdout]
  -P key  run plugin key
