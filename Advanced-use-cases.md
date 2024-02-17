@@ -1,6 +1,6 @@
 ## File icons
 
-`nnn` supports multiple ways to show icons. They are turned off by default and are not provided in the default distribution to avoid shipping third party resources. We support three different icon sets:
+`nnn` supports multiple ways to show icons. They are turned off by default and are not provided in the default distribution to avoid shipping third party resources. Currently supported icon sets are:
 
 * Unicode Emojis
 * [Nerdfont](https://www.nerdfonts.com/) Icons
@@ -8,7 +8,7 @@
 
 Icons can be customized in [icons.h](https://github.com/jarun/nnn/blob/master/src/icons.h).
 
-You will need to recompile `nnn` rather than use the default release. Or you can grab one of the icon-enabled static binaries auto-generated at each release.
+You will need to recompile `nnn` rather than use the default release. Or you can grab one of the icon-enabled static binaries auto-generated at each release. Arch Linux users can check out the AUR packages [nnn-icons](https://aur.archlinux.org/packages/nnn-icons/) and [nnn-nerd](https://aur.archlinux.org/packages/nnn-nerd/).
 
 Note that your `$TERM` must support 256 colors for the icons to show. The 8-color option `-C` also disables icons.
 
@@ -30,10 +30,6 @@ Note that your `$TERM` must support 256 colors for the icons to show. The 8-colo
 - [Install](https://github.com/sebastiencs/icons-in-terminal#installation) icons-in-terminal
 - Clone the `nnn` repo
 - Compile `nnn` with `make O_ICONS=1`
-
-Note:
-
-- Arch Linux users can check out the AUR packages [nnn-icons](https://aur.archlinux.org/packages/nnn-icons/) and [nnn-nerd](https://aur.archlinux.org/packages/nnn-nerd/).
 
 ### Move the newly compiled nnn to where your programs normally go
 
