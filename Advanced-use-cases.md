@@ -12,7 +12,7 @@ You will need to recompile `nnn` rather than use the default release. Or you can
 
 Note that your `$TERM` must support 256 colors for the icons to show. The 8-color option `-C` also disables icons.
 
-### To enable Emojis
+### To enable Unicode Emoji icons
 
 - Use a font and terminal that supports unicode emojies.
 - Clone the `nnn` repo
