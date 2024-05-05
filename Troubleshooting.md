@@ -46,7 +46,7 @@ n ()
     if [ -n "$TMUX" ]; then
         nnn -a $@
     else
-        tmux new-session nnn -a $@
+        tmux -u new-session nnn -a $@
     fi
 }
 ```
