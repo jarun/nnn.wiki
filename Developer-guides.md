@@ -161,11 +161,11 @@ $ ls -l nnn-static
 
 ## Compile for MacOS
 
-On macos the default system ncurses library is too old and can cause issues (see https://github.com/jarun/nnn/issues/1703).
+On macos the default system ncurses library is too old and [can cause issues](https://github.com/jarun/nnn/issues/1703).
 
-Install a more up to date version from homebrew and link against it via adding the library path to `$LDLIBS`
+Install a more up to date version from homebrew. Since [homebrew installs libraries into non-standard location](https://github.com/orgs/Homebrew/discussions/1600) you may need to manually add the library and include path to the search list. E.g:
 
-    $ LDLIBS="-L/opt/homebrew/opt/ncurses/lib/" make
+    $ LDLIBS="-L/opt/homebrew/opt/ncurses/lib/" CPPFLAGS="-I/opt/homebrew/opt/ncurses/include" make
 
 ## Compile for Pi
 
