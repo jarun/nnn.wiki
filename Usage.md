@@ -96,7 +96,7 @@ Use plugin `nbak` to backup configuration.
 | `NNN_FCOLORS='c1e2272e006033f7c6d6abc4'` <sup>5</sup> | file-specific colors |
 | `NNN_SSHFS='sshfs -o reconnect,idmap=user'` <sup>6</sup> | custom SSHFS cmd |
 | `NNN_RCLONE='rclone mount --read-only'` <sup>6</sup> | custom rclone cmd |
-| `NNN_TRASH=n` (`n=1: trash-cli, n=2: gio trash`) | use desktop Trash [default: rm -rf] |
+| `NNN_TRASH=cmd` <sup>10</sup> | custom command to use when trashing files  [default: rm -rf] |
 | `NNN_SEL='/tmp/.sel'` | custom selection file |
 | `NNN_FIFO='/tmp/nnn.fifo'` <sup>7</sup> | FIFO to write hovered file path to |
 | `NNN_LOCKER='saidar -c'` | terminal locker |
@@ -149,6 +149,10 @@ Use plugin `nbak` to backup configuration.
 7. If the FIFO file doesn't exist it will be created, but it will never be removed.
 8. Only the first character is considered if _not_ a `Ctrl-key` combo.
 9. Overridden by `NNN_COLORS`.
+10. For example, to use macOS's native `trash` command, use
+    `NNN_TRASH="trash"`. Command "1" and "2" are treated specially to use
+    `trash-cli` and `gio trash` respectively for backwards compatibility
+    purposes.
 
 ## Program options
 
