@@ -106,7 +106,21 @@ Use plugin `nbak` to backup configuration.
 | `NO_COLOR=1` <sup>9</sup> | disable ANSI color output |
 
 1. Key-bookmark and key-plugin pairs are listed in the help and config screen (key <kbd>?</kbd>).
-2. Sort keys can be `a`/`d`/`e`/`r`/`s`/`t`/`v` (see program option `-T`). Capitalize to reverse (except `r`). Path must be absolute.
+2. Sort keys can be `a`/`d`/`e`/`r`/`s`/`t`/`v` (see program option `-T`). Capitalise to reverse (except `r`). Path must be absolute.
+
+   Available sorting options:
+   - `a`  apparent disk usage, how large the file appears to be, can be bigger than actual disk usage in sparse files.
+   - `d`  disk usage, amount of data taken on disk, a multiple of the block size.
+   - `e`  extension of the file.
+   - `r`  reverse the current order (not available with -T).
+   - `s`  size of file, amount of data stored in the file.
+   - `t`  time, this depends on the currently selected time type which can be changed using the T key. Options are:
+      - `a`  access, last time the file was accessed.
+      - `c`  change, last time the metadata of the file was changed (e.g. permissions).
+      - `m`  modified, last time the content of the file was changed (default).
+   - `v`  version, sorts by filename while treating digit characters numerically.  For example: j1.png, j02.png, j3.png.
+   - `c`  clear, revert to filename order (not available with -T).
+   - `^T`  cycle between filename/size/time order (not available with -T).
 
    Timestamps for entries created/modified within 5 minutes are shown in reverse.
 3. With `atool` or `bsdtar` and `(un)rar` installed you can have:
