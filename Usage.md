@@ -108,7 +108,8 @@ Use plugin `nbak` to backup configuration.
 1. Key-bookmark and key-plugin pairs are listed in the help and config screen (key <kbd>?</kbd>).
 2. Sort keys can be `a`/`d`/`e`/`r`/`s`/`t`/`v` (see program option `-T`). Capitalise to reverse (except `r`). Path must be absolute.
 
-   Available sorting options:
+   Sorting options:
+
    - `a`  apparent disk usage, how large the file appears to be, can be bigger than actual disk usage in sparse files.
    - `d`  disk usage, amount of data taken on disk, a multiple of the block size.
    - `e`  extension of the file.
