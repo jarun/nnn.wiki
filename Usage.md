@@ -96,7 +96,7 @@ Use plugin `nbak` to backup configuration.
 | `NNN_FCOLORS='c1e2272e006033f7c6d6abc4'` <sup>5</sup> | file-specific colors |
 | `NNN_SSHFS='sshfs -o reconnect,idmap=user'` <sup>6</sup> | custom SSHFS cmd |
 | `NNN_RCLONE='rclone mount --read-only'` <sup>6</sup> | custom rclone cmd |
-| `NNN_TRASH=cmd` <sup>10</sup> | custom command to trash files  [default: rm -rf] |
+| `NNN_TRASH=cmd` <sup>10</sup> | custom command to trash files  [default: `rm -rf`] |
 | `NNN_SEL='/tmp/.sel'` | custom selection file |
 | `NNN_FIFO='/tmp/nnn.fifo'` <sup>7</sup> | FIFO to write hovered file path to |
 | `NNN_LOCKER='saidar -c'` | terminal locker |
