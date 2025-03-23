@@ -1,19 +1,20 @@
 ## Release checklist
 
-1. Run tests with generated `outdir` files
-2. Update program options and help in Wiki, if required
-3. Update auto-completion scripts, if required
-4. Update `VERSION` in source
-5. Update the `app_version` section within `misc/haiku/nnn.rdef`.
-6. Also, change the `variety` from `B_APPV_DEVELOPMENT` to `B_APPV_FINAL`.
-7. Update date in man page
-8. Review list of auto-generated packages
-9. Update `CHANGELOG`
-10. Create signed tag and push to GitHub
-11. Run `make O_NOUG=1 upload-local` (requires `libgpm-dev`, `upx`, `jq`) to upload source package signature and static binary
-12. Create a GitHub release and populate the release notes from `CHANGELOG`
-13. Revert the `variety` back to `B_APPV_DEVELOPMENT` in `/misc/haiku/nnn.rdef`
-14. Notify downstream package maintainers
+1. Fetch the latest code
+2. Run tests with generated `outdir` files
+3. Update program options and help in Wiki, if required
+4. Update auto-completion scripts, if required
+5. Update `VERSION` in source
+6. Update the `app_version` section within `misc/haiku/nnn.rdef`.
+7. Also, change the `variety` from `B_APPV_DEVELOPMENT` to `B_APPV_FINAL`.
+8. Update date in man page
+9. Review list of auto-generated packages
+10. Update `CHANGELOG`
+11. Create signed tag and push to GitHub
+12. Run `make O_NOUG=1 upload-local` (requires `libgpm-dev`, `upx`, `jq`) to upload source package signature and static binary
+13. Create a GitHub release and populate the release notes from `CHANGELOG`
+14. Revert the `variety` back to `B_APPV_DEVELOPMENT` in `/misc/haiku/nnn.rdef`
+15. Notify downstream package maintainers
 
 ## Verify sources
 
