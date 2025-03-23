@@ -8,7 +8,7 @@
 6. Update the `app_version` section within `misc/haiku/nnn.rdef`.
 7. Also, change the `variety` from `B_APPV_DEVELOPMENT` to `B_APPV_FINAL`.
 8. Update date in man page
-9. Review list of auto-generated packages
+9. ~~Review list of auto-generated packages~~
 10. Update `CHANGELOG`
 11. Create signed tag and push to GitHub
 12. Run `make O_NOUG=1 upload-local` (requires `libgpm-dev`, `upx`, `jq`) to upload source package signature and static binary
