@@ -11,7 +11,7 @@
 9. ~~Review list of auto-generated packages~~
 10. Update `CHANGELOG`
 11. Commit the changes with message - "Prepare for release vX.Y _Code Name_"
-11. Create signed tag and push to GitHub
+11. Create signed tag and push to GitHub (`git tag -s vX.Y`)
 12. Confirm that CI completes successfully
 13. Run `make O_NOUG=1 upload-local` (requires `libgpm-dev`, `upx`, `jq`) to upload source package signature and static binary
 14. Create a GitHub release and populate the release notes from `CHANGELOG`
