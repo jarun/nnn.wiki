@@ -1,6 +1,6 @@
 ## Release checklist
 
-1. Fetch the latest code
+1. Fetch the latest code (`git pull --rebase`)
 2. Run tests with generated `outdir` files
 3. Update program options and help in Wiki, if required
 4. Update auto-completion scripts, if required
