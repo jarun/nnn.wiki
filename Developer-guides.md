@@ -13,7 +13,7 @@
 11. Commit the changes with commit message - `Prepare for release vX.Y _Code Name_`
 11. Create signed tag and push to GitHub (`git tag -s vX.Y`)
 12. Confirm that CI completes successfully
-13. Run `make O_NOUG=1 upload-local` (requires `libgpm-dev`, `upx`, `jq`) to upload src pkg signature and static binaries
+13. Run `make O_NOUG=1 upload-local` (requires `libgpm-dev`, `upx`, `jq`) to upload src pkg signature and static bins
 14. Create a GitHub release and populate the release notes from `CHANGELOG`
 15. Revert the `variety` back to `B_APPV_DEVELOPMENT` in `/misc/haiku/nnn.rdef`
 16. Notify downstream package maintainers
