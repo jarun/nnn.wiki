@@ -280,7 +280,7 @@ Notes:
 6. Help & settings, file details and archive listing are shown in the `$PAGER`.
 7. To change shortcuts modify key bindings in `nnn.h` and compile. Option `-K` detects collisions.
 8. Repeat sort order key <kbd>^T</kbd> to apply sort by time, size and default in the same order.
-9. There are keymap patches available for the Colemak and Colemak-DH keyboard layouts in [nnn's User Patch Framework](https://github.com/jarun/nnn/tree/master/patches).
+9. There are keymap patches available for the Colemak keyboard layouts in [nnn's User Patch Framework](https://github.com/jarun/nnn/tree/master/patches).
 
 #### Graphical map
 
