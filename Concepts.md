@@ -244,7 +244,7 @@ h ()
 
 Paste the selected command at the prompt using <kbd>Ctrl-Shift-V</kbd>, optionally edit and run.
 
-Pressing <kbd>TAB</kbd> at the end of the input auto-completes the hovered file name. Note that the user needs to quote the file name if it has spaces etc. in it. This works at several other prompts (e.g. create new, rename etc.) too.
+Pressing <kbd>TAB</kbd> at the end of the input auto-completes the hovered file name. Note that the user needs to quote the file name if it has spaces etc. in it. _This works at several other prompts (e.g. create new, rename etc.) too._
 
 All binary questions are confirmed by <kbd>y</kbd> or <kbd>Y</kbd>.
 
