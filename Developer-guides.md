@@ -34,20 +34,11 @@ Primary key fingerprint: BBAD 0B2F 3093 A7C3 377A  8F6B A759 79F3 5C08 0412
 
 `nnn` provides several make variables to customize the features to include or exclude. This also helps in reducing the binary size further.
 
-#### Compile with PCRE
+#### Compile with PCRE2
 
-POSIX regex is the default. To enable PCRE, install the PCRE development library and set `O_PCRE`.
+POSIX regex is the default. To enable PCRE2, install the PCRE2 development library and set `O_PCRE2`.
 
-On Ubuntu 18.04:
-
-    sudo apt install libpcre3-dev
-    make O_PCRE=1
-
-On macOS:
-
-    brew install pcre  # if you're using Homebrew
-    sudo port install pcre  # if you're using MacPorts
-    make O_PCRE=1
+    make O_PCRE2=1
 
 #### Compile out readline
 
