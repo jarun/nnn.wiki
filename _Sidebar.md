@@ -38,9 +38,8 @@
 14. [Drag and drop](https://github.com/jarun/nnn/wiki/Basic-use-cases#drag-and-drop)
 15. [Duplicate file](https://github.com/jarun/nnn/wiki/Basic-use-cases#duplicate-file)
 16. [Create batch links](https://github.com/jarun/nnn/wiki/Basic-use-cases#create-batch-links)
-17. [Hidden files on top](https://github.com/jarun/nnn/wiki/Basic-use-cases#hidden-files-on-top)
-18. [Disable bold fonts](https://github.com/jarun/nnn/wiki/Basic-use-cases#disable-bold-fonts)
-19. [Themes](https://github.com/jarun/nnn/wiki/Themes)
+17. [Disable bold fonts](https://github.com/jarun/nnn/wiki/Basic-use-cases#disable-bold-fonts)
+18. [Themes](https://github.com/jarun/nnn/wiki/Themes)
 
 ##### Advanced
 1. [Live previews](https://github.com/jarun/nnn/wiki/Live-previews)
