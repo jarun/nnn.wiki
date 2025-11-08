@@ -102,12 +102,6 @@ Disable notifications on `cp`, `mv`, `rm` completion, selection sync to system c
 
     make O_QSORT=1
 
-#### Compile-in 8 contexts
-
-    make O_CTX8=1
-
-Warning: Saved sessions may no longer be usable when the number of contexts is switched.
-
 #### Matching filters only 
 
     make O_MATCHFLTR=1
