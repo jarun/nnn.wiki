@@ -3,7 +3,7 @@
 
 ## Contexts
 
-Open multiple locations with 4 contexts. The status is shown in the top left corner:
+Open multiple locations with 8 contexts. The status is shown in the top left corner:
 
 - the current context is in reverse video
 - other active contexts are underlined
