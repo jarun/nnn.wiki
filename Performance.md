@@ -219,3 +219,17 @@ user 4.66 <<
 sys 1.21
 ```
 
+## Performance improvements
+
+#### 01 Feb 2026: 
+
+Disk usage performance comparison between commits [`39017ea`](https://github.com/jarun/nnn/commit/39017eaa102ac9090769a2686d53e1036ed9fc43) and [`002b5fe`](https://github.com/jarun/nnn/commit/002b5fe40ce3732b6ee70295bcd3a64c786e18ae). Captured with `time nnn -T d /`.
+
+| Test | Pre | Post |
+| --- | --- | --- |
+| Uncached | `real	0m4.153s`<br>`user	0m4.320s`<br>`sys	0m5.455s` | `real	0m3.708s`<br>`user	0m0.109s`<br>`sys	0m4.581s` |
+| Cached | `real	0m0.780s`<br>`user	0m0.931s`<br>`sys	0m2.330s` | `real	0m0.560s`<br>`user	0m0.097s`<br>`sys	0m1.676s` |
+
+Notes:
+- `nnn` does strict hard link detection
+- `nnn` calculates directory sizes accurately
