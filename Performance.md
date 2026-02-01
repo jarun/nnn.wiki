@@ -223,7 +223,7 @@ sys 1.21
 
 #### 01 Feb 2026
 
-Disk usage performance comparison between commits [`39017ea`](https://github.com/jarun/nnn/commit/39017eaa102ac9090769a2686d53e1036ed9fc43) and [`74604ca`](https://github.com/jarun/nnn/commit/74604ca970c8ab488a3e82bf974c6f79eb21aa9f). Captured with `time nnn -T d /`.
+Disk usage performance comparison between commits [`39017ea`](https://github.com/jarun/nnn/commit/39017eaa102ac9090769a2686d53e1036ed9fc43) and [`2c78f1b`](https://github.com/jarun/nnn/commit/2c78f1b4e1454331dce5c87afe5a196ddd85c538). Captured with `time nnn -T d /`.
 
 | Test | Pre | Post |
 | --- | --- | --- |
