@@ -227,8 +227,8 @@ Disk usage performance comparison between commits [`39017ea`](https://github.com
 
 | Test | Pre | Post |
 | --- | --- | --- |
-| Uncached | `real	0m4.153s`<br>`user	0m4.320s`<br>`sys	0m5.455s` | `real	0m3.716s`<br>`user	0m0.106s`<br>`sys	0m4.658s` |
-| Cached | `real	0m0.780s`<br>`user	0m0.931s`<br>`sys	0m2.330s` | `real	0m0.580s`<br>`user	0m0.080s`<br>`sys	0m1.709s` |
+| Uncached | `real	0m4.153s`<br>`user	0m4.320s`<br>`sys	0m5.455s` | `real	0m3.697s`<br>`user	0m0.128s`<br>`sys	0m4.576s` |
+| Cached | `real	0m0.780s`<br>`user	0m0.931s`<br>`sys	0m2.330s` | `real	0m0.567s`<br>`user	0m0.101s`<br>`sys	0m1.652s` |
 
 Notes:
 - `nnn` does strict hard link detection.
