@@ -221,14 +221,14 @@ sys 1.21
 
 ## Performance improvements
 
-#### 01 Feb 2026
+#### 02 Feb 2026
 
-Disk usage performance comparison between commits [`39017ea`](https://github.com/jarun/nnn/commit/39017eaa102ac9090769a2686d53e1036ed9fc43) and [`2c78f1b`](https://github.com/jarun/nnn/commit/2c78f1b4e1454331dce5c87afe5a196ddd85c538). Captured with `time nnn -T d /`.
+Disk usage performance comparison between commits [`39017ea`](https://github.com/jarun/nnn/commit/39017eaa102ac9090769a2686d53e1036ed9fc43), [`2c78f1b`](https://github.com/jarun/nnn/commit/2c78f1b4e1454331dce5c87afe5a196ddd85c538) and [`373de1d`](https://github.com/jarun/nnn/commit/373de1db2578976cb7093586176ed5f35f108ab3). Captured with `time nnn -T d /`.
 
-| Test | Pre | Post |
+| Test | Base | Commit 1 | Commit 2 |
 | --- | --- | --- |
-| Uncached | `real	0m4.153s`<br>`user	0m4.320s`<br>`sys	0m5.455s` | `real	0m3.700s`<br>`user	0m0.130s`<br>`sys	0m4.590s` |
-| Cached | `real	0m0.780s`<br>`user	0m0.931s`<br>`sys	0m2.330s` | `real	0m0.577s`<br>`user	0m0.108s`<br>`sys	0m1.681s` |
+| Uncached | `real	0m4.153s`<br>`user	0m4.320s`<br>`sys	0m5.455s` | `real	0m3.700s`<br>`user	0m0.130s`<br>`sys	0m4.590s` | `real	0m0.748s`<br>`user	0m0.188s`<br>`sys	0m6.394s` |
+| Cached | `real	0m0.780s`<br>`user	0m0.931s`<br>`sys	0m2.330s` | `real	0m0.577s`<br>`user	0m0.108s`<br>`sys	0m1.681s` | `real	0m0.192s`<br>`user	0m0.170s`<br>`sys	0m2.414s` |
 
 Notes:
 - `nnn` does strict hard link detection.
