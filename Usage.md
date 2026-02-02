@@ -214,6 +214,7 @@ optional args:
  -U      show user and group
  -V      show version
  -x      notis, selection sync, xterm title
+ -z      in order fuzzy filters
  -0      use null separator in picker mode
  -h      show help
 ```
