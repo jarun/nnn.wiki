@@ -80,7 +80,7 @@ Special keys at **_empty filter prompt_**:
 | Key | Function |
 |:---:| --- |
 | <kbd>?</kbd> | Show help and config screen |
-| <kbd>/</kbd> | Toggle between string and regex |
+| <kbd>/</kbd> | Toggle between string, fuzzy, regex |
 | <kbd>:</kbd> | Toggle case-sensitivity |
 | <kbd>^L</kbd> | Clear filter (_if prompt is non-empty_)<br>OR apply last filter |
 | <kbd>Bksp</kbd> | Stay at filter prompt and refresh dir |
