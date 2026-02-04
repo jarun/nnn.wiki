@@ -40,6 +40,8 @@
   - SSD/NVMe are the future
 - use lazy/background/threaded load
   - du, sort and _type-to-nav_ program options require a `stat()` on all entries for correctness
+  - hard link detection is strict
+  - directory sizes are accurate (no approximation)
 
 #### Selection
 
@@ -229,7 +231,3 @@ Disk usage performance comparison between commits [`39017ea`](https://github.com
 | --- | --- | --- | --- |
 | Uncached | `real	0m4.153s`<br>`user	0m4.320s`<br>`sys	0m5.455s` | `real	0m3.700s`<br>`user	0m0.130s`<br>`sys	0m4.590s` | `real	0m0.748s`<br>`user	0m0.188s`<br>`sys	0m6.394s` |
 | Cached | `real	0m0.780s`<br>`user	0m0.931s`<br>`sys	0m2.330s` | `real	0m0.577s`<br>`user	0m0.108s`<br>`sys	0m1.681s` | `real	0m0.192s`<br>`user	0m0.170s`<br>`sys	0m2.414s` |
-
-Notes:
-- `nnn` does strict hard link detection.
-- `nnn` calculates directory sizes accurately.
