@@ -239,24 +239,26 @@ See this [patch](https://github.com/jarun/nnn/issues/1081#issuecomment-868181380
 
 #### Compile `nnn`
 
-Shared binary
+##### Shared binary
 
     musl-gcc -O3 -DNORL -DNOMOUSE -std=c11 -Wall -Wextra -Wshadow -I/path_to/netbsd-curses/libcurses -I/path_to/musl-fts -o nnn src/nnn.c -Wl,-Bsymbolic-functions -lpthread -L/opt/nnn-libs -lcurses -lterminfo -lfts
 
-Shared custom binary
+##### Shared custom binary
 
     musl-gcc -O3 -DNORL -DNOLC -DNOMOUSE -DNOBATCH -DNOFIFO -DTOURBIN_QSORT -DNOSSN -DNOUG -DNOX11 -std=c11 -Wall -Wextra -Wshadow -I/path_to/netbsd-curses/libcurses -I/path_to/musl-fts -o nnn src/nnn.c -Wl,-Bsymbolic-functions -lpthread -L/opt/nnn-libs -lcurses -lterminfo -lfts
 
-Shared custom binary with Emoji icons
+##### Shared custom binary with Emoji icons
 
     musl-gcc -DEMOJI -std=c11 -Wall -Wextra -Wshadow -O3 -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DICONS_GENERATE -o src/icons-hash-gen src/icons-hash.c
     ./src/icons-hash-gen > src/icons-generated-emoji.h
     musl-gcc -DNORL -DNOMOUSE -DNOBATCH -DNOFIFO -DEMOJI -DICONS_INCLUDE=\"icons-generated-emoji.h\" -DTOURBIN_QSORT -DNOSSN -DNOUG -DNOX11 -std=c11 -Wall -Wextra -Wshadow -I/path_to/netbsd-curses/libcurses -I/path_to/musl-fts -O3 -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -o nnn  src/nnn.c -lpthread -L/opt/nnn-libs -lcurses -lterminfo -lfts
 
-Note 1: For static compilation append `-static` to the above commands
-Note 2: To enable pcre, add `-I./pcre-8.45` and `-lpcre`
+##### Notes
 
-Strip the binary
+- For static compilation append `-static` to the above commands
+- To enable pcre, add `-I./pcre-8.45` and `-lpcre`
+
+#### Strip the binary
 
     strip nnn
 
