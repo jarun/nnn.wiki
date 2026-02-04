@@ -245,6 +245,9 @@ See this [patch](https://github.com/jarun/nnn/issues/1081#issuecomment-868181380
     # shared custom
     musl-gcc -O3 -DNORL -DNOLC -DNOMOUSE -DNOBATCH -DNOFIFO -DTOURBIN_QSORT -DNOSSN -DNOUG -DNOX11 -std=c11 -Wall -Wextra -Wshadow -I/path_to/netbsd-curses/libcurses -I/path_to/musl-fts -o nnn src/nnn.c -Wl,-Bsymbolic-functions -lpthread -L/opt/nnn-libs -lcurses -lterminfo -lfts
 
+    # shared custom with Emoji icons (run a regular `make O_EMOJI=1` first to generate Emoji-specific header)
+    musl-gcc -DNORL -DNOMOUSE -DNOBATCH -DNOFIFO -DEMOJI -DICONS_INCLUDE=\"icons-generated-emoji.h\" -DTOURBIN_QSORT -DNOSSN -DNOUG -DNOX11 -std=c11 -Wall -Wextra -Wshadow -I/path_to/netbsd-curses/libcurses -I/path_to/musl-fts -O3 -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -o nnn  src/nnn.c -lpthread -L/opt/nnn-libs -lcurses -lterminfo -lfts
+
     # Note 1: For static compilation append `-static` to the above commands
     # Note 2: To enable pcre, add `-I./pcre-8.45` and `-lpcre`
 
@@ -295,7 +298,7 @@ For anything else, please adjust accordingly.
 
       make && make install
 
-#### Cross-compile nnn
+#### Cross-compile `nnn`
 
 - `cd` into nnn's directory
 - `export CFLAGS="$CFLAGS -I$ANDROID_ENV/include/ncursesw -I$ANDROID_ENV/include"`
