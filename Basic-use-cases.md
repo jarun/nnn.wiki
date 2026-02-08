@@ -357,7 +357,7 @@ To keep the file synced across systems you may want to specify a file synced by 
 
 ## Drag and drop
 
-When no files are selected, the _Copy here_ or _Move here_ keys open an empty file where you can paste a list of newline-separated files e.g. from the clipboard.
+When no files are selected, the _Copy here_ or _Move here_ keys open an empty file where you can paste a list of newline-separated paths e.g. from the clipboard.
 
 Alternatively, use the plugin `dragdrop`.
 
