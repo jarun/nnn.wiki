@@ -2,7 +2,7 @@
 
 <p align="center"><i>Rick uses a 400YB for multiverse data, and nnn to manage it ;)</i></p>
 
-## Recent performance optimisations
+## Latest performance optimizations
 
 #### 02 Feb 2026
 
