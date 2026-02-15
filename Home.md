@@ -70,6 +70,7 @@ Looking for a list of features or quickstart guide? Visit the [project home](htt
   - [Can't list within list](https://github.com/jarun/nnn/wiki/Troubleshooting#cant-list-within-list)
   - [BSD terminal issue](https://github.com/jarun/nnn/wiki/Troubleshooting#bsd-terminal-issue)
   - [Amethyst WM](https://github.com/jarun/nnn/wiki/Troubleshooting#amethyst-wm)
+  - [Build failure - no native 64-bit atomic](https://github.com/jarun/nnn/wiki/Troubleshooting#build-failure---no-native-64-bit-atomic)
 - **Stats, info**
   - [Performance](https://github.com/jarun/nnn/wiki/Performance)
   - [From noice to nnn](https://github.com/jarun/nnn/wiki/From-noice-to-nnn)
