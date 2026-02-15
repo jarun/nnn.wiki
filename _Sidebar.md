@@ -67,6 +67,7 @@
 10. [Amethyst WM](https://github.com/jarun/nnn/wiki/Troubleshooting#amethyst-wm)
 11. [Running inside docker containers](https://github.com/jarun/nnn/wiki/Troubleshooting#running-inside-docker-containers)
 12. [Icons not working properly](https://github.com/jarun/nnn/wiki/Troubleshooting#icons-not-working-properly)
+13. [Build failure - no native 64-bit atomic](https://github.com/jarun/nnn/wiki/Troubleshooting#build-failure---no-native-64-bit-atomic)
 
 ##### Stats, info
 1. [Performance](https://github.com/jarun/nnn/wiki/Performance)
