@@ -155,7 +155,3 @@ When using [ST](https://st.suckless.org/) some icons may appear truncated. A pat
 ## Wrong/Bad sorting order ([#1652](https://github.com/jarun/nnn/issues/1652))
 
 `nnn` respects the environmental `LC_COLLATE` value - the effect of this depends on your `libc`. Try setting it to something standard/well-supported such as "C" or "C.UTF8" and see if that fixes the issue or not.
-
-## Build failure due to no native 64-bit atomic support
-
-See issue [#2110](https://github.com/jarun/nnn/issues/2110).
