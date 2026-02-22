@@ -54,6 +54,10 @@ POSIX regex is the default. To enable PCRE2, install the PCRE2 development libra
 
 Use it if you have plugin `.nmv` (bash script).
 
+#### Compile out character highlighting with filter
+
+    make O_NOHIGHLIGHT=1
+
 #### Compile out FIFO
 
     make O_NOFIFO=1
