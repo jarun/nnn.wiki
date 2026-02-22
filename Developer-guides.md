@@ -106,12 +106,6 @@ Disable notifications on `cp`, `mv`, `rm` completion, selection sync to system c
 
     make O_QSORT=1
 
-#### Matching filters only 
-
-    make O_MATCHFLTR=1
-
-Discard filter key when there's no match.
-
 #### Load directories unsorted
 
     make O_NOSORT=1
