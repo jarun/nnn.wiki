@@ -54,9 +54,9 @@ POSIX regex is the default. To enable PCRE2, install the PCRE2 development libra
 
 Use it if you have plugin `.nmv` (bash script).
 
-#### Compile out character highlighting with filter
+#### Compile out character dimming with filter
 
-    make O_NOHIGHLIGHT=1
+    make O_DIMFILTERED=0
 
 #### Compile out FIFO
 
