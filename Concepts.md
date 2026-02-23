@@ -74,6 +74,7 @@ When there's a unique match and it's a directory, `nnn` auto-enters the director
 | <kbd>^char</kbd> | Usual keybind functionality |
 | <kbd>Esc</kbd> | Exit filter prompt but skip dir refresh |
 | <kbd>Alt+Esc</kbd> | Unfilter, quit context |
+| <kbd>/</kbd> | Enter dir exactly matching filter |
 
 Special keys at **_empty filter prompt_**:
 
