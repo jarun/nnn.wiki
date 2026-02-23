@@ -40,9 +40,9 @@ POSIX regex is the default. To enable PCRE2, install the PCRE2 development libra
 
     make O_PCRE2=1
 
-#### Compile out readline
+#### Compile in readline
 
-    make O_NORL=1
+    make O_NORL=0
 
 #### Compile out mouse support
 
