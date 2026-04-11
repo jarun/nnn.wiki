@@ -242,12 +242,12 @@ The list below is from **master**. Press <kbd>?</kbd> in `nnn` to see the keybin
           1-4  Context           (Sh)Tab  Cycle/new context
       2Esc ^Q  Quit                   ^y  Next young
            ^G  QuitCD                  Q  Pick/err, quit
-            q  Quit context
+    q Alt+Esc  Quit context           ^L  Refresh dir
  
  FILTER & PROMPT
             /  Filter                 ^N  Toggle type-to-nav
           Esc  Exit prompt            ^L  Toggle last filter
-            .  Toggle hidden     Alt+Esc  Unfilter, quit context
+            .  Toggle hidden
  
  FILES
          o ^O  Open with...            n  Create new/link
