@@ -5,7 +5,11 @@
 
 A live preview is a window that renders or shows information on the hovered entry. As the cursor moves, the live preview window will automatically update.
 
-There are two ways to enable live previews in `nnn`:
+From version 5.3, `nnn` has 2 text-based live previewers which can be invoked using <kbd>P</kbd>:
+1. independent previewer (no plugin required)
+2. a plugin `.npreview` which allows more flexibility
+
+There are two ways to enable live previews in `nnn`, including multimedia:
 1. using a previewer plugin,
 2. using a custom wrapper/previewer script.
 
