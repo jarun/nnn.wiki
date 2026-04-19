@@ -9,7 +9,7 @@ A live preview is a window that renders or shows information on the hovered entr
 
 From version 5.3, `nnn` has 2 text-based live previewers which can be invoked using <kbd>P</kbd>:
 1. independent previewer (no plugin required)
-2. a plugin `.npreview` which allows more flexibility
+2. a plugin `.npreview` which allows more flexibility (auto-detected, overrides 1)
 
 ### Multimedia-capable
 
