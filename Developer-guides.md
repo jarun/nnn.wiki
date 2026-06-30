@@ -309,6 +309,7 @@ For anything else, please adjust accordingly.
 - `cd` into nnn's directory
 - `export CFLAGS="$CFLAGS -I$ANDROID_ENV/include/ncursesw -I$ANDROID_ENV/include"`
 - `export LDFLAGS="$LDFLAGS -L$ANDROID_ENV/lib"`
+- If compiling with icon support, export `HOST_CC` as the native compiler, e.g `export HOST_CC=gcc`. If unset `HOST_CC` and `HOST_CFLAGS` default to `CC` and `CFLAGS`. 
 - run `make`
 
 #### Validate
