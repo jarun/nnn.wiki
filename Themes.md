@@ -1,4 +1,8 @@
-# Nord
+# Theming
+
+`nnn` can be themed via the supported [environment variables](https://github.com/jarun/nnn/wiki/Usage#configuration). Below are a couple examples of popular themes.
+
+## Nord
 Tested with [nord-dircolors](https://github.com/arcticicestudio/nord-dircolors) and [nord-kitty](https://github.com/connorholyday/nord-kitty)
 
 ```sh
@@ -6,7 +10,7 @@ BLK="0B" CHR="0B" DIR="04" EXE="06" REG="00" HARDLINK="06" SYMLINK="06" MISSING=
 export NNN_FCOLORS="$BLK$CHR$DIR$EXE$REG$HARDLINK$SYMLINK$MISSING$ORPHAN$FIFO$SOCK$OTHER"
 ```
 
-# OneDark
+## OneDark
 Tested with [One Dark dircolors](https://github.com/r3tex/one-dark) and [One for GNOME Terminal](https://github.com/denysdovhan/one-gnome-terminal)
 
 ```sh
