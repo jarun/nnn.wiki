@@ -50,9 +50,11 @@ Disk usage performance comparison between commits [`39017ea`](https://github.com
   - performance with 10K files is good enough today
   - SSD/NVMe are the future
 - use lazy/background/threaded load
-  - du, sort and _type-to-nav_ program options require a `stat()` on all entries for correctness
+  - features like du, sort and _type-to-nav_ require one `stat()` on an entry for correctness
   - hard link detection is strict
   - directory sizes are accurate (no approximation)
+  - we don't want to stir up multiple cores for reading a directory
+    - we do it where is makes sense - disk usage analysis
 
 #### Selection
 
