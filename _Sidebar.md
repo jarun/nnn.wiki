@@ -21,7 +21,7 @@
 7. [Prompts](https://github.com/jarun/nnn/wiki/concepts#prompts)
 8. [Design](https://github.com/jarun/nnn/wiki/concepts#design)
 
-##### Basic use cases
+##### Common use cases
 1. [The nnn magic!](https://github.com/jarun/nnn/wiki/Basic-use-cases#the-nnn-magic)
 2. [Add bookmarks](https://github.com/jarun/nnn/wiki/Basic-use-cases#add-bookmarks)
 3. [Configure cd on quit](https://github.com/jarun/nnn/wiki/Basic-use-cases#configure-cd-on-quit)
