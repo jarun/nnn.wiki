@@ -64,7 +64,7 @@ If you have a custom opener (like [`nuke`](https://github.com/jarun/nnn/blob/mas
     # export NNN_OPENER=nuke
     nnn -c
 
-Also, have a look at jarun's mod of [`chndlr`](https://github.com/jarun/chndlr) which is written in C, minimal and highly optimised.
+Also, have a look at jarun's mod of [`chndlr`](https://github.com/jarun/chndlr) which is written in C, minimal and highly optimized.
 
 ## Desktop integration
 
