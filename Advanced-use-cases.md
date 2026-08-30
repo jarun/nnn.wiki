@@ -64,6 +64,8 @@ If you have a custom opener (like [`nuke`](https://github.com/jarun/nnn/blob/mas
     # export NNN_OPENER=nuke
     nnn -c
 
+Also, have a look at jarun's mod of [`chndlr`](https://github.com/jarun/chndlr) which is written in C, minimal and highly optimised.
+
 ## Desktop integration
 
 To make `nnn` available in a XDG compatible desktop environment like GNOME, KDE, XFCE, etc. a [`nnn.desktop`](https://github.com/jarun/nnn/tree/master/misc/desktop/nnn.desktop) file is provided. To install it, run:
