@@ -57,14 +57,16 @@ To use colemak based keybinds, build `nnn` with `O_COLEMAK=1`. There are also ot
 
 ## CLI-only opener
 
-If you have a custom opener (like [`nuke`](https://github.com/jarun/nnn/blob/master/plugins/nuke)) that invokes only CLI utilities, you can indicate the same to `nnn`:
+`nnn` supports file openers invoking only GUI utilities by default (see jarun's mod of [`chndlr`](https://github.com/jarun/chndlr)), both stdout and stderr are masked.
+
+However, if you have a custom opener (like [`nuke`](https://github.com/jarun/nnn/blob/master/plugins/nuke)) that invokes only CLI utilities, you can indicate the same to `nnn` by using the program option `-c`:
 
     export NNN_OPENER=/absolute/path/to/nuke
     # Otherwise, if nuke is in $PATH
     # export NNN_OPENER=nuke
     nnn -c
 
-Also, have a look at jarun's mod of [`chndlr`](https://github.com/jarun/chndlr) which is written in C, minimal and highly optimized.
+With the `-c` option, openers can still invoke both CLI and GUI utilities, but they should suppress all debug output/logs from the GUI utilities (e.g. redirect them to `/dev/null`) for a seamless experience.
 
 ## Desktop integration
 
