@@ -33,7 +33,7 @@ Disk usage performance comparison between commits [`39017ea`](https://github.com
 - no floating point arithmetic
 - static routines
 - controlled binary size
-- `O3` level compiler optimization
+- `O2` level compiler optimization
 - 0-warning statically-analyzed code (forced `-Wall -Wextra -Werror` in CI)
 - statically generated hash-table for guaranteed `O(1)` extension icon lookups
 
