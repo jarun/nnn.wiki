@@ -85,7 +85,7 @@ Use plugin `nbak` to backup configuration.
 
 | Example `export` | Description |
 | --- | --- |
-| `NNN_OPTS="cEnrx"` | binary options to `nnn` |
+| `NNN_OPTS="cEnrx"` (`"cEnrx -T t"`/`"-HdT t"`) | binary options to `nnn` |
 | `NNN_OPENER="/path/to/custom/opener"` | custom opener (see plugin `nuke`) |
 | `NNN_BMS="d:$HOME/Documents;D:$HOME/Docs archive/"` <sup>1</sup> | key-bookmark pairs |
 | `NNN_PLUG='o:fzopen;m:nmount;x:!chmod +x $nnn'` <sup>1</sup> | key-plugin (or cmd) pairs |
